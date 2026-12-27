@@ -1,0 +1,1436 @@
+[
+ {
+  "name": "year_L01_C",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year_L01_R",
+  "params": "T=ZY&OU=L01&V=R&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=R&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 3553
+ },
+ {
+  "name": "year_L02_C",
+  "params": "T=ZY&OU=L02&V=C&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L02&V=C&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 5835
+ },
+ {
+  "name": "year_L02_R",
+  "params": "T=ZY&OU=L02&V=R&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L02&V=R&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 7098
+ },
+ {
+  "name": "year_L03_C",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year_L03_R",
+  "params": "T=ZY&OU=L03&V=R&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=R&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 3551
+ },
+ {
+  "name": "year_L04_C",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year_L04_R",
+  "params": "T=ZY&OU=L04&V=R&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=R&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 10670
+ },
+ {
+  "name": "year_L05_C",
+  "params": "T=ZY&OU=L05&V=C&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L05&V=C&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year_L05_R",
+  "params": "T=ZY&OU=L05&V=R&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L05&V=R&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 3554
+ },
+ {
+  "name": "year_L06_C",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year_L06_R",
+  "params": "T=ZY&OU=L06&V=R&S=**&D=ALL&Y1=2010&Y2=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=R&S=**&D=ALL&Y1=2010&Y2=2024&DLF=data.json",
+  "bytes": 3553
+ },
+ {
+  "name": "year1_L01_C_1994",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1994&Y2=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1994&Y2=1994&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_1995",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1995&Y2=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1995&Y2=1995&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_1996",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1996&Y2=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1996&Y2=1996&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_1997",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1997&Y2=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1997&Y2=1997&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_1998",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1998&Y2=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1998&Y2=1998&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_1999",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1999&Y2=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=1999&Y2=1999&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2000",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2000&Y2=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2000&Y2=2000&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2001",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2001&Y2=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2001&Y2=2001&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2002",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2002&Y2=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2002&Y2=2002&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2003",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2003&Y2=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2003&Y2=2003&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2004",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2004&Y2=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2004&Y2=2004&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2005",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2005&Y2=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2005&Y2=2005&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2006",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2006&Y2=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2006&Y2=2006&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2007",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2007&Y2=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2007&Y2=2007&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2008",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2008&Y2=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2008&Y2=2008&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L01_C_2009",
+  "params": "T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2009&Y2=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L01&V=C&S=**&D=ALL&Y1=2009&Y2=2009&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_1994",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1994&Y2=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1994&Y2=1994&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_1995",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1995&Y2=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1995&Y2=1995&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_1996",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1996&Y2=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1996&Y2=1996&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_1997",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1997&Y2=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1997&Y2=1997&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_1998",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1998&Y2=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1998&Y2=1998&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_1999",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1999&Y2=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=1999&Y2=1999&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2000",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2000&Y2=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2000&Y2=2000&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2001",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2001&Y2=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2001&Y2=2001&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2002",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2002&Y2=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2002&Y2=2002&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2003",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2003&Y2=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2003&Y2=2003&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2004",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2004&Y2=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2004&Y2=2004&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2005",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2005&Y2=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2005&Y2=2005&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2006",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2006&Y2=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2006&Y2=2006&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2007",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2007&Y2=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2007&Y2=2007&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2008",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2008&Y2=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2008&Y2=2008&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2009",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2009&Y2=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2009&Y2=2009&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L04_C_1994",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1994&Y2=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1994&Y2=1994&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_1995",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1995&Y2=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1995&Y2=1995&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_1996",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1996&Y2=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1996&Y2=1996&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_1997",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1997&Y2=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1997&Y2=1997&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_1998",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1998&Y2=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1998&Y2=1998&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_1999",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1999&Y2=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=1999&Y2=1999&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2000",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2000&Y2=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2000&Y2=2000&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2001",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2001&Y2=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2001&Y2=2001&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2002",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2002&Y2=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2002&Y2=2002&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2003",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2003&Y2=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2003&Y2=2003&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2004",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2004&Y2=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2004&Y2=2004&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2005",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2005&Y2=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2005&Y2=2005&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2006",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2006&Y2=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2006&Y2=2006&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2007",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2007&Y2=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2007&Y2=2007&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2008",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2008&Y2=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2008&Y2=2008&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L04_C_2009",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2009&Y2=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2009&Y2=2009&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L06_C_1994",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1994&Y2=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1994&Y2=1994&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_1995",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1995&Y2=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1995&Y2=1995&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_1996",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1996&Y2=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1996&Y2=1996&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_1997",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1997&Y2=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1997&Y2=1997&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_1998",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1998&Y2=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1998&Y2=1998&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_1999",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1999&Y2=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=1999&Y2=1999&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2000",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2000&Y2=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2000&Y2=2000&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2001",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2001&Y2=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2001&Y2=2001&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2002",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2002&Y2=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2002&Y2=2002&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2003",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2003&Y2=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2003&Y2=2003&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2004",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2004&Y2=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2004&Y2=2004&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2005",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2005&Y2=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2005&Y2=2005&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2006",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2006&Y2=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2006&Y2=2006&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2007",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2007&Y2=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2007&Y2=2007&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2008",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2008&Y2=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2008&Y2=2008&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L06_C_2009",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2009&Y2=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2009&Y2=2009&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L03_C_2025",
+  "params": "T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2025&Y2=2025",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L03&V=C&S=**&D=ALL&Y1=2025&Y2=2025&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "year1_L04_C_2025",
+  "params": "T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2025&Y2=2025",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L04&V=C&S=**&D=ALL&Y1=2025&Y2=2025&DLF=data.json",
+  "bytes": 8815
+ },
+ {
+  "name": "year1_L06_C_2025",
+  "params": "T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2025&Y2=2025",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZY&OU=L06&V=C&S=**&D=ALL&Y1=2025&Y2=2025&DLF=data.json",
+  "bytes": 2922
+ },
+ {
+  "name": "state_L03_C_1994",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=1994&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_1994",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=1994&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_1994",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=1994&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_1994",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=1994&DLF=data.json",
+  "bytes": 7016
+ },
+ {
+  "name": "state_L06_C_1994",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=1994",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=1994&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_1995",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=1995&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_1995",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=1995&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_1995",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=1995&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_1995",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=1995&DLF=data.json",
+  "bytes": 7388
+ },
+ {
+  "name": "state_L06_C_1995",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=1995",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=1995&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_1996",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=1996&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_1996",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=1996&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_1996",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=1996&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_1996",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=1996&DLF=data.json",
+  "bytes": 8126
+ },
+ {
+  "name": "state_L06_C_1996",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=1996",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=1996&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_1997",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=1997&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_1997",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=1997&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_1997",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=1997&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_1997",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=1997&DLF=data.json",
+  "bytes": 9650
+ },
+ {
+  "name": "state_L06_C_1997",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=1997",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=1997&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_1998",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=1998&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_1998",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=1998&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_1998",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=1998&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_1998",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=1998&DLF=data.json",
+  "bytes": 9634
+ },
+ {
+  "name": "state_L06_C_1998",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=1998",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=1998&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_1999",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=1999&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_1999",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=1999&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_1999",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=1999&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_1999",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=1999&DLF=data.json",
+  "bytes": 10004
+ },
+ {
+  "name": "state_L06_C_1999",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=1999",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=1999&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2000",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2000&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2000",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2000&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2000",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2000&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2000",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2000&DLF=data.json",
+  "bytes": 10006
+ },
+ {
+  "name": "state_L06_C_2000",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2000",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2000&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2001",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2001&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2001",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2001&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2001",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2001&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2001",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2001&DLF=data.json",
+  "bytes": 9224
+ },
+ {
+  "name": "state_L06_C_2001",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2001",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2001&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2002",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2002&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2002",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2002&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2002",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2002&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2002",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2002&DLF=data.json",
+  "bytes": 13670
+ },
+ {
+  "name": "state_L06_C_2002",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2002",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2002&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2003",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2003&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2003",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2003&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2003",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2003&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2003",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2003&DLF=data.json",
+  "bytes": 14036
+ },
+ {
+  "name": "state_L06_C_2003",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2003",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2003&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2004",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2004&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2004",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2004&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2004",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2004&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2004",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2004&DLF=data.json",
+  "bytes": 14390
+ },
+ {
+  "name": "state_L06_C_2004",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2004",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2004&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2005",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2005&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2005",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2005&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2005",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2005&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2005",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2005&DLF=data.json",
+  "bytes": 14386
+ },
+ {
+  "name": "state_L06_C_2005",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2005",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2005&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2006",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2006&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2006",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2006&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2006",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2006&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2006",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2006&DLF=data.json",
+  "bytes": 14768
+ },
+ {
+  "name": "state_L06_C_2006",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2006",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2006&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2007",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2007&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2007",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2007&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2007",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2007&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2007",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2007&DLF=data.json",
+  "bytes": 14798
+ },
+ {
+  "name": "state_L06_C_2007",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2007",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2007&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2008",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2008&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2008",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2008&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2008",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2008&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2008",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2008&DLF=data.json",
+  "bytes": 15522
+ },
+ {
+  "name": "state_L06_C_2008",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2008",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2008&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2009",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2009&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2009",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2009&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2009",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2009&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2009",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2009&DLF=data.json",
+  "bytes": 15508
+ },
+ {
+  "name": "state_L06_C_2009",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2009",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2009&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_C_2010",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2010",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2010&DLF=data.json",
+  "bytes": 7502
+ },
+ {
+  "name": "state_L03_R_2010",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2010",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2010&DLF=data.json",
+  "bytes": 9250
+ },
+ {
+  "name": "state_L01_C_2010",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2010",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2010&DLF=data.json",
+  "bytes": 7491
+ },
+ {
+  "name": "state_L04_C_2010",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2010",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2010&DLF=data.json",
+  "bytes": 7638
+ },
+ {
+  "name": "state_L06_C_2010",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2010",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2010&DLF=data.json",
+  "bytes": 5275
+ },
+ {
+  "name": "state_L03_C_2011",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2011",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2011&DLF=data.json",
+  "bytes": 7299
+ },
+ {
+  "name": "state_L03_R_2011",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2011",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2011&DLF=data.json",
+  "bytes": 9008
+ },
+ {
+  "name": "state_L01_C_2011",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2011",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2011&DLF=data.json",
+  "bytes": 7290
+ },
+ {
+  "name": "state_L04_C_2011",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2011",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2011&DLF=data.json",
+  "bytes": 7632
+ },
+ {
+  "name": "state_L06_C_2011",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2011",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2011&DLF=data.json",
+  "bytes": 4705
+ },
+ {
+  "name": "state_L03_C_2012",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2012",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2012&DLF=data.json",
+  "bytes": 7301
+ },
+ {
+  "name": "state_L03_R_2012",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2012",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2012&DLF=data.json",
+  "bytes": 9003
+ },
+ {
+  "name": "state_L01_C_2012",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2012",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2012&DLF=data.json",
+  "bytes": 7294
+ },
+ {
+  "name": "state_L04_C_2012",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2012",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2012&DLF=data.json",
+  "bytes": 7626
+ },
+ {
+  "name": "state_L06_C_2012",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2012",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2012&DLF=data.json",
+  "bytes": 4897
+ },
+ {
+  "name": "state_L03_C_2013",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2013",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2013&DLF=data.json",
+  "bytes": 6920
+ },
+ {
+  "name": "state_L03_R_2013",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2013",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2013&DLF=data.json",
+  "bytes": 8553
+ },
+ {
+  "name": "state_L01_C_2013",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2013",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2013&DLF=data.json",
+  "bytes": 6916
+ },
+ {
+  "name": "state_L04_C_2013",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2013",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2013&DLF=data.json",
+  "bytes": 7268
+ },
+ {
+  "name": "state_L06_C_2013",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2013",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2013&DLF=data.json",
+  "bytes": 5075
+ },
+ {
+  "name": "state_L03_C_2014",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2014",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2014&DLF=data.json",
+  "bytes": 6739
+ },
+ {
+  "name": "state_L03_R_2014",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2014",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2014&DLF=data.json",
+  "bytes": 8322
+ },
+ {
+  "name": "state_L01_C_2014",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2014",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2014&DLF=data.json",
+  "bytes": 6730
+ },
+ {
+  "name": "state_L04_C_2014",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2014",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2014&DLF=data.json",
+  "bytes": 7075
+ },
+ {
+  "name": "state_L06_C_2014",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2014",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2014&DLF=data.json",
+  "bytes": 5068
+ },
+ {
+  "name": "state_L03_C_2015",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2015",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2015&DLF=data.json",
+  "bytes": 7122
+ },
+ {
+  "name": "state_L03_R_2015",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2015",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2015&DLF=data.json",
+  "bytes": 8784
+ },
+ {
+  "name": "state_L01_C_2015",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2015",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2015&DLF=data.json",
+  "bytes": 7115
+ },
+ {
+  "name": "state_L04_C_2015",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2015",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2015&DLF=data.json",
+  "bytes": 7248
+ },
+ {
+  "name": "state_L06_C_2015",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2015",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2015&DLF=data.json",
+  "bytes": 5438
+ },
+ {
+  "name": "state_L03_C_2016",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2016",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2016&DLF=data.json",
+  "bytes": 7129
+ },
+ {
+  "name": "state_L03_R_2016",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2016",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2016&DLF=data.json",
+  "bytes": 8796
+ },
+ {
+  "name": "state_L01_C_2016",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2016",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2016&DLF=data.json",
+  "bytes": 7127
+ },
+ {
+  "name": "state_L04_C_2016",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2016",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2016&DLF=data.json",
+  "bytes": 7268
+ },
+ {
+  "name": "state_L06_C_2016",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2016",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2016&DLF=data.json",
+  "bytes": 5267
+ },
+ {
+  "name": "state_L03_C_2017",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2017",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2017&DLF=data.json",
+  "bytes": 7129
+ },
+ {
+  "name": "state_L03_R_2017",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2017",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2017&DLF=data.json",
+  "bytes": 8795
+ },
+ {
+  "name": "state_L01_C_2017",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2017",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2017&DLF=data.json",
+  "bytes": 7127
+ },
+ {
+  "name": "state_L04_C_2017",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2017",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2017&DLF=data.json",
+  "bytes": 7257
+ },
+ {
+  "name": "state_L06_C_2017",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2017",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2017&DLF=data.json",
+  "bytes": 6031
+ },
+ {
+  "name": "state_L03_C_2018",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2018",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2018&DLF=data.json",
+  "bytes": 6944
+ },
+ {
+  "name": "state_L03_R_2018",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2018",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2018&DLF=data.json",
+  "bytes": 8560
+ },
+ {
+  "name": "state_L01_C_2018",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2018",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2018&DLF=data.json",
+  "bytes": 6944
+ },
+ {
+  "name": "state_L04_C_2018",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2018",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2018&DLF=data.json",
+  "bytes": 7070
+ },
+ {
+  "name": "state_L06_C_2018",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2018",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2018&DLF=data.json",
+  "bytes": 6028
+ },
+ {
+  "name": "state_L03_C_2019",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2019",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2019&DLF=data.json",
+  "bytes": 6381
+ },
+ {
+  "name": "state_L03_R_2019",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2019",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2019&DLF=data.json",
+  "bytes": 7861
+ },
+ {
+  "name": "state_L01_C_2019",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2019",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2019&DLF=data.json",
+  "bytes": 6381
+ },
+ {
+  "name": "state_L04_C_2019",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2019",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2019&DLF=data.json",
+  "bytes": 6314
+ },
+ {
+  "name": "state_L06_C_2019",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2019",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2019&DLF=data.json",
+  "bytes": 5461
+ },
+ {
+  "name": "state_L03_C_2020",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2020",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2020&DLF=data.json",
+  "bytes": 6357
+ },
+ {
+  "name": "state_L03_R_2020",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2020",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2020&DLF=data.json",
+  "bytes": 7856
+ },
+ {
+  "name": "state_L01_C_2020",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2020",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2020&DLF=data.json",
+  "bytes": 6351
+ },
+ {
+  "name": "state_L04_C_2020",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2020",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2020&DLF=data.json",
+  "bytes": 6117
+ },
+ {
+  "name": "state_L06_C_2020",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2020",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2020&DLF=data.json",
+  "bytes": 6205
+ },
+ {
+  "name": "state_L03_C_2021",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2021",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2021&DLF=data.json",
+  "bytes": 5993
+ },
+ {
+  "name": "state_L03_R_2021",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2021",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2021&DLF=data.json",
+  "bytes": 7395
+ },
+ {
+  "name": "state_L01_C_2021",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2021",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2021&DLF=data.json",
+  "bytes": 5987
+ },
+ {
+  "name": "state_L04_C_2021",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2021",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2021&DLF=data.json",
+  "bytes": 5948
+ },
+ {
+  "name": "state_L06_C_2021",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2021",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2021&DLF=data.json",
+  "bytes": 6032
+ },
+ {
+  "name": "state_L03_C_2022",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2022",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2022&DLF=data.json",
+  "bytes": 5446
+ },
+ {
+  "name": "state_L03_R_2022",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2022",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2022&DLF=data.json",
+  "bytes": 6707
+ },
+ {
+  "name": "state_L01_C_2022",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2022",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2022&DLF=data.json",
+  "bytes": 5440
+ },
+ {
+  "name": "state_L04_C_2022",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2022",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2022&DLF=data.json",
+  "bytes": 5393
+ },
+ {
+  "name": "state_L06_C_2022",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2022",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2022&DLF=data.json",
+  "bytes": 5475
+ },
+ {
+  "name": "state_L03_C_2023",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2023",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2023&DLF=data.json",
+  "bytes": 5459
+ },
+ {
+  "name": "state_L03_R_2023",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2023",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2023&DLF=data.json",
+  "bytes": 6723
+ },
+ {
+  "name": "state_L01_C_2023",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2023",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2023&DLF=data.json",
+  "bytes": 5453
+ },
+ {
+  "name": "state_L04_C_2023",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2023",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2023&DLF=data.json",
+  "bytes": 5407
+ },
+ {
+  "name": "state_L06_C_2023",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2023",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2023&DLF=data.json",
+  "bytes": 5296
+ },
+ {
+  "name": "state_L03_C_2024",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2024&DLF=data.json",
+  "bytes": 1694
+ },
+ {
+  "name": "state_L03_R_2024",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2024&DLF=data.json",
+  "bytes": 2075
+ },
+ {
+  "name": "state_L01_C_2024",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2024&DLF=data.json",
+  "bytes": 1694
+ },
+ {
+  "name": "state_L04_C_2024",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2024&DLF=data.json",
+  "bytes": 1680
+ },
+ {
+  "name": "state_L06_C_2024",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2024",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2024&DLF=data.json",
+  "bytes": 1700
+ },
+ {
+  "name": "state_L03_C_2025",
+  "params": "T=ZS&OU=L03&V=C&D=SINGLE&Y=2025",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=C&D=SINGLE&Y=2025&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L03_R_2025",
+  "params": "T=ZS&OU=L03&V=R&D=SINGLE&Y=2025",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L03&V=R&D=SINGLE&Y=2025&DLF=data.json",
+  "bytes": 167
+ },
+ {
+  "name": "state_L01_C_2025",
+  "params": "T=ZS&OU=L01&V=C&D=SINGLE&Y=2025",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L01&V=C&D=SINGLE&Y=2025&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L04_C_2025",
+  "params": "T=ZS&OU=L04&V=C&D=SINGLE&Y=2025",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L04&V=C&D=SINGLE&Y=2025&DLF=data.json",
+  "bytes": 136
+ },
+ {
+  "name": "state_L06_C_2025",
+  "params": "T=ZS&OU=L06&V=C&D=SINGLE&Y=2025",
+  "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure?T=ZS&OU=L06&V=C&D=SINGLE&Y=2025&DLF=data.json",
+  "bytes": 136
+ }
+]

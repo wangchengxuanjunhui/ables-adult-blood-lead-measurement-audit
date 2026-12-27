@@ -1,0 +1,4 @@
+Source: https://www.cdc.gov/niosh/lead/programs/ (fetched 2026-12-27 via web_fetch, HTTP 200)
+"Any state can participate - currently, 37 states contribute data."
+"Each year, participating states submit: All blood lead levels (BLLs); Workplace data; Demographic information."
+"Data submission to the ABLES Program is voluntary and completed through data sharing agreements with state agencies or their bona fide agents." (Federal Register 2024-11589, cached)

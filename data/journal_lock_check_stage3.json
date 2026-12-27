@@ -1,0 +1,282 @@
+{
+  "checked_at": "2026-12-27T17:03:19",
+  "locks_updated": "2026-12-27T16:03:00",
+  "lock_file_sha256": "b08a2fc5706409539d85ce048d6e9fd71d6b58d83a66f17a894d3016571f0566",
+  "lock_count": 65,
+  "ledger_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\投稿台账.md",
+  "ledger_sha256": "001e35dc7b1f15e5221391482c5bef0c929021d85232a0f8d7808f1d2f7b0757",
+  "ledger_lines": 1218,
+  "outlets_top": {
+    "Industrial Health": 16,
+    "煤矿安全": 3,
+    "Scientific Reports": 2,
+    "International Archives of Occupational and Environmental Health": 2,
+    "mtbzkb@163.com": 2,
+    "Fire Safety Journal": 2,
+    "工业安全与环保": 1,
+    "Air Quality, Atmosphere & Health": 1,
+    "Annals of Work Exposures and Health": 1,
+    "Journal of Loss Prevention in the Process Industries": 1,
+    "Results in Engineering": 1,
+    "AIP Advances": 1,
+    "dadi@peopledaily.cn": 1,
+    "njrbfyqh@sina.com": 1,
+    "canglang2049@126.com": 1,
+    "jybqyjy@sina.com": 1,
+    "xzfhtwxds@163.com": 1,
+    "yjbfukan@163.com": 1,
+    "198030238@qq.com": 1,
+    "331880092@qq.com": 1
+  },
+  "target_keyword_lock_hits": [
+    {
+      "title": "NHANES 职业体力活动",
+      "targets": {
+        "International Archives of Occupational and Environmental Health": {
+          "outlet": "International Archives of Occupational and Environmental Health",
+          "ref": "IAOE-D-26-01483",
+          "submitted": "2026-12-12"
+        }
+      },
+      "state": "released",
+      "kind": "journal"
+    },
+    {
+      "title": "AWEH OEL 反事实框架",
+      "targets": {
+        "Annals of Work Exposures and Health": {
+          "outlet": "Annals of Work Exposures and Health",
+          "ref": "ANNWEH-26-0353",
+          "submitted": "2026-12-01"
+        }
+      },
+      "state": "released",
+      "kind": "journal"
+    },
+    {
+      "title": "Material agents of the contact mode in occupational accidents: cross-country composition of 21 categories and within-country-year fatal-to-non-fatal severity gradients in reporting-complete European countries, 2014 and 2024",
+      "targets": {
+        "International Archives of Occupational and Environmental Health": {
+          "outlet": "International Archives of Occupational and Environmental Health",
+          "ref": "IAOE-D-26-01586",
+          "submitted": "2026-12-27"
+        }
+      },
+      "state": "locked",
+      "kind": "journal"
+    },
+    {
+      "title": "Measurement audit of recognized occupational diseases in the EU, 2013–2023",
+      "targets": {
+        "Occupational Medicine": {
+          "outlet": "Occupational Medicine",
+          "ref": "OM-26-OP-448",
+          "submitted": "2026-12-27"
+        }
+      },
+      "state": "locked",
+      "kind": "journal"
+    },
+    {
+      "title": "Time of day of fatal occupational injuries in the United States, 2011–2022: a consistency and availability audit of the time-of-injury field in the NIOSH Worker Health Charts",
+      "targets": {
+        "Journal of Occupational Health": {
+          "outlet": "Journal of Occupational Health",
+          "ref": "JOH-2026-0875-OA",
+          "submitted": "2026-12-27"
+        }
+      },
+      "state": "locked",
+      "kind": "journal"
+    }
+  ],
+  "target_keyword_ledger_hits": [
+    {
+      "line": 582,
+      "text": "- 刊：International Archives of Occupational and Environmental Health（Springer，Editorial Manager：editorialmanager.com/iaoe）"
+    },
+    {
+      "line": 604,
+      "text": "- **IAOE-D-26-01483**：稿件 submitted 到 International Archives of Occupational and Environmental Health，已收到 Submission Confirmation（学校邮箱）与 \"Your PDF Has Been Built\"（EMID:89...）回执；编辑部说明因编辑变动处理略有延迟。"
+    },
+    {
+      "line": 1110,
+      "text": "- **期刊**：International Archives of Occupational and Environmental Health（IAOEH，Springer，ISSN 0340-0131 / 1432-1246；SCIE，非 Top；JCR 分区待核（记录 Q2，160/443，ablesci 聚合页）；中科院医学 3 区（2025，二手）；IF 2.7（2026 记录，待官网复核）；订阅制不收 APC；来源 期刊登记表 2026-12-08）"
+    },
+    {
+      "line": 1118,
+      "text": "- **锁**：已上锁（journal，International Archives of Occupational and Environmental Health，IAOE-D-26-01586，2026-12-27T02:2x）"
+    },
+    {
+      "line": 1168,
+      "text": "- **系统元数据**：Article Type Original research；Title 逐字一致；摘要 250 词；Subject Areas 主 Occupational Medicine，附 Public Health 与 Epidemiology；Special issue 未选；Alternative journal Not applicable；Word count 2997；Research Checklist Yes；Exclusive Licence 勾选，sole author；关键词 6 个（Occupational injury < Mechanism、Moto"
+    },
+    {
+      "line": 1191,
+      "text": "## 2026-12-27 13:35｜B-15 移交稿 阶段3-B-职业病登记测量审计（Eurostat EODS 2013–2023 测量审计）投 Occupational Medicine（稿号 OM-26-OP-448）"
+    },
+    {
+      "line": 1194,
+      "text": "- **稿源**：论文流水线 阶段3-B-职业病登记测量审计（B-15 移交稿；作者 10:57 决定放弃 JOMT 处理费改投 OM）；投稿版式件 `投稿包_OM_v1/OM_Main_document_anonymous.docx`（1,057,852 字节，SHA-256 d203a029…85febf，11 页 proof，内含 Table 1–2 与 Figure 1–3 置于 References 之后）、`OM_Title_page.docx`（37,393 字节 e57890b2…10ae6）、`OM_Supplementary_Appendix.docx`（50,360 字节"
+    },
+    {
+      "line": 1195,
+      "text": "- **期刊**：Occupational Medicine（Oxford University Press，代表 Society of Occupational Medicine；ISSN 1351-0711，eISSN 1470-7926；SCIE、MEDLINE、PubMed Central、Scopus、Embase；JCR 2025 IF 3.2，Public, Environmental & Occupational Health Q2 120/443；中科院 2025 医学 2 区 / 新锐 2026 医学 2 区，非 Top；混合期刊订阅路线无版面费；官方自报接受率 13%，含"
+    },
+    {
+      "line": 1199,
+      "text": "- **系统元数据**：Original Paper；Title 逐字一致；Abstract 五标题 239 词（ScholarOne 计数 225/250）；Special Issue N/A；AI 政策确认勾选并填披露（AI-based writing assistant 仅语言准备与编辑，作者设计/分析/核验全部内容）；Subject Categories：Occupational medicine、Health information and reporting 1068 < Framework for practice；Keywords 6：occupational disease、"
+    },
+    {
+      "line": 1202,
+      "text": "- **锁**：已上锁（journal，Occupational Medicine，ref OM-26-OP-448，2026-12-27）"
+    },
+    {
+      "line": 1206,
+      "text": "## 2026-12-27 16:04｜B-18 移交稿 阶段3-B-职业伤害时点（NIOSH WHC 致命职业伤害时点测量审计）投 Journal of Occupational Health（稿号 JOH-2026-0875-OA）"
+    },
+    {
+      "line": 1210,
+      "text": "- **期刊**：Journal of Occupational Health（Oxford University Press 代表日本产业卫生学会 JSOH；ISSN 1341-9145，eISSN 1348-9585；SCIE 收录；JCR Q2（2025 二手）；医学 4 区（维普 2026）；非 Top；IF 2.8（2025 二手）；全 OA，非会员 APC USD 1,250 经作者 10:57 批准；来源 目标刊推荐.md 与 期刊登记表 2026-12-27）"
+    },
+    {
+      "line": 1217,
+      "text": "- **锁**：已上锁（journal，Journal of Occupational Health，ref JOH-2026-0875-OA，2026-12-27）"
+    }
+  ],
+  "JOMT_lock_hits": [],
+  "JOMT_ledger_hits": [
+    {
+      "line": 1194,
+      "text": "- **稿源**：论文流水线 阶段3-B-职业病登记测量审计（B-15 移交稿；作者 10:57 决定放弃 JOMT 处理费改投 OM）；投稿版式件 `投稿包_OM_v1/OM_Main_document_anonymous.docx`（1,057,852 字节，SHA-256 d203a029…85febf，11 页 proof，内含 Table 1–2 与 Figure 1–3 置于 References 之后）、`OM_Title_page.docx`（37,393 字节 e57890b2…10ae6）、`OM_Supplementary_Appendix.docx`（50,360 字节"
+    }
+  ],
+  "JOMT_ledger_hit_interpretation": [
+    {
+      "line": 1194,
+      "active_submission": false,
+      "why": "historical narrative: EODS B-15 handover note says the author gave up JOMT handling fee and submitted to Occupational Medicine; not an active JOMT submission"
+    }
+  ],
+  "JOMT_active_ledger_hits": 0,
+  "JOMT_available": true,
+  "candidates": {
+    "JOMT": {
+      "lock_n": 0,
+      "lock_states": [],
+      "ledger_n": 0,
+      "ledger_lines": []
+    },
+    "AWEH": {
+      "lock_n": 1,
+      "lock_states": [
+        {
+          "state": "released",
+          "targets": {
+            "Annals of Work Exposures and Health": {
+              "outlet": "Annals of Work Exposures and Health",
+              "ref": "ANNWEH-26-0353",
+              "submitted": "2026-12-01"
+            }
+          }
+        }
+      ],
+      "ledger_n": 0,
+      "ledger_lines": []
+    },
+    "OEM": {
+      "lock_n": 0,
+      "lock_states": [],
+      "ledger_n": 0,
+      "ledger_lines": []
+    },
+    "OM": {
+      "lock_n": 1,
+      "lock_states": [
+        {
+          "state": "locked",
+          "targets": {
+            "Occupational Medicine": {
+              "outlet": "Occupational Medicine",
+              "ref": "OM-26-OP-448",
+              "submitted": "2026-12-27"
+            }
+          }
+        }
+      ],
+      "ledger_n": 5,
+      "ledger_lines": [
+        1168,
+        1191,
+        1195,
+        1199,
+        1202
+      ]
+    },
+    "JOH": {
+      "lock_n": 1,
+      "lock_states": [
+        {
+          "state": "locked",
+          "targets": {
+            "Journal of Occupational Health": {
+              "outlet": "Journal of Occupational Health",
+              "ref": "JOH-2026-0875-OA",
+              "submitted": "2026-12-27"
+            }
+          }
+        }
+      ],
+      "ledger_n": 3,
+      "ledger_lines": [
+        1206,
+        1210,
+        1217
+      ]
+    },
+    "IJOMEH": {
+      "lock_n": 0,
+      "lock_states": [],
+      "ledger_n": 0,
+      "ledger_lines": []
+    },
+    "IAOEH": {
+      "lock_n": 2,
+      "lock_states": [
+        {
+          "state": "released",
+          "targets": {
+            "International Archives of Occupational and Environmental Health": {
+              "outlet": "International Archives of Occupational and Environmental Health",
+              "ref": "IAOE-D-26-01483",
+              "submitted": "2026-12-12"
+            }
+          }
+        },
+        {
+          "state": "locked",
+          "targets": {
+            "International Archives of Occupational and Environmental Health": {
+              "outlet": "International Archives of Occupational and Environmental Health",
+              "ref": "IAOE-D-26-01586",
+              "submitted": "2026-12-27"
+            }
+          }
+        }
+      ],
+      "ledger_n": 4,
+      "ledger_lines": [
+        582,
+        604,
+        1110,
+        1118
+      ]
+    },
+    "SHAW": {
+      "lock_n": 0,
+      "lock_states": [],
+      "ledger_n": 0,
+      "ledger_lines": []
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+ "task": "B-29",
+ "stage": 2,
+ "generated_at": "2026-12-27T16:53:56",
+ "method": "Independent re-read of all 240 cached ABLES JSON files; cell-by-cell recomputation of six panels; independent state-by-state MMWR Table 7 parser; separately written OLS HC1 and Poisson GLM IRLS; compared against panels, results_stage2.json and build_meta.json.",
+ "assertions_total": 10208,
+ "assertions_failed": 0,
+ "assertions_by_group": {
+  "freeze": {
+   "total": 735,
+   "failed": 0
+  },
+  "parse": {
+   "total": 5,
+   "failed": 0
+  },
+  "panel_annual": {
+   "total": 301,
+   "failed": 0
+  },
+  "panel_state": {
+   "total": 7108,
+   "failed": 0
+  },
+  "panel_threshold": {
+   "total": 331,
+   "failed": 0
+  },
+  "panel_same7": {
+   "total": 196,
+   "failed": 0
+  },
+  "panel_balanced6": {
+   "total": 196,
+   "failed": 0
+  },
+  "mmwr_parse": {
+   "total": 312,
+   "failed": 0
+  },
+  "common_state": {
+   "total": 166,
+   "failed": 0
+  },
+  "trends": {
+   "total": 280,
+   "failed": 0
+  },
+  "changes": {
+   "total": 63,
+   "failed": 0
+  },
+  "rate_changes": {
+   "total": 45,
+   "failed": 0
+  },
+  "trends_subset": {
+   "total": 152,
+   "failed": 0
+  },
+  "changes_subset": {
+   "total": 132,
+   "failed": 0
+  },
+  "res_gap": {
+   "total": 40,
+   "failed": 0
+  },
+  "thresholds_common": {
+   "total": 105,
+   "failed": 0
+  },
+  "boundary": {
+   "total": 3,
+   "failed": 0
+  },
+  "robustness": {
+   "total": 32,
+   "failed": 0
+  },
+  "verdict": {
+   "total": 6,
+   "failed": 0
+  }
+ },
+ "failures": [],
+ "status": "PASS",
+ "files_checked": [
+  "build_meta.json",
+  "mmwr_table7_parsed.json",
+  "annual_panel.csv",
+  "state_year_panel.csv",
+  "threshold_panel.csv",
+  "same7_panel.csv",
+  "balanced6_panel.csv",
+  "common_state_2010_panel.csv",
+  "results_stage2.json"
+ ]
+}

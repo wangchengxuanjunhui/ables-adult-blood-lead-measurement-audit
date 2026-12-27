@@ -1,0 +1,8772 @@
+{
+ "task": "B-29",
+ "stage": 2,
+ "documents": [
+  "分析计划.md",
+  "数据字典.md",
+  "结果.md"
+ ],
+ "checks_total": 858,
+ "checks_failed": 0,
+ "status": "PASS",
+ "checks": [
+  {
+   "name": "meta_n_inputs",
+   "value": 240,
+   "matched_tokens": [
+    "240"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "meta_total_bytes",
+   "value": 1089598,
+   "matched_tokens": [
+    "1,089,598"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "agg_sha_plan",
+   "token": "cec72d647f4257e304d9c874b73ae8b15f152d8813d668a6c2d92caccaca7f17",
+   "doc": "分析计划.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "agg_sha_dict",
+   "token": "cec72d647f4257e304d9c874b73ae8b15f152d8813d668a6c2d92caccaca7f17",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "panel_sha_dict_annual_panel.csv",
+   "token": "462e420d3354b58a94c3c4523cb57862accb517402e0c3b683dd565c7fd63305",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "panel_sha_dict_state_year_panel.csv",
+   "token": "6e2296591191ef0e62ff89b129623779a33a5f01cfa0113d6444615972fdc9e7",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "panel_sha_dict_threshold_panel.csv",
+   "token": "67136c2582ebc761a051fd526fcadc573f2887ed69dd97f614b329e2db445c42",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "panel_sha_dict_same7_panel.csv",
+   "token": "a171262d9835eb831d173e883bb29f0c0d8151f52298ef5f56ba90d296d6f14e",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "panel_sha_dict_balanced6_panel.csv",
+   "token": "ade421743b4ef90d0bd583ec351381a2ef1d369cc10a183872a55d0529b9d92f",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "panel_sha_dict_common_state_2010_panel.csv",
+   "token": "6a94557e496eccaa9d1ce46efa3d84d3a824ef595fe8676ac39a668a3c101e87",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "panel_rows_state_year_panel.csv",
+   "value": 630,
+   "matched_tokens": [
+    "630"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "panel_rows_threshold_panel.csv",
+   "value": 90,
+   "matched_tokens": [
+    "90"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "panel_rows_same7_panel.csv",
+   "value": 15,
+   "matched_tokens": [
+    "15"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "panel_rows_balanced6_panel.csv",
+   "value": 15,
+   "matched_tokens": [
+    "15"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "panel_rows_common_state_2010_panel.csv",
+   "value": 41,
+   "matched_tokens": [
+    "41"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "whc_page_sha",
+   "token": "e0f003d100b47f03fa0d88cb1499bc45189b738465047fef887167e5e5679413",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "whc_page_bytes",
+   "value": 100258,
+   "matched_tokens": [
+    "100,258"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "results_sha",
+   "token": "08b7ed7092cfc9c6b8d5b337c7f0bcc5e67a761c1299a630b96bf47ff49c86b8",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "assertions_main",
+   "value": 116,
+   "matched_tokens": [
+    "116"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "assertions_verify",
+   "value": 10208,
+   "matched_tokens": [
+    "10,208"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "assertions_zero_fail",
+   "detail": "",
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "dict_annual_sha",
+   "token": "462e420d3354b58a94c3c4523cb57862accb517402e0c3b683dd565c7fd63305",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "dict_state_sha",
+   "token": "6e2296591191ef0e62ff89b129623779a33a5f01cfa0113d6444615972fdc9e7",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "dict_thr_sha",
+   "token": "67136c2582ebc761a051fd526fcadc573f2887ed69dd97f614b329e2db445c42",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "dict_same7_sha",
+   "token": "a171262d9835eb831d173e883bb29f0c0d8151f52298ef5f56ba90d296d6f14e",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "dict_bal6_sha",
+   "token": "ade421743b4ef90d0bd583ec351381a2ef1d369cc10a183872a55d0529b9d92f",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "dict_common_sha",
+   "token": "6a94557e496eccaa9d1ce46efa3d84d3a824ef595fe8676ac39a668a3c101e87",
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "dict_bytes_annual_panel.csv",
+   "value": 3862,
+   "matched_tokens": [
+    "3,862"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_bytes_state_year_panel.csv",
+   "value": 49507,
+   "matched_tokens": [
+    "49,507"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_bytes_threshold_panel.csv",
+   "value": 6054,
+   "matched_tokens": [
+    "6,054"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_bytes_same7_panel.csv",
+   "value": 1824,
+   "matched_tokens": [
+    "1,824"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_bytes_balanced6_panel.csv",
+   "value": 1784,
+   "matched_tokens": [
+    "1,784"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_bytes_common_state_2010_panel.csv",
+   "value": 2508,
+   "matched_tokens": [
+    "2,508"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_annual_ncols",
+   "value": 28,
+   "matched_tokens": [
+    "28"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_state_ncols",
+   "value": 14,
+   "matched_tokens": [
+    "14"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_same7_ncols",
+   "value": 19,
+   "matched_tokens": [
+    "19"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "dict_common_ncols",
+   "value": 11,
+   "matched_tokens": [
+    "11"
+   ],
+   "doc": "数据字典.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_L03_cases",
+   "value": 27987,
+   "matched_tokens": [
+    "27,987"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_L03_rate",
+   "value": 23.218,
+   "matched_tokens": [
+    "23.218",
+    "23"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_states_L03",
+   "value": 38,
+   "matched_tokens": [
+    "38"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_L01_cases",
+   "value": 25958,
+   "matched_tokens": [
+    "25,958"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_res_gap",
+   "value": 2029,
+   "matched_tokens": [
+    "2,029"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_res_gap_pct",
+   "value": 7.25,
+   "matched_tokens": [
+    "7.25",
+    "+7",
+    "7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_L04_cases",
+   "value": 8876,
+   "matched_tokens": [
+    "8,876"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_L06_cases",
+   "value": 34989,
+   "matched_tokens": [
+    "34,989"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_ratio_L03_L04",
+   "value": 3.153,
+   "matched_tokens": [
+    "3.153",
+    "3.15",
+    "+3"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_ratio_L06_L03",
+   "value": 1.25,
+   "matched_tokens": [
+    "1.25",
+    "+1",
+    "1"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_L03_cases",
+   "value": 23184,
+   "matched_tokens": [
+    "23,184"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_L03_rate",
+   "value": 17.462,
+   "matched_tokens": [
+    "17.462",
+    "17.46",
+    "17"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_states_L03",
+   "value": 32,
+   "matched_tokens": [
+    "32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_L01_cases",
+   "value": 22355,
+   "matched_tokens": [
+    "22,355"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_res_gap",
+   "value": 829,
+   "matched_tokens": [
+    "829"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_res_gap_pct",
+   "value": 3.576,
+   "matched_tokens": [
+    "3.576",
+    "+4",
+    "4"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_L04_cases",
+   "value": 3702,
+   "matched_tokens": [
+    "3,702"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_L06_cases",
+   "value": 33794,
+   "matched_tokens": [
+    "33,794"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_ratio_L03_L04",
+   "value": 6.263,
+   "matched_tokens": [
+    "6.263",
+    "6.26",
+    "+6"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_ratio_L06_L03",
+   "value": 1.458,
+   "matched_tokens": [
+    "1.458",
+    "+1",
+    "1"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_L03_cases",
+   "value": 17425,
+   "matched_tokens": [
+    "17,425"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_L03_rate",
+   "value": 14.01,
+   "matched_tokens": [
+    "14.01",
+    "14"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_states_L03",
+   "value": 32,
+   "matched_tokens": [
+    "32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_L01_cases",
+   "value": 16832,
+   "matched_tokens": [
+    "16,832"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_res_gap",
+   "value": 593,
+   "matched_tokens": [
+    "593"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_res_gap_pct",
+   "value": 3.403,
+   "matched_tokens": [
+    "3.403",
+    "3.40",
+    "+3"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_L04_cases",
+   "value": 2513,
+   "matched_tokens": [
+    "2,513"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_L06_cases",
+   "value": 31861,
+   "matched_tokens": [
+    "31,861"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_ratio_L03_L04",
+   "value": 6.934,
+   "matched_tokens": [
+    "6.934",
+    "6.93",
+    "+7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2020_ratio_L06_L03",
+   "value": 1.829,
+   "matched_tokens": [
+    "1.829",
+    "2"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_L03_cases",
+   "value": 17039,
+   "matched_tokens": [
+    "17,039"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_L03_rate",
+   "value": 13.534,
+   "matched_tokens": [
+    "13.534",
+    "13.53",
+    "14"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_states_L03",
+   "value": 27,
+   "matched_tokens": [
+    "27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_L01_cases",
+   "value": 16277,
+   "matched_tokens": [
+    "16,277"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_res_gap",
+   "value": 762,
+   "matched_tokens": [
+    "762"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_res_gap_pct",
+   "value": 4.472,
+   "matched_tokens": [
+    "4.472",
+    "4.47",
+    "+4"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_L04_cases",
+   "value": 2531,
+   "matched_tokens": [
+    "2,531"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_L06_cases",
+   "value": 33332,
+   "matched_tokens": [
+    "33,332"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_ratio_L03_L04",
+   "value": 6.732,
+   "matched_tokens": [
+    "6.732",
+    "6.73",
+    "+7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2022_ratio_L06_L03",
+   "value": 1.956,
+   "matched_tokens": [
+    "1.956",
+    "2"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_L03_cases",
+   "value": 15534,
+   "matched_tokens": [
+    "15,534"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_L03_rate",
+   "value": 12.533,
+   "matched_tokens": [
+    "12.533",
+    "12.53",
+    "13"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_states_L03",
+   "value": 27,
+   "matched_tokens": [
+    "27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_L01_cases",
+   "value": 14880,
+   "matched_tokens": [
+    "14,880"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_res_gap",
+   "value": 654,
+   "matched_tokens": [
+    "654"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_res_gap_pct",
+   "value": 4.21,
+   "matched_tokens": [
+    "4.210",
+    "4.21",
+    "+4"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_L04_cases",
+   "value": 2364,
+   "matched_tokens": [
+    "2,364"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_L06_cases",
+   "value": 30606,
+   "matched_tokens": [
+    "30,606"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_ratio_L03_L04",
+   "value": 6.571,
+   "matched_tokens": [
+    "6.571",
+    "6.57",
+    "+7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_ratio_L06_L03",
+   "value": 1.97,
+   "matched_tokens": [
+    "1.97",
+    "2"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_L03_cases",
+   "value": 3437,
+   "matched_tokens": [
+    "3,437"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_L03_rate",
+   "value": 8.766,
+   "matched_tokens": [
+    "8.766",
+    "+9",
+    "9"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_states_L03",
+   "value": 7,
+   "matched_tokens": [
+    "+7",
+    "7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_L01_cases",
+   "value": 3396,
+   "matched_tokens": [
+    "3,396"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_res_gap",
+   "value": 41,
+   "matched_tokens": [
+    "41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_res_gap_pct",
+   "value": 1.193,
+   "matched_tokens": [
+    "1.193",
+    "1.19",
+    "+1"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_L04_cases",
+   "value": 532,
+   "matched_tokens": [
+    "532"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_L06_cases",
+   "value": 7691,
+   "matched_tokens": [
+    "7,691"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_ratio_L03_L04",
+   "value": 6.46,
+   "matched_tokens": [
+    "6.46",
+    "+6",
+    "6"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_ratio_L06_L03",
+   "value": 2.238,
+   "matched_tokens": [
+    "2.238",
+    "2.24",
+    "2"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2010_den",
+   "value": 120539991,
+   "matched_tokens": [
+    "120,539,991"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2019_den",
+   "value": 132769785,
+   "matched_tokens": [
+    "132,769,785"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2023_den",
+   "value": 123948687,
+   "matched_tokens": [
+    "123,948,687"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "annual_key_2024_den",
+   "value": 39207331,
+   "matched_tokens": [
+    "39,207,331"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2010_L05",
+   "value": 31890,
+   "matched_tokens": [
+    "31,890"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2010_r51",
+   "value": 1.2285,
+   "matched_tokens": [
+    "1.228"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2019_L05",
+   "value": 32356,
+   "matched_tokens": [
+    "32,356"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2019_r51",
+   "value": 1.4474,
+   "matched_tokens": [
+    "1.447",
+    "1.45"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2020_L05",
+   "value": 30611,
+   "matched_tokens": [
+    "30,611"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2020_r51",
+   "value": 1.8186,
+   "matched_tokens": [
+    "1.819",
+    "1.82"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2022_L05",
+   "value": 31511,
+   "matched_tokens": [
+    "31,511"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2022_r51",
+   "value": 1.9359,
+   "matched_tokens": [
+    "1.936"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2023_L05",
+   "value": 29385,
+   "matched_tokens": [
+    "29,385"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2023_r51",
+   "value": 1.9748,
+   "matched_tokens": [
+    "1.975",
+    "1.97"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2024_L05",
+   "value": 7310,
+   "matched_tokens": [
+    "7,310"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thr_table_2024_r51",
+   "value": 2.1525,
+   "matched_tokens": [
+    "2.152",
+    "2.15"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2024_pct_change",
+   "value": -87.72,
+   "matched_tokens": [
+    "−87.72",
+    "87.72"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2024_ci95_low",
+   "value": -88.15,
+   "matched_tokens": [
+    "−88.15",
+    "88.15"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2024_ci95_high",
+   "value": -87.28,
+   "matched_tokens": [
+    "−87.28",
+    "87.28"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2023_pct_change",
+   "value": -44.5,
+   "matched_tokens": [
+    "−44.50",
+    "44.50"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2023_ci95_low",
+   "value": -45.57,
+   "matched_tokens": [
+    "−45.57",
+    "45.57"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2023_ci95_high",
+   "value": -43.4,
+   "matched_tokens": [
+    "−43.40",
+    "43.40"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2019_pct_change",
+   "value": -17.16,
+   "matched_tokens": [
+    "17.16"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2019_ci95_low",
+   "value": -18.59,
+   "matched_tokens": [
+    "−18.59",
+    "18.59"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2010_2019_ci95_high",
+   "value": -15.71,
+   "matched_tokens": [
+    "−15.71",
+    "15.71"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2019_2020_pct_change",
+   "value": -24.84,
+   "matched_tokens": [
+    "24.84"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2019_2020_ci95_low",
+   "value": -26.3,
+   "matched_tokens": [
+    "−26.30",
+    "26.30"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2019_2020_ci95_high",
+   "value": -23.35,
+   "matched_tokens": [
+    "−23.35",
+    "23.35"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2023_2024_pct_change",
+   "value": -77.87,
+   "matched_tokens": [
+    "77.87"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2023_2024_ci95_low",
+   "value": -78.68,
+   "matched_tokens": [
+    "−78.68",
+    "78.68"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2023_2024_ci95_high",
+   "value": -77.04,
+   "matched_tokens": [
+    "−77.04",
+    "77.04"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2011_2023_pct_change",
+   "value": -37.27,
+   "matched_tokens": [
+    "−37.27",
+    "37.27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2011_2023_ci95_low",
+   "value": -38.52,
+   "matched_tokens": [
+    "−38.52",
+    "38.52"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2011_2023_ci95_high",
+   "value": -36.0,
+   "matched_tokens": [
+    "−36.00",
+    "36.00"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L03_C_2011_2024_pct_change",
+   "value": -86.12,
+   "matched_tokens": [
+    "−86.12",
+    "86.12"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2010_2023_pct_change",
+   "value": -42.68,
+   "matched_tokens": [
+    "42.68"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2010_2023_ci95_low",
+   "value": -43.82,
+   "matched_tokens": [
+    "−43.82",
+    "43.82"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2010_2023_ci95_high",
+   "value": -41.51,
+   "matched_tokens": [
+    "−41.51",
+    "41.51"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2023_2024_pct_change",
+   "value": -77.18,
+   "matched_tokens": [
+    "77.18"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2023_2024_ci95_low",
+   "value": -78.01,
+   "matched_tokens": [
+    "−78.01",
+    "78.01"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2023_2024_ci95_high",
+   "value": -76.31,
+   "matched_tokens": [
+    "−76.31",
+    "76.31"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2011_2023_pct_change",
+   "value": -32.92,
+   "matched_tokens": [
+    "32.92"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2011_2023_ci95_low",
+   "value": -34.3,
+   "matched_tokens": [
+    "−34.30",
+    "34.30"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L01_C_2011_2023_ci95_high",
+   "value": -31.51,
+   "matched_tokens": [
+    "−31.51",
+    "31.51"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2010_2024_pct_change",
+   "value": -94.01,
+   "matched_tokens": [
+    "94.01"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2010_2024_ci95_low",
+   "value": -94.51,
+   "matched_tokens": [
+    "−94.51",
+    "94.51"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2010_2024_ci95_high",
+   "value": -93.46,
+   "matched_tokens": [
+    "−93.46",
+    "93.46"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2010_2023_pct_change",
+   "value": -73.37,
+   "matched_tokens": [
+    "73.37"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2010_2023_ci95_low",
+   "value": -74.55,
+   "matched_tokens": [
+    "−74.55",
+    "74.55"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2010_2023_ci95_high",
+   "value": -72.13,
+   "matched_tokens": [
+    "−72.13",
+    "72.13"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2011_2023_pct_change",
+   "value": -71.98,
+   "matched_tokens": [
+    "71.98"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2011_2023_ci95_low",
+   "value": -73.23,
+   "matched_tokens": [
+    "−73.23",
+    "73.23"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L04_C_2011_2023_ci95_high",
+   "value": -70.67,
+   "matched_tokens": [
+    "−70.67",
+    "70.67"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2010_2024_pct_change",
+   "value": -78.02,
+   "matched_tokens": [
+    "78.02"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2010_2024_ci95_low",
+   "value": -78.55,
+   "matched_tokens": [
+    "−78.55",
+    "78.55"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2010_2024_ci95_high",
+   "value": -77.47,
+   "matched_tokens": [
+    "−77.47",
+    "77.47"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2010_2023_pct_change",
+   "value": -12.53,
+   "matched_tokens": [
+    "12.53"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2010_2023_ci95_low",
+   "value": -13.86,
+   "matched_tokens": [
+    "−13.86",
+    "13.86"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2010_2023_ci95_high",
+   "value": -11.17,
+   "matched_tokens": [
+    "−11.17",
+    "11.17"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2011_2023_pct_change",
+   "value": -5.26,
+   "matched_tokens": [
+    "5.26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2011_2023_ci95_low",
+   "value": -6.73,
+   "matched_tokens": [
+    "−6.73",
+    "6.73"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L06_C_2011_2023_ci95_high",
+   "value": -3.76,
+   "matched_tokens": [
+    "−3.76",
+    "3.76"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L05_C_2010_2023_pct_change",
+   "value": -7.86,
+   "matched_tokens": [
+    "7.86"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L05_C_2010_2023_ci95_low",
+   "value": -9.3,
+   "matched_tokens": [
+    "−9.30",
+    "9.30"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "chg_L05_C_2010_2023_ci95_high",
+   "value": -6.38,
+   "matched_tokens": [
+    "−6.38",
+    "6.38"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2010_2024_pct_change",
+   "value": -62.24,
+   "matched_tokens": [
+    "−62.24",
+    "62.24"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2010_2024_ci95_low",
+   "value": -63.56,
+   "matched_tokens": [
+    "−63.56",
+    "63.56"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2010_2024_ci95_high",
+   "value": -60.88,
+   "matched_tokens": [
+    "−60.88",
+    "60.88"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2010_2023_pct_change",
+   "value": -46.02,
+   "matched_tokens": [
+    "−46.02",
+    "46.02"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2010_2023_ci95_low",
+   "value": -47.07,
+   "matched_tokens": [
+    "−47.07",
+    "47.07"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2010_2023_ci95_high",
+   "value": -44.95,
+   "matched_tokens": [
+    "−44.95",
+    "44.95"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2019_2020_pct_change",
+   "value": -19.77,
+   "matched_tokens": [
+    "19.77"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2019_2020_ci95_low",
+   "value": -21.33,
+   "matched_tokens": [
+    "−21.33",
+    "21.33"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2019_2020_ci95_high",
+   "value": -18.17,
+   "matched_tokens": [
+    "−18.17",
+    "18.17"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2023_2024_pct_change",
+   "value": -30.05,
+   "matched_tokens": [
+    "30.05"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2023_2024_ci95_low",
+   "value": -32.59,
+   "matched_tokens": [
+    "−32.59",
+    "32.59"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2023_2024_ci95_high",
+   "value": -27.42,
+   "matched_tokens": [
+    "−27.42",
+    "27.42"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2011_2023_pct_change",
+   "value": -39.82,
+   "matched_tokens": [
+    "−39.82",
+    "39.82"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2011_2023_ci95_low",
+   "value": -41.01,
+   "matched_tokens": [
+    "−41.01",
+    "41.01"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rchg_L03_R_2011_2023_ci95_high",
+   "value": -38.6,
+   "matched_tokens": [
+    "−38.60",
+    "38.60"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2023_annual_pct_change",
+   "value": -3.603,
+   "matched_tokens": [
+    "−3.603",
+    "3.603"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2023_ci95_low",
+   "value": -4.423,
+   "matched_tokens": [
+    "−4.423",
+    "4.423"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2023_ci95_high",
+   "value": -2.775,
+   "matched_tokens": [
+    "−2.775",
+    "2.775"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2023_r2",
+   "value": 0.794,
+   "matched_tokens": [
+    "0.794"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2024_annual_pct_change",
+   "value": -7.225,
+   "matched_tokens": [
+    "−7.225",
+    "7.225"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2024_ci95_low",
+   "value": -13.048,
+   "matched_tokens": [
+    "−13.048",
+    "13.048"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2024_ci95_high",
+   "value": -1.011,
+   "matched_tokens": [
+    "−1.011",
+    "1.011"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2024_r2",
+   "value": 0.459,
+   "matched_tokens": [
+    "0.459"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2024_p",
+   "token": "0.023",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "trend_L03_C_2011_2023_annual_pct_change",
+   "value": -3.411,
+   "matched_tokens": [
+    "−3.411",
+    "3.411"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2011_2023_ci95_low",
+   "value": -4.275,
+   "matched_tokens": [
+    "−4.275",
+    "4.275"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2011_2023_ci95_high",
+   "value": -2.54,
+   "matched_tokens": [
+    "−2.540",
+    "2.540"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2011_2023_r2",
+   "value": 0.743,
+   "matched_tokens": [
+    "0.743"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2019_annual_pct_change",
+   "value": -1.917,
+   "matched_tokens": [
+    "−1.917",
+    "1.917"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2019_ci95_low",
+   "value": -3.617,
+   "matched_tokens": [
+    "−3.617",
+    "3.617"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2019_ci95_high",
+   "value": -0.188,
+   "matched_tokens": [
+    "−0.188",
+    "0.188"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2019_r2",
+   "value": 0.466,
+   "matched_tokens": [
+    "0.466"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2010_2019_p",
+   "token": "0.030",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "trend_L03_C_2019_2023_annual_pct_change",
+   "value": -7.903,
+   "matched_tokens": [
+    "−7.903",
+    "7.903"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2019_2023_ci95_low",
+   "value": -13.467,
+   "matched_tokens": [
+    "−13.467",
+    "13.467"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2019_2023_ci95_high",
+   "value": -1.981,
+   "matched_tokens": [
+    "−1.981",
+    "1.981"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2019_2023_r2",
+   "value": 0.684,
+   "matched_tokens": [
+    "0.684"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_C_2019_2023_p",
+   "token": "0.010",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "trend_L03_R_2010_2023_annual_pct_change",
+   "value": -4.098,
+   "matched_tokens": [
+    "−4.098",
+    "4.098"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_R_2010_2023_ci95_low",
+   "value": -4.707,
+   "matched_tokens": [
+    "−4.707",
+    "4.707"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_R_2010_2023_ci95_high",
+   "value": -3.484,
+   "matched_tokens": [
+    "−3.484",
+    "3.484"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_R_2010_2023_r2",
+   "value": 0.906,
+   "matched_tokens": [
+    "0.906"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_R_2011_2023_annual_pct_change",
+   "value": -3.886,
+   "matched_tokens": [
+    "−3.886",
+    "3.886"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_R_2011_2023_ci95_low",
+   "value": -4.461,
+   "matched_tokens": [
+    "−4.461",
+    "4.461"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_R_2011_2023_ci95_high",
+   "value": -3.306,
+   "matched_tokens": [
+    "−3.306",
+    "3.306"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L03_R_2011_2023_r2",
+   "value": 0.886,
+   "matched_tokens": [
+    "0.886"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L01_C_2010_2023_annual_pct_change",
+   "value": -3.251,
+   "matched_tokens": [
+    "−3.251",
+    "3.251"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L01_C_2010_2023_ci95_low",
+   "value": -4.209,
+   "matched_tokens": [
+    "−4.209",
+    "4.209"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L01_C_2010_2023_ci95_high",
+   "value": -2.283,
+   "matched_tokens": [
+    "−2.283",
+    "2.283"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L01_C_2010_2023_r2",
+   "value": 0.722,
+   "matched_tokens": [
+    "0.722"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L04_C_2010_2023_annual_pct_change",
+   "value": -10.491,
+   "matched_tokens": [
+    "−10.491",
+    "10.491"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L04_C_2010_2023_ci95_low",
+   "value": -11.595,
+   "matched_tokens": [
+    "−11.595",
+    "11.595"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L04_C_2010_2023_ci95_high",
+   "value": -9.373,
+   "matched_tokens": [
+    "−9.373",
+    "9.373"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L04_C_2010_2023_r2",
+   "value": 0.944,
+   "matched_tokens": [
+    "0.944"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L04_C_1994_2024_annual_pct_change",
+   "value": -6.116,
+   "matched_tokens": [
+    "−6.116",
+    "6.116"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L04_C_1994_2024_ci95_low",
+   "value": -8.135,
+   "matched_tokens": [
+    "−8.135",
+    "8.135"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L04_C_1994_2024_ci95_high",
+   "value": -4.053,
+   "matched_tokens": [
+    "−4.053",
+    "4.053"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L04_C_1994_2024_r2",
+   "value": 0.695,
+   "matched_tokens": [
+    "0.695"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L06_C_2010_2023_annual_pct_change",
+   "value": -0.263,
+   "matched_tokens": [
+    "−0.263",
+    "0.263"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L06_C_2010_2023_ci95_low",
+   "value": -0.974,
+   "matched_tokens": [
+    "−0.974",
+    "0.974"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L06_C_2010_2023_ci95_high",
+   "value": 0.452,
+   "matched_tokens": [
+    "0.452"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L06_C_2010_2023_r2",
+   "value": 0.039,
+   "matched_tokens": [
+    "0.039"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L06_C_2010_2023_p",
+   "token": "0.470",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "trend_L06_R_2010_2023_annual_pct_change",
+   "value": -4.473,
+   "matched_tokens": [
+    "−4.473",
+    "4.473"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L06_R_2010_2023_ci95_low",
+   "value": -5.078,
+   "matched_tokens": [
+    "−5.078",
+    "5.078"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L06_R_2010_2023_ci95_high",
+   "value": -3.864,
+   "matched_tokens": [
+    "−3.864",
+    "3.864"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L06_R_2010_2023_r2",
+   "value": 0.93,
+   "matched_tokens": [
+    "0.930"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L05_C_2010_2023_annual_pct_change",
+   "value": 0.313,
+   "matched_tokens": [
+    "0.313"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L05_C_2010_2023_ci95_low",
+   "value": -0.469,
+   "matched_tokens": [
+    "−0.469",
+    "0.469"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L05_C_2010_2023_ci95_high",
+   "value": 1.101,
+   "matched_tokens": [
+    "1.101"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L05_C_2010_2023_r2",
+   "value": 0.052,
+   "matched_tokens": [
+    "0.052"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "trend_L05_C_2010_2023_p",
+   "token": "0.433",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "p_lt_0.001",
+   "token": "<0.001",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "st24_CA_cases",
+   "value": 1120,
+   "matched_tokens": [
+    "1,120"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_CA_share",
+   "value": 32.59,
+   "matched_tokens": [
+    "32.59"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_TN_cases",
+   "value": 781,
+   "matched_tokens": [
+    "781"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_TN_share",
+   "value": 22.72,
+   "matched_tokens": [
+    "22.72"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_NC_cases",
+   "value": 509,
+   "matched_tokens": [
+    "509"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_NC_share",
+   "value": 14.81,
+   "matched_tokens": [
+    "14.81"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_MA_cases",
+   "value": 453,
+   "matched_tokens": [
+    "453"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_MA_share",
+   "value": 13.18,
+   "matched_tokens": [
+    "13.18"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_MI_cases",
+   "value": 371,
+   "matched_tokens": [
+    "371"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_MI_share",
+   "value": 10.79,
+   "matched_tokens": [
+    "10.79"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_WI_cases",
+   "value": 162,
+   "matched_tokens": [
+    "162"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_MT_cases",
+   "value": 41,
+   "matched_tokens": [
+    "41.0",
+    "41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_top5_share",
+   "value": 94.09,
+   "matched_tokens": [
+    "94.09",
+    "94"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "hhi_2010",
+   "value": 549.76,
+   "matched_tokens": [
+    "549.76"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5share_2010",
+   "value": 43.06,
+   "matched_tokens": [
+    "43.06"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_OH_cases",
+   "value": 2998,
+   "matched_tokens": [
+    "2,998"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_OH_share",
+   "value": 10.71,
+   "matched_tokens": [
+    "10.71"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_MO_cases",
+   "value": 2951,
+   "matched_tokens": [
+    "2,951"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_MO_share",
+   "value": 10.54,
+   "matched_tokens": [
+    "10.54"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_NY_cases",
+   "value": 2551,
+   "matched_tokens": [
+    "2,551"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_NY_share",
+   "value": 9.11,
+   "matched_tokens": [
+    "9.11"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_KY_cases",
+   "value": 1805,
+   "matched_tokens": [
+    "1,805"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_KY_share",
+   "value": 6.45,
+   "matched_tokens": [
+    "6.45"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_CA_cases",
+   "value": 1746,
+   "matched_tokens": [
+    "1,746"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2010_CA_share",
+   "value": 6.24,
+   "matched_tokens": [
+    "6.24"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "hhi_2019",
+   "value": 669.01,
+   "matched_tokens": [
+    "669.01"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5share_2019",
+   "value": 43.85,
+   "matched_tokens": [
+    "43.85"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_PA_cases",
+   "value": 3939,
+   "matched_tokens": [
+    "3,939"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_PA_share",
+   "value": 16.99,
+   "matched_tokens": [
+    "16.99"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_MO_cases",
+   "value": 1706,
+   "matched_tokens": [
+    "1,706"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_MO_share",
+   "value": 7.36,
+   "matched_tokens": [
+    "7.36"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_NY_cases",
+   "value": 1633,
+   "matched_tokens": [
+    "1,633"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_NY_share",
+   "value": 7.04,
+   "matched_tokens": [
+    "7.04"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_OH_cases",
+   "value": 1461,
+   "matched_tokens": [
+    "1,461"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_OH_share",
+   "value": 6.3,
+   "matched_tokens": [
+    "6.30"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_CA_cases",
+   "value": 1427,
+   "matched_tokens": [
+    "1,427"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2019_CA_share",
+   "value": 6.16,
+   "matched_tokens": [
+    "6.16"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "hhi_2023",
+   "value": 685.04,
+   "matched_tokens": [
+    "685.04"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5share_2023",
+   "value": 44.91,
+   "matched_tokens": [
+    "44.91"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_MO_cases",
+   "value": 2320,
+   "matched_tokens": [
+    "2,320"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_MO_share",
+   "value": 14.93,
+   "matched_tokens": [
+    "14.93"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_NY_cases",
+   "value": 1322,
+   "matched_tokens": [
+    "1,322"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_NY_share",
+   "value": 8.51,
+   "matched_tokens": [
+    "8.51"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_FL_cases",
+   "value": 1185,
+   "matched_tokens": [
+    "1,185"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_FL_share",
+   "value": 7.63,
+   "matched_tokens": [
+    "7.63"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_IL_cases",
+   "value": 1136,
+   "matched_tokens": [
+    "1,136"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_IL_share",
+   "value": 7.31,
+   "matched_tokens": [
+    "7.31"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_CA_cases",
+   "value": 1013,
+   "matched_tokens": [
+    "1,013"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2023_CA_share",
+   "value": 6.52,
+   "matched_tokens": [
+    "6.52"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "hhi_2024",
+   "value": 2111.42,
+   "matched_tokens": [
+    "2111.42"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5share_2024",
+   "value": 94.09,
+   "matched_tokens": [
+    "94.09"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_CA_cases",
+   "value": 1120,
+   "matched_tokens": [
+    "1,120"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_CA_share",
+   "value": 32.59,
+   "matched_tokens": [
+    "32.59"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_TN_cases",
+   "value": 781,
+   "matched_tokens": [
+    "781"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_TN_share",
+   "value": 22.72,
+   "matched_tokens": [
+    "22.72"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_NC_cases",
+   "value": 509,
+   "matched_tokens": [
+    "509"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_NC_share",
+   "value": 14.81,
+   "matched_tokens": [
+    "14.81"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_MA_cases",
+   "value": 453,
+   "matched_tokens": [
+    "453"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_MA_share",
+   "value": 13.18,
+   "matched_tokens": [
+    "13.18"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_MI_cases",
+   "value": 371,
+   "matched_tokens": [
+    "371"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "top5_2024_MI_share",
+   "value": 10.79,
+   "matched_tokens": [
+    "10.79"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_share_2023_nat",
+   "value": 22.13,
+   "matched_tokens": [
+    "22.13",
+    "22.1",
+    "22"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "st24_share_2023_7",
+   "value": 107.07,
+   "matched_tokens": [
+    "107.07",
+    "107"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "removed_2024_n",
+   "value": 20,
+   "matched_tokens": [
+    "20"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "removed_AZ",
+   "token": "AZ",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_CT",
+   "token": "CT",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_FL",
+   "token": "FL",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_GA",
+   "token": "GA",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_HI",
+   "token": "HI",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_IL",
+   "token": "IL",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_IN",
+   "token": "IN",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_KY",
+   "token": "KY",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_MN",
+   "token": "MN",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_MO",
+   "token": "MO",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_NE",
+   "token": "NE",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_NH",
+   "token": "NH",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_NJ",
+   "token": "NJ",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_NM",
+   "token": "NM",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_NY",
+   "token": "NY",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_OK",
+   "token": "OK",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_OR",
+   "token": "OR",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_PA",
+   "token": "PA",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_TX",
+   "token": "TX",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "removed_WA",
+   "token": "WA",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "s7_2010_L03_cases",
+   "value": 5395,
+   "matched_tokens": [
+    "5,395"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2010_rate_L03",
+   "value": 16.023,
+   "matched_tokens": [
+    "16.023",
+    "16.02",
+    "16.0"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2010_share_of_national_L03_pct",
+   "value": 19.277,
+   "matched_tokens": [
+    "19.277"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2010_res_gap",
+   "value": 535,
+   "matched_tokens": [
+    "535"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2010_res_gap_pct",
+   "value": 9.917,
+   "matched_tokens": [
+    "9.917",
+    "9.9"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2010_ratio_L03_L04",
+   "value": 4.433,
+   "matched_tokens": [
+    "4.433",
+    "4.43",
+    "4.4"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2010_ratio_L06_L03",
+   "value": 1.733,
+   "matched_tokens": [
+    "1.733",
+    "1.73",
+    "1.7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2019_L03_cases",
+   "value": 4237,
+   "matched_tokens": [
+    "4,237"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2019_rate_L03",
+   "value": 10.956,
+   "matched_tokens": [
+    "10.956"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2019_share_of_national_L03_pct",
+   "value": 18.276,
+   "matched_tokens": [
+    "18.276",
+    "+18.3",
+    "18.3"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2019_res_gap",
+   "value": 153,
+   "matched_tokens": [
+    "153"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2019_res_gap_pct",
+   "value": 3.611,
+   "matched_tokens": [
+    "3.611",
+    "+3.6",
+    "3.61"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2019_ratio_L03_L04",
+   "value": 7.62,
+   "matched_tokens": [
+    "7.62",
+    "+7.6",
+    "7.6"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2019_ratio_L06_L03",
+   "value": 2.153,
+   "matched_tokens": [
+    "2.153",
+    "2.15",
+    "2.2"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2023_L03_cases",
+   "value": 3210,
+   "matched_tokens": [
+    "3,210"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2023_rate_L03",
+   "value": 8.233,
+   "matched_tokens": [
+    "8.233",
+    "8.23",
+    "8.2"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2023_share_of_national_L03_pct",
+   "value": 20.664,
+   "matched_tokens": [
+    "20.664",
+    "20.66"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2023_res_gap",
+   "value": 16,
+   "matched_tokens": [
+    "16.0",
+    "16"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2023_res_gap_pct",
+   "value": 0.498,
+   "matched_tokens": [
+    "0.498",
+    "+0.5",
+    "0.50"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2023_ratio_L03_L04",
+   "value": 6.269,
+   "matched_tokens": [
+    "6.269",
+    "+6.3",
+    "6.3"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2023_ratio_L06_L03",
+   "value": 2.137,
+   "matched_tokens": [
+    "2.137",
+    "2.1"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2024_L03_cases",
+   "value": 3437,
+   "matched_tokens": [
+    "3,437"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2024_rate_L03",
+   "value": 8.766,
+   "matched_tokens": [
+    "8.766"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2024_share_of_national_L03_pct",
+   "value": 100.0,
+   "matched_tokens": [
+    "100.0"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2024_res_gap",
+   "value": 41,
+   "matched_tokens": [
+    "41.0",
+    "41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2024_res_gap_pct",
+   "value": 1.193,
+   "matched_tokens": [
+    "1.193",
+    "1.19",
+    "1.2"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2024_ratio_L03_L04",
+   "value": 6.46,
+   "matched_tokens": [
+    "6.46",
+    "6.5"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2024_ratio_L06_L03",
+   "value": 2.238,
+   "matched_tokens": [
+    "2.238",
+    "2.24",
+    "2.2"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_present_2010_value",
+   "detail": 7,
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "s7_present_2011_value",
+   "detail": 6,
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "s7_present_2012_value",
+   "detail": 6,
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "s7_present_2013_value",
+   "detail": 6,
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "s7_present_2014_value",
+   "detail": 6,
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "s7_present_2015_value",
+   "detail": 7,
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "s7_present_2024_value",
+   "detail": 7,
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "s7_L06_2010_n",
+   "value": 4,
+   "matched_tokens": [
+    "4.0",
+    "+4",
+    "4"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7_2019_r34",
+   "value": 7.62,
+   "matched_tokens": [
+    "7.62"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2010_2024_pct_change",
+   "value": -36.29,
+   "matched_tokens": [
+    "36.29"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2010_2024_ci95_low",
+   "value": -38.96,
+   "matched_tokens": [
+    "−38.96",
+    "38.96"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2010_2024_ci95_high",
+   "value": -33.51,
+   "matched_tokens": [
+    "−33.51",
+    "33.51"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2010_2023_pct_change",
+   "value": -40.5,
+   "matched_tokens": [
+    "40.50"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2010_2023_ci95_low",
+   "value": -43.04,
+   "matched_tokens": [
+    "−43.04",
+    "43.04"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2010_2023_ci95_high",
+   "value": -37.84,
+   "matched_tokens": [
+    "−37.84",
+    "37.84"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2011_2024_pct_change",
+   "value": -30.65,
+   "matched_tokens": [
+    "30.65"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2011_2024_ci95_low",
+   "value": -33.6,
+   "matched_tokens": [
+    "−33.60",
+    "33.60"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2011_2024_ci95_high",
+   "value": -27.57,
+   "matched_tokens": [
+    "−27.57",
+    "27.57"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2012_2024_pct_change",
+   "value": -23.23,
+   "matched_tokens": [
+    "23.23"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2012_2024_ci95_low",
+   "value": -26.57,
+   "matched_tokens": [
+    "−26.57",
+    "26.57"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2012_2024_ci95_high",
+   "value": -19.74,
+   "matched_tokens": [
+    "−19.74",
+    "19.74"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2015_2024_pct_change",
+   "value": -24.35,
+   "matched_tokens": [
+    "−24.35",
+    "24.35"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2015_2024_ci95_low",
+   "value": -27.62,
+   "matched_tokens": [
+    "−27.62",
+    "27.62"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2015_2024_ci95_high",
+   "value": -20.92,
+   "matched_tokens": [
+    "−20.92",
+    "20.92"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2023_2024_pct_change",
+   "value": 7.07,
+   "matched_tokens": [
+    "7.07"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2023_2024_ci95_low",
+   "value": 2.04,
+   "matched_tokens": [
+    "2.04"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L03_2023_2024_ci95_high",
+   "value": 12.35,
+   "matched_tokens": [
+    "12.35"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2010_2024_pct_change",
+   "value": -45.29,
+   "matched_tokens": [
+    "45.29"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2010_2024_ci95_low",
+   "value": -47.58,
+   "matched_tokens": [
+    "−47.58",
+    "47.58"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2010_2024_ci95_high",
+   "value": -42.9,
+   "matched_tokens": [
+    "−42.90",
+    "42.90"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2015_2024_pct_change",
+   "value": -29.69,
+   "matched_tokens": [
+    "29.69"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2015_2024_ci95_low",
+   "value": -32.73,
+   "matched_tokens": [
+    "−32.73",
+    "32.73"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2015_2024_ci95_high",
+   "value": -26.5,
+   "matched_tokens": [
+    "−26.50",
+    "26.50"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2023_2024_pct_change",
+   "value": 6.48,
+   "matched_tokens": [
+    "+6.48",
+    "6.48"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2023_2024_ci95_low",
+   "value": 1.48,
+   "matched_tokens": [
+    "1.48"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_R_2023_2024_ci95_high",
+   "value": 11.73,
+   "matched_tokens": [
+    "11.73"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L01_2023_2024_pct_change",
+   "value": 6.32,
+   "matched_tokens": [
+    "+6.32",
+    "6.32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L01_2023_2024_ci95_low",
+   "value": 1.31,
+   "matched_tokens": [
+    "1.31"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L01_2023_2024_ci95_high",
+   "value": 11.59,
+   "matched_tokens": [
+    "11.59"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7chg_L01_2010_2024_pct_change",
+   "value": -30.12,
+   "matched_tokens": [
+    "−30.12",
+    "30.12"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2010_2024_annual_pct_change",
+   "value": -3.426,
+   "matched_tokens": [
+    "−3.426",
+    "3.426"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2010_2024_ci95_low",
+   "value": -4.294,
+   "matched_tokens": [
+    "−4.294",
+    "4.294"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2010_2024_ci95_high",
+   "value": -2.549,
+   "matched_tokens": [
+    "−2.549",
+    "2.549"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2010_2024_r2",
+   "value": 0.702,
+   "matched_tokens": [
+    "0.702"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2011_2024_annual_pct_change",
+   "value": -3.292,
+   "matched_tokens": [
+    "−3.292",
+    "3.292"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2011_2024_ci95_low",
+   "value": -4.24,
+   "matched_tokens": [
+    "−4.240",
+    "4.240"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2011_2024_ci95_high",
+   "value": -2.335,
+   "matched_tokens": [
+    "−2.335",
+    "2.335"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2015_2024_annual_pct_change",
+   "value": -4.888,
+   "matched_tokens": [
+    "−4.888",
+    "4.888"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2015_2024_ci95_low",
+   "value": -6.617,
+   "matched_tokens": [
+    "−6.617",
+    "6.617"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2015_2024_ci95_high",
+   "value": -3.128,
+   "matched_tokens": [
+    "−3.128",
+    "3.128"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2015_2024_r2",
+   "value": 0.677,
+   "matched_tokens": [
+    "0.677"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2010_2023_annual_pct_change",
+   "value": -3.677,
+   "matched_tokens": [
+    "−3.677",
+    "3.677"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2010_2023_ci95_low",
+   "value": -4.615,
+   "matched_tokens": [
+    "−4.615",
+    "4.615"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2010_2023_ci95_high",
+   "value": -2.729,
+   "matched_tokens": [
+    "−2.729",
+    "2.729"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L03_2010_2023_r2",
+   "value": 0.701,
+   "matched_tokens": [
+    "0.701"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_R_2010_2024_annual_pct_change",
+   "value": -4.997,
+   "matched_tokens": [
+    "−4.997",
+    "4.997"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_R_2010_2024_ci95_low",
+   "value": -5.713,
+   "matched_tokens": [
+    "−5.713",
+    "5.713"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_R_2010_2024_ci95_high",
+   "value": -4.275,
+   "matched_tokens": [
+    "−4.275",
+    "4.275"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_R_2010_2024_r2",
+   "value": 0.917,
+   "matched_tokens": [
+    "0.917"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_R_2015_2024_annual_pct_change",
+   "value": -5.406,
+   "matched_tokens": [
+    "−5.406",
+    "5.406"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_R_2015_2024_ci95_low",
+   "value": -6.908,
+   "matched_tokens": [
+    "−6.908",
+    "6.908"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_R_2015_2024_ci95_high",
+   "value": -3.879,
+   "matched_tokens": [
+    "−3.879",
+    "3.879"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_R_2015_2024_r2",
+   "value": 0.81,
+   "matched_tokens": [
+    "0.810"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L04_2010_2024_annual_pct_change",
+   "value": -6.565,
+   "matched_tokens": [
+    "−6.565",
+    "6.565"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L04_2010_2024_ci95_low",
+   "value": -8.425,
+   "matched_tokens": [
+    "−8.425",
+    "8.425"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L04_2010_2024_ci95_high",
+   "value": -4.666,
+   "matched_tokens": [
+    "−4.666",
+    "4.666"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L04_2010_2024_r2",
+   "value": 0.797,
+   "matched_tokens": [
+    "0.797"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L06_2010_2024_annual_pct_change",
+   "value": -1.856,
+   "matched_tokens": [
+    "−1.856",
+    "1.856"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L06_2010_2024_ci95_low",
+   "value": -2.704,
+   "matched_tokens": [
+    "−2.704",
+    "2.704"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L06_2010_2024_ci95_high",
+   "value": -1.001,
+   "matched_tokens": [
+    "−1.001",
+    "1.001"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "s7trend_L06_2010_2024_r2",
+   "value": 0.418,
+   "matched_tokens": [
+    "0.418"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6_2010_L03",
+   "value": 4829,
+   "matched_tokens": [
+    "4,829"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6_2010_r34",
+   "value": 4.621,
+   "matched_tokens": [
+    "4.621"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6_2023_rate",
+   "value": 8.05,
+   "matched_tokens": [
+    "8.05"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6_2024_L03",
+   "value": 2984,
+   "matched_tokens": [
+    "2,984"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6_2024_rate",
+   "value": 8.414,
+   "matched_tokens": [
+    "8.414"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6_2024_r34",
+   "value": 6.362,
+   "matched_tokens": [
+    "6.362"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2010_2024_pct_change",
+   "value": -38.21,
+   "matched_tokens": [
+    "−38.21",
+    "38.21"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2010_2024_ci95_low",
+   "value": -40.96,
+   "matched_tokens": [
+    "−40.96",
+    "40.96"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2010_2024_ci95_high",
+   "value": -35.32,
+   "matched_tokens": [
+    "−35.32",
+    "35.32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2015_2024_pct_change",
+   "value": -29.24,
+   "matched_tokens": [
+    "29.24"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2015_2024_ci95_low",
+   "value": -32.48,
+   "matched_tokens": [
+    "−32.48",
+    "32.48"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2015_2024_ci95_high",
+   "value": -25.84,
+   "matched_tokens": [
+    "−25.84",
+    "25.84"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2023_2024_pct_change",
+   "value": 4.96,
+   "matched_tokens": [
+    "+4.96",
+    "4.96"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2023_2024_ci95_low",
+   "value": -0.3,
+   "matched_tokens": [
+    "−0.30",
+    "0.30"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_L03_2023_2024_ci95_high",
+   "value": 10.49,
+   "matched_tokens": [
+    "10.49"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_R_2010_2024_pct_change",
+   "value": -46.89,
+   "matched_tokens": [
+    "46.89"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_R_2010_2024_ci95_low",
+   "value": -49.26,
+   "matched_tokens": [
+    "−49.26",
+    "49.26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_R_2010_2024_ci95_high",
+   "value": -44.41,
+   "matched_tokens": [
+    "−44.41",
+    "44.41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_R_2023_2024_pct_change",
+   "value": 4.53,
+   "matched_tokens": [
+    "4.53"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_R_2023_2024_ci95_low",
+   "value": -0.7,
+   "matched_tokens": [
+    "−0.70",
+    "0.70"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6chg_R_2023_2024_ci95_high",
+   "value": 10.04,
+   "matched_tokens": [
+    "10.04"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2010_2024_annual_pct_change",
+   "value": -4.349,
+   "matched_tokens": [
+    "−4.349",
+    "4.349"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2010_2024_ci95_low",
+   "value": -5.237,
+   "matched_tokens": [
+    "−5.237",
+    "5.237"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2010_2024_ci95_high",
+   "value": -3.453,
+   "matched_tokens": [
+    "−3.453",
+    "3.453"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2010_2024_r2",
+   "value": 0.811,
+   "matched_tokens": [
+    "0.811"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2011_2024_annual_pct_change",
+   "value": -4.486,
+   "matched_tokens": [
+    "−4.486",
+    "4.486"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2011_2024_ci95_low",
+   "value": -5.457,
+   "matched_tokens": [
+    "−5.457",
+    "5.457"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2011_2024_ci95_high",
+   "value": -3.504,
+   "matched_tokens": [
+    "−3.504",
+    "3.504"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2015_2024_annual_pct_change",
+   "value": -5.186,
+   "matched_tokens": [
+    "−5.186",
+    "5.186"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2015_2024_ci95_low",
+   "value": -6.818,
+   "matched_tokens": [
+    "−6.818",
+    "6.818"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L03_2015_2024_ci95_high",
+   "value": -3.525,
+   "matched_tokens": [
+    "−3.525",
+    "3.525"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_R_2010_2024_annual_pct_change",
+   "value": -5.298,
+   "matched_tokens": [
+    "−5.298",
+    "5.298"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_R_2010_2024_ci95_low",
+   "value": -6.068,
+   "matched_tokens": [
+    "−6.068",
+    "6.068"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_R_2010_2024_ci95_high",
+   "value": -4.522,
+   "matched_tokens": [
+    "−4.522",
+    "4.522"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_R_2010_2024_r2",
+   "value": 0.913,
+   "matched_tokens": [
+    "0.913"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L04_2010_2024_annual_pct_change",
+   "value": -6.301,
+   "matched_tokens": [
+    "−6.301",
+    "6.301"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L04_2010_2024_ci95_low",
+   "value": -8.347,
+   "matched_tokens": [
+    "−8.347",
+    "8.347"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L04_2010_2024_ci95_high",
+   "value": -4.21,
+   "matched_tokens": [
+    "−4.210",
+    "4.210"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L04_2010_2024_r2",
+   "value": 0.745,
+   "matched_tokens": [
+    "0.745"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L06_2010_2024_annual_pct_change",
+   "value": -2.968,
+   "matched_tokens": [
+    "−2.968",
+    "2.968"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L06_2010_2024_ci95_low",
+   "value": -3.807,
+   "matched_tokens": [
+    "−3.807",
+    "3.807"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L06_2010_2024_ci95_high",
+   "value": -2.121,
+   "matched_tokens": [
+    "−2.121",
+    "2.121"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "b6trend_L06_2010_2024_r2",
+   "value": 0.659,
+   "matched_tokens": [
+    "0.659"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2010_total",
+   "value": 2029,
+   "matched_tokens": [
+    "2,029"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2010_pct",
+   "value": 7.25,
+   "matched_tokens": [
+    "7.25"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2011_total",
+   "value": 2582,
+   "matched_tokens": [
+    "2,582"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2011_pct",
+   "value": 10.426,
+   "matched_tokens": [
+    "10.43"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2019_total",
+   "value": 829,
+   "matched_tokens": [
+    "829"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2019_pct",
+   "value": 3.576,
+   "matched_tokens": [
+    "3.576"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2020_total",
+   "value": 593,
+   "matched_tokens": [
+    "593"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2020_pct",
+   "value": 3.403,
+   "matched_tokens": [
+    "3.403",
+    "3.40"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2021_total",
+   "value": 1157,
+   "matched_tokens": [
+    "1,157"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2021_pct",
+   "value": 7.126,
+   "matched_tokens": [
+    "7.126"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2023_total",
+   "value": 654,
+   "matched_tokens": [
+    "654"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2023_pct",
+   "value": 4.21,
+   "matched_tokens": [
+    "4.210",
+    "4.21"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2024_total",
+   "value": 41,
+   "matched_tokens": [
+    "41.0",
+    "41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gap_2024_pct",
+   "value": 1.193,
+   "matched_tokens": [
+    "1.193",
+    "1.19"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2023_annual_pct_change",
+   "value": -5.511,
+   "matched_tokens": [
+    "−5.511",
+    "−5.51",
+    "5.511"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2023_ci95_low",
+   "value": -8.355,
+   "matched_tokens": [
+    "−8.355",
+    "8.355"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2023_ci95_high",
+   "value": -2.578,
+   "matched_tokens": [
+    "−2.578",
+    "2.578"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2011_2023_annual_pct_change",
+   "value": -5.946,
+   "matched_tokens": [
+    "−5.946",
+    "5.946"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2011_2023_ci95_low",
+   "value": -9.125,
+   "matched_tokens": [
+    "−9.125",
+    "−9.12",
+    "9.125"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2011_2023_ci95_high",
+   "value": -2.655,
+   "matched_tokens": [
+    "−2.655",
+    "2.655",
+    "−2.65"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2019_annual_pct_change",
+   "value": -8.51,
+   "matched_tokens": [
+    "−8.51",
+    "8.51"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2019_ci95_low",
+   "value": -12.326,
+   "matched_tokens": [
+    "−12.326",
+    "12.326"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2019_ci95_high",
+   "value": -4.529,
+   "matched_tokens": [
+    "−4.529",
+    "4.529",
+    "4.53"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2019_2023_annual_pct_change",
+   "value": 6.181,
+   "matched_tokens": [
+    "+6.181",
+    "6.181",
+    "+6.18"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2019_2023_ci95_low",
+   "value": -4.455,
+   "matched_tokens": [
+    "−4.455",
+    "4.455",
+    "−4.46"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2019_2023_ci95_high",
+   "value": 18.002,
+   "matched_tokens": [
+    "18.002",
+    "18.00"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2019_2023_p",
+   "token": "0.265",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "gaptrend_2010_2024_annual_pct_change",
+   "value": -8.145,
+   "matched_tokens": [
+    "−8.145",
+    "8.145",
+    "−8.14"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2024_ci95_low",
+   "value": -13.092,
+   "matched_tokens": [
+    "−13.092",
+    "13.092",
+    "−13.09"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2024_ci95_high",
+   "value": -2.916,
+   "matched_tokens": [
+    "−2.916",
+    "2.916",
+    "2.92"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gaptrend_2010_2024_p",
+   "token": "0.003",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "gapdec_2010_total",
+   "value": 2029,
+   "matched_tokens": [
+    "2,029"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_top5share",
+   "value": 59.54,
+   "matched_tokens": [
+    "59.54",
+    "59.5"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_npos",
+   "value": 26,
+   "matched_tokens": [
+    "26.0",
+    "26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_nzero",
+   "value": 12,
+   "matched_tokens": [
+    "12"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_TN_gap",
+   "value": 349,
+   "matched_tokens": [
+    "349"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_TN_share",
+   "value": 17.2,
+   "matched_tokens": [
+    "17.20"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_NY_gap",
+   "value": 330,
+   "matched_tokens": [
+    "330"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_NY_share",
+   "value": 16.26,
+   "matched_tokens": [
+    "16.26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_AK_gap",
+   "value": 220,
+   "matched_tokens": [
+    "220"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_AK_share",
+   "value": 10.84,
+   "matched_tokens": [
+    "10.84"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_WA_gap",
+   "value": 171,
+   "matched_tokens": [
+    "171"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_WA_share",
+   "value": 8.43,
+   "matched_tokens": [
+    "8.43"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_SC_gap",
+   "value": 138,
+   "matched_tokens": [
+    "138"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2010_SC_share",
+   "value": 6.8,
+   "matched_tokens": [
+    "6.80"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_total",
+   "value": 829,
+   "matched_tokens": [
+    "829"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_top5share",
+   "value": 70.57,
+   "matched_tokens": [
+    "70.57",
+    "70.6"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_npos",
+   "value": 18,
+   "matched_tokens": [
+    "18.00",
+    "18.0",
+    "+18"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_nzero",
+   "value": 14,
+   "matched_tokens": [
+    "14.0",
+    "14"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_FL_gap",
+   "value": 158,
+   "matched_tokens": [
+    "158"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_FL_share",
+   "value": 19.06,
+   "matched_tokens": [
+    "19.06"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_NY_gap",
+   "value": 153,
+   "matched_tokens": [
+    "153"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_NY_share",
+   "value": 18.46,
+   "matched_tokens": [
+    "18.46"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_LA_gap",
+   "value": 130,
+   "matched_tokens": [
+    "130"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_LA_share",
+   "value": 15.68,
+   "matched_tokens": [
+    "15.68"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_TX_gap",
+   "value": 75,
+   "matched_tokens": [
+    "75"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_TX_share",
+   "value": 9.05,
+   "matched_tokens": [
+    "9.05"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_IL_gap",
+   "value": 69,
+   "matched_tokens": [
+    "69.0",
+    "69"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2019_IL_share",
+   "value": 8.32,
+   "matched_tokens": [
+    "8.32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_total",
+   "value": 593,
+   "matched_tokens": [
+    "593"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_top5share",
+   "value": 84.32,
+   "matched_tokens": [
+    "84.32",
+    "84.3"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_npos",
+   "value": 18,
+   "matched_tokens": [
+    "18.00",
+    "18.0",
+    "+18"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_nzero",
+   "value": 14,
+   "matched_tokens": [
+    "14.0",
+    "14"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_IL_gap",
+   "value": 182,
+   "matched_tokens": [
+    "182"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_IL_share",
+   "value": 30.69,
+   "matched_tokens": [
+    "30.69"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_FL_gap",
+   "value": 107,
+   "matched_tokens": [
+    "107.0",
+    "107"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_FL_share",
+   "value": 18.04,
+   "matched_tokens": [
+    "18.04"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_NY_gap",
+   "value": 82,
+   "matched_tokens": [
+    "82"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_NY_share",
+   "value": 13.83,
+   "matched_tokens": [
+    "13.83"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_TN_gap",
+   "value": 81,
+   "matched_tokens": [
+    "81"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_TN_share",
+   "value": 13.66,
+   "matched_tokens": [
+    "13.66"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_CA_gap",
+   "value": 48,
+   "matched_tokens": [
+    "48"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2020_CA_share",
+   "value": 8.09,
+   "matched_tokens": [
+    "8.09"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_total",
+   "value": 654,
+   "matched_tokens": [
+    "654"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_top5share",
+   "value": 92.97,
+   "matched_tokens": [
+    "92.97"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_npos",
+   "value": 12,
+   "matched_tokens": [
+    "12"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_nzero",
+   "value": 15,
+   "matched_tokens": [
+    "15"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_IL_gap",
+   "value": 237,
+   "matched_tokens": [
+    "237"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_IL_share",
+   "value": 36.24,
+   "matched_tokens": [
+    "36.24"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_FL_gap",
+   "value": 186,
+   "matched_tokens": [
+    "186"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_FL_share",
+   "value": 28.44,
+   "matched_tokens": [
+    "28.44"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_NY_gap",
+   "value": 133,
+   "matched_tokens": [
+    "133"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_NY_share",
+   "value": 20.34,
+   "matched_tokens": [
+    "20.34"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_KY_gap",
+   "value": 35,
+   "matched_tokens": [
+    "35"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_KY_share",
+   "value": 5.35,
+   "matched_tokens": [
+    "5.35"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_WA_gap",
+   "value": 17,
+   "matched_tokens": [
+    "17"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2023_WA_share",
+   "value": 2.6,
+   "matched_tokens": [
+    "2.60"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_total",
+   "value": 41,
+   "matched_tokens": [
+    "41.0",
+    "41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_top5share",
+   "value": 100.0,
+   "matched_tokens": [
+    "100.0"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_npos",
+   "value": 3,
+   "matched_tokens": [
+    "3.0",
+    "+3",
+    "3"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_nzero",
+   "value": 4,
+   "matched_tokens": [
+    "4.0",
+    "+4",
+    "4"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_CA_gap",
+   "value": 27,
+   "matched_tokens": [
+    "27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_CA_share",
+   "value": 65.85,
+   "matched_tokens": [
+    "65.85"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_WI_gap",
+   "value": 13,
+   "matched_tokens": [
+    "13.0",
+    "13"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_WI_share",
+   "value": 31.71,
+   "matched_tokens": [
+    "31.71"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_MI_gap",
+   "value": 1,
+   "matched_tokens": [
+    "1.00",
+    "1.0",
+    "+1"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_MI_share",
+   "value": 2.44,
+   "matched_tokens": [
+    "2.44"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_MA_gap",
+   "value": 0,
+   "matched_tokens": [
+    "+0.0",
+    "0.00",
+    "0.0"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_MA_share",
+   "value": 0.0,
+   "matched_tokens": [
+    "0.00"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_MT_gap",
+   "value": 0,
+   "matched_tokens": [
+    "+0.0",
+    "0.00",
+    "0.0"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapdec_2024_MT_share",
+   "value": 0.0,
+   "matched_tokens": [
+    "0.00"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2010_national",
+   "value": 2029,
+   "matched_tokens": [
+    "2,029"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2010_same7",
+   "value": 535,
+   "matched_tokens": [
+    "535"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2010_non7",
+   "value": 1494,
+   "matched_tokens": [
+    "1,494"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2019_national",
+   "value": 829,
+   "matched_tokens": [
+    "829"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2019_same7",
+   "value": 153,
+   "matched_tokens": [
+    "153"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2019_non7",
+   "value": 676,
+   "matched_tokens": [
+    "676"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2023_national",
+   "value": 654,
+   "matched_tokens": [
+    "654"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2023_same7",
+   "value": 16,
+   "matched_tokens": [
+    "16.0",
+    "16"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2023_non7",
+   "value": 638,
+   "matched_tokens": [
+    "638"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2024_national",
+   "value": 41,
+   "matched_tokens": [
+    "41.0",
+    "41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2024_same7",
+   "value": 41,
+   "matched_tokens": [
+    "41.0",
+    "41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapsame_2024_non7",
+   "value": 0,
+   "matched_tokens": [
+    "+0.0",
+    "0.00",
+    "0.0"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapchg_2010_2023_national_change",
+   "value": -1375,
+   "matched_tokens": [
+    "1,375"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapchg_2010_2023_same7_change",
+   "value": -519,
+   "matched_tokens": [
+    "519"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapchg_2010_2023_non7_change",
+   "value": -856,
+   "matched_tokens": [
+    "856"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapchg_2010_2024_national_change",
+   "value": -1988,
+   "matched_tokens": [
+    "1,988"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapchg_2010_2024_same7_change",
+   "value": -494,
+   "matched_tokens": [
+    "494"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "gapchg_2010_2024_non7_change",
+   "value": -1494,
+   "matched_tokens": [
+    "1,494"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2010_L03_ge10_all",
+   "value": 27987,
+   "matched_tokens": [
+    "27,987"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2010_L04_ge25_all",
+   "value": 8876,
+   "matched_tokens": [
+    "8,876"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2010_L06_ge5_all",
+   "value": 34989,
+   "matched_tokens": [
+    "34,989"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2010_L05_ge5_res",
+   "value": 31890,
+   "matched_tokens": [
+    "31,890"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2010_ratio_L03_L04",
+   "value": 3.153,
+   "matched_tokens": [
+    "3.153",
+    "3.15"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2010_ratio_L06_L03",
+   "value": 1.25,
+   "matched_tokens": [
+    "1.25"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2010_ratio_L05_L01",
+   "value": 1.228,
+   "matched_tokens": [
+    "1.228"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2019_L03_ge10_all",
+   "value": 23184,
+   "matched_tokens": [
+    "23,184"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2019_L04_ge25_all",
+   "value": 3702,
+   "matched_tokens": [
+    "3,702"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2019_L06_ge5_all",
+   "value": 33794,
+   "matched_tokens": [
+    "33,794"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2019_L05_ge5_res",
+   "value": 32356,
+   "matched_tokens": [
+    "32,356"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2019_ratio_L03_L04",
+   "value": 6.263,
+   "matched_tokens": [
+    "6.263",
+    "6.26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2019_ratio_L06_L03",
+   "value": 1.458,
+   "matched_tokens": [
+    "1.458"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2019_ratio_L05_L01",
+   "value": 1.447,
+   "matched_tokens": [
+    "1.447",
+    "1.45"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2020_L03_ge10_all",
+   "value": 17425,
+   "matched_tokens": [
+    "17,425"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2020_L04_ge25_all",
+   "value": 2513,
+   "matched_tokens": [
+    "2,513"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2020_L06_ge5_all",
+   "value": 31861,
+   "matched_tokens": [
+    "31,861"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2020_L05_ge5_res",
+   "value": 30611,
+   "matched_tokens": [
+    "30,611"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2020_ratio_L03_L04",
+   "value": 6.934,
+   "matched_tokens": [
+    "6.934",
+    "6.93"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2020_ratio_L06_L03",
+   "value": 1.829,
+   "matched_tokens": [
+    "1.829"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2020_ratio_L05_L01",
+   "value": 1.819,
+   "matched_tokens": [
+    "1.819",
+    "1.82"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2023_L03_ge10_all",
+   "value": 15534,
+   "matched_tokens": [
+    "15,534"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2023_L04_ge25_all",
+   "value": 2364,
+   "matched_tokens": [
+    "2,364"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2023_L06_ge5_all",
+   "value": 30606,
+   "matched_tokens": [
+    "30,606"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2023_L05_ge5_res",
+   "value": 29385,
+   "matched_tokens": [
+    "29,385"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2023_ratio_L03_L04",
+   "value": 6.571,
+   "matched_tokens": [
+    "6.571",
+    "6.57"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2023_ratio_L06_L03",
+   "value": 1.97,
+   "matched_tokens": [
+    "1.97"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2023_ratio_L05_L01",
+   "value": 1.975,
+   "matched_tokens": [
+    "1.975",
+    "1.98"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2024_L03_ge10_all",
+   "value": 3437,
+   "matched_tokens": [
+    "3,437"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2024_L04_ge25_all",
+   "value": 532,
+   "matched_tokens": [
+    "532"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2024_L06_ge5_all",
+   "value": 7691,
+   "matched_tokens": [
+    "7,691"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2024_L05_ge5_res",
+   "value": 7310,
+   "matched_tokens": [
+    "7,310"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2024_ratio_L03_L04",
+   "value": 6.46,
+   "matched_tokens": [
+    "6.46"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2024_ratio_L06_L03",
+   "value": 2.238,
+   "matched_tokens": [
+    "2.238",
+    "2.24"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "thrkey_2024_ratio_L05_L01",
+   "value": 2.152,
+   "matched_tokens": [
+    "2.152",
+    "2.15"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L03_L04_2010_2023_annual_pct_change",
+   "value": 7.696,
+   "matched_tokens": [
+    "+7.696",
+    "7.696"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L03_L04_2010_2023_ci95_low",
+   "value": 6.34,
+   "matched_tokens": [
+    "6.340"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L03_L04_2010_2023_ci95_high",
+   "value": 9.068,
+   "matched_tokens": [
+    "9.068"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L03_L04_2010_2023_r2",
+   "value": 0.923,
+   "matched_tokens": [
+    "0.923"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L03_L04_2010_2024_annual_pct_change",
+   "value": 7.123,
+   "matched_tokens": [
+    "+7.123",
+    "7.123"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L06_L03_2010_2023_annual_pct_change",
+   "value": 3.464,
+   "matched_tokens": [
+    "+3.464",
+    "3.464"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L06_L03_2010_2023_ci95_low",
+   "value": 2.567,
+   "matched_tokens": [
+    "2.567"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L06_L03_2010_2023_ci95_high",
+   "value": 4.369,
+   "matched_tokens": [
+    "4.369"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L06_L03_2010_2023_r2",
+   "value": 0.758,
+   "matched_tokens": [
+    "0.758"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L05_L01_2010_2023_annual_pct_change",
+   "value": 3.684,
+   "matched_tokens": [
+    "+3.684",
+    "3.684"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L05_L01_2010_2023_ci95_low",
+   "value": 2.797,
+   "matched_tokens": [
+    "2.797"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L05_L01_2010_2023_ci95_high",
+   "value": 4.579,
+   "matched_tokens": [
+    "4.579"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ratiothr_L05_L01_2010_2023_r2",
+   "value": 0.787,
+   "matched_tokens": [
+    "0.787"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_L06_subset_all",
+   "detail": "",
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "cov_2023_missing_KY",
+   "detail": "",
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "cov_2010_extra_PA",
+   "detail": "",
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "cov_2020_missing_MS",
+   "detail": "",
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "cov_2010_n_L03",
+   "value": 38,
+   "matched_tokens": [
+    "38"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2010_n_L04",
+   "value": 39,
+   "matched_tokens": [
+    "39"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2010_n_L06",
+   "value": 26,
+   "matched_tokens": [
+    "26.0",
+    "26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2019_n_L03",
+   "value": 32,
+   "matched_tokens": [
+    "32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2019_n_L04",
+   "value": 32,
+   "matched_tokens": [
+    "32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2019_n_L06",
+   "value": 27,
+   "matched_tokens": [
+    "27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2020_n_L03",
+   "value": 32,
+   "matched_tokens": [
+    "32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2020_n_L04",
+   "value": 31,
+   "matched_tokens": [
+    "31"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2020_n_L06",
+   "value": 31,
+   "matched_tokens": [
+    "31"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2023_n_L03",
+   "value": 27,
+   "matched_tokens": [
+    "27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2023_n_L04",
+   "value": 27,
+   "matched_tokens": [
+    "27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2023_n_L06",
+   "value": 26,
+   "matched_tokens": [
+    "26.0",
+    "26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2024_n_L03",
+   "value": 7,
+   "matched_tokens": [
+    "7.0",
+    "+7",
+    "7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2024_n_L04",
+   "value": 7,
+   "matched_tokens": [
+    "7.0",
+    "+7",
+    "7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2024_n_L06",
+   "value": 7,
+   "matched_tokens": [
+    "7.0",
+    "+7",
+    "7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2011_n_L03",
+   "value": 37,
+   "matched_tokens": [
+    "37"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2011_n_L04",
+   "value": 39,
+   "matched_tokens": [
+    "39"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cov_2011_n_L06",
+   "value": 23,
+   "matched_tokens": [
+    "23"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2010_r34",
+   "value": 4.122,
+   "matched_tokens": [
+    "4.122",
+    "4.12"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2010_r63",
+   "value": 1.91,
+   "matched_tokens": [
+    "1.91"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2011_r34",
+   "value": 4.176,
+   "matched_tokens": [
+    "4.176"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2012_r34",
+   "value": 4.447,
+   "matched_tokens": [
+    "4.447",
+    "4.45"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2019_r34",
+   "value": 6.263,
+   "matched_tokens": [
+    "6.263",
+    "6.26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2020_r34",
+   "value": 6.932,
+   "matched_tokens": [
+    "6.93"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2023_r34",
+   "value": 6.571,
+   "matched_tokens": [
+    "6.571",
+    "6.57"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2023_r63",
+   "value": 2.013,
+   "matched_tokens": [
+    "2.013",
+    "2.01"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2024_r34",
+   "value": 6.461,
+   "matched_tokens": [
+    "6.46"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2024_r63",
+   "value": 2.238,
+   "matched_tokens": [
+    "2.238",
+    "2.24"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2010_L04_6789",
+   "value": 6789,
+   "matched_tokens": [
+    "6,789"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2010_L03_18323",
+   "value": 18323,
+   "matched_tokens": [
+    "18,323"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cthr_2023_L03_15207",
+   "value": 15207,
+   "matched_tokens": [
+    "15,207"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ctrend_ratio_L03_L04_common_2010_2023_annual_pct_change",
+   "value": 4.398,
+   "matched_tokens": [
+    "+4.398",
+    "4.398"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ctrend_ratio_L03_L04_common_2010_2023_ci95_low",
+   "value": 3.578,
+   "matched_tokens": [
+    "3.578"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ctrend_ratio_L03_L04_common_2010_2023_ci95_high",
+   "value": 5.224,
+   "matched_tokens": [
+    "5.224"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ctrend_ratio_L03_L04_common_2010_2023_r2",
+   "value": 0.926,
+   "matched_tokens": [
+    "0.926",
+    "0.93"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ctrend_ratio_L06_L03_common_2010_2023_annual_pct_change",
+   "value": 0.294,
+   "matched_tokens": [
+    "+0.294",
+    "0.294"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ctrend_ratio_L06_L03_common_2010_2023_ci95_low",
+   "value": -0.298,
+   "matched_tokens": [
+    "−0.298",
+    "0.298"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ctrend_ratio_L06_L03_common_2010_2023_ci95_high",
+   "value": 0.889,
+   "matched_tokens": [
+    "0.889"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "ctrend_ratio_L06_L03_common_2010_2023_p",
+   "token": "0.331",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "ctrend_ratio_L06_L03_common_2010_2023_r2",
+   "value": 0.09,
+   "matched_tokens": [
+    "0.09"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2010_raw",
+   "value": 3.153,
+   "matched_tokens": [
+    "3.153",
+    "3.15"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2010_common",
+   "value": 4.122,
+   "matched_tokens": [
+    "4.122",
+    "4.12"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2010_diff",
+   "value": -23.51,
+   "matched_tokens": [
+    "23.51"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2011_raw",
+   "value": 2.936,
+   "matched_tokens": [
+    "2.936"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2011_common",
+   "value": 4.176,
+   "matched_tokens": [
+    "4.176"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2011_diff",
+   "value": -29.7,
+   "matched_tokens": [
+    "29.70"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2012_raw",
+   "value": 3.288,
+   "matched_tokens": [
+    "3.288",
+    "3.29"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2012_common",
+   "value": 4.447,
+   "matched_tokens": [
+    "4.447",
+    "4.45"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "rd_2012_diff",
+   "value": -26.07,
+   "matched_tokens": [
+    "26.07"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_1994",
+   "value": 9225,
+   "matched_tokens": [
+    "9,225"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_1997",
+   "value": 12613,
+   "matched_tokens": [
+    "12,613"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_2009",
+   "value": 7992,
+   "matched_tokens": [
+    "7,992"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_2010",
+   "value": 8876,
+   "matched_tokens": [
+    "8,876"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_2019",
+   "value": 3702,
+   "matched_tokens": [
+    "3,702"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_2020",
+   "value": 2513,
+   "matched_tokens": [
+    "2,513"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_2021",
+   "value": 2280,
+   "matched_tokens": [
+    "2,280"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_2023",
+   "value": 2364,
+   "matched_tokens": [
+    "2,364"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_2024",
+   "value": 532,
+   "matched_tokens": [
+    "532"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_chg94_2024",
+   "value": -94.23,
+   "matched_tokens": [
+    "94.23"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "longl04_n_years",
+   "value": 31,
+   "matched_tokens": [
+    "31"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "PA_2010_L04",
+   "value": 2087,
+   "matched_tokens": [
+    "2,087"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_national_L03_trend_2010_2023_annual_pct_change",
+   "value": -3.603,
+   "matched_tokens": [
+    "−3.603",
+    "3.603"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_national_L03_rate_trend_2010_2023_annual_pct_change",
+   "value": -4.098,
+   "matched_tokens": [
+    "−4.098",
+    "4.098"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_national_L01_trend_2010_2023_annual_pct_change",
+   "value": -3.251,
+   "matched_tokens": [
+    "−3.251",
+    "3.251"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_national_L06_trend_2010_2023_annual_pct_change",
+   "value": -0.263,
+   "matched_tokens": [
+    "−0.263",
+    "0.263"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_same7_L03_trend_2010_2024_annual_pct_change",
+   "value": -3.426,
+   "matched_tokens": [
+    "−3.426",
+    "3.426"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_balanced6_L03_trend_2010_2024_annual_pct_change",
+   "value": -4.349,
+   "matched_tokens": [
+    "−4.349",
+    "4.349"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_gap_pct_trend_2010_2023_annual_pct_change",
+   "value": -5.511,
+   "matched_tokens": [
+    "−5.511",
+    "5.511"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_national_L03_trend_2010_2024_annual_pct_change",
+   "value": -7.225,
+   "matched_tokens": [
+    "−7.225",
+    "7.225"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_national_L03_trend_2011_2023_annual_pct_change",
+   "value": -3.411,
+   "matched_tokens": [
+    "−3.411",
+    "3.411"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_national_L03_rate_trend_2011_2023_annual_pct_change",
+   "value": -3.886,
+   "matched_tokens": [
+    "−3.886",
+    "3.886"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_national_L01_trend_2011_2023_annual_pct_change",
+   "value": -3.023,
+   "matched_tokens": [
+    "−3.023",
+    "3.023"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_national_L06_trend_2011_2023_annual_pct_change",
+   "value": 0.018,
+   "matched_tokens": [
+    "+0.018",
+    "0.018"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_same7_L03_trend_2011_2024_annual_pct_change",
+   "value": -3.292,
+   "matched_tokens": [
+    "−3.292",
+    "3.292"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_balanced6_L03_trend_2011_2024_annual_pct_change",
+   "value": -4.486,
+   "matched_tokens": [
+    "−4.486",
+    "4.486"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_gap_pct_trend_2011_2023_annual_pct_change",
+   "value": -5.946,
+   "matched_tokens": [
+    "−5.946",
+    "5.946"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_national_L03_trend_2011_2024_annual_pct_change",
+   "value": -7.574,
+   "matched_tokens": [
+    "−7.574",
+    "7.574"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_change_L03_2010_2023_pct",
+   "value": -44.5,
+   "matched_tokens": [
+    "−44.50",
+    "44.50"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "binc_change_L03_2010_2024_pct",
+   "value": -87.72,
+   "matched_tokens": [
+    "−87.72",
+    "87.72"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_change_L03_2011_2023_pct",
+   "value": -37.27,
+   "matched_tokens": [
+    "−37.27",
+    "37.27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "bexc_change_L03_2011_2024_pct",
+   "value": -86.12,
+   "matched_tokens": [
+    "−86.12",
+    "86.12"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "boundary_direction_unchanged",
+   "detail": "",
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "quote_cdc_trends",
+   "token": "not collected until 2011",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "quote_whc_footnote",
+   "token": "BLL < 25 cases were not reported prior to 2011",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "quote_mmwr2016",
+   "token": "available for 2010 forward",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "cs_mmwr_2010_states_with_value",
+   "value": 37,
+   "matched_tokens": [
+    "37"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_whc_2010_states",
+   "value": 38,
+   "matched_tokens": [
+    "38"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_common_states_n",
+   "value": 35,
+   "matched_tokens": [
+    "35"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_mmwr_2010_total",
+   "value": 30738,
+   "matched_tokens": [
+    "30,738"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_whc_2010_total",
+   "value": 27987,
+   "matched_tokens": [
+    "27,987"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_diff_total_whc_minus_mmwr",
+   "value": -2751,
+   "matched_tokens": [
+    "−2,751",
+    "2,751"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_diff_total_pct",
+   "value": -8.95,
+   "matched_tokens": [
+    "−8.95",
+    "8.95",
+    "−9"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_mmwr_common_all",
+   "value": 26786,
+   "matched_tokens": [
+    "26,786"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_whc_common_all",
+   "value": 26877,
+   "matched_tokens": [
+    "26,877"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_diff_common_all",
+   "value": 91,
+   "matched_tokens": [
+    "+91",
+    "91"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_diff_common_all_pct",
+   "value": 0.34,
+   "matched_tokens": [
+    "+0.34",
+    "0.34",
+    "+0"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_mmwr_common_res",
+   "value": 24985,
+   "matched_tokens": [
+    "24,985"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_whc_common_res",
+   "value": 25038,
+   "matched_tokens": [
+    "25,038"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_diff_common_res",
+   "value": 53,
+   "matched_tokens": [
+    "+53",
+    "53"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_diff_common_res_pct",
+   "value": 0.21,
+   "matched_tokens": [
+    "+0.21",
+    "0.21",
+    "+0"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_whc_only_total",
+   "value": 1110,
+   "matched_tokens": [
+    "1,110"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_mmwr_only_total",
+   "value": 3952,
+   "matched_tokens": [
+    "3,952"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_whc_only_IL",
+   "value": 370,
+   "matched_tokens": [
+    "370"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_whc_only_MA",
+   "value": 566,
+   "matched_tokens": [
+    "566"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_whc_only_OK",
+   "value": 174,
+   "matched_tokens": [
+    "174"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_mmwr_only_PA",
+   "value": 3904,
+   "matched_tokens": [
+    "3,904"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_mmwr_only_WY",
+   "value": 48,
+   "matched_tokens": [
+    "48"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_dec_total_gap_2010",
+   "value": 2751,
+   "matched_tokens": [
+    "2,751"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_dec_net_state_set_composition",
+   "value": 2842,
+   "matched_tokens": [
+    "2,842"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_dec_composition_share_of_gap_pct",
+   "value": 103.31,
+   "matched_tokens": [
+    "103.31",
+    "103"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_dec_common_state_residual",
+   "value": 91,
+   "matched_tokens": [
+    "+91",
+    "91"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_dec_residual_share_of_gap_pct",
+   "value": 3.31,
+   "matched_tokens": [
+    "3.31",
+    "+3",
+    "3"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_common_n",
+   "value": 36,
+   "matched_tokens": [
+    "36.00",
+    "36"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_mmwr_all",
+   "value": 24358,
+   "matched_tokens": [
+    "24,358"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_whc_all",
+   "value": 24483,
+   "matched_tokens": [
+    "24,483"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_diff_all",
+   "value": 125,
+   "matched_tokens": [
+    "125"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_diff_all_pct",
+   "value": 0.51,
+   "matched_tokens": [
+    "+0.51",
+    "0.51",
+    "+1"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_mmwr_res",
+   "value": 23194,
+   "matched_tokens": [
+    "23,194"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_whc_res",
+   "value": 21905,
+   "matched_tokens": [
+    "21,905"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_diff_res",
+   "value": -1289,
+   "matched_tokens": [
+    "1,289"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_diff_res_pct",
+   "value": -5.56,
+   "matched_tokens": [
+    "−5.56",
+    "5.56",
+    "−6"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_worst_mmwr_res",
+   "value": 1386,
+   "matched_tokens": [
+    "1,386"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_worst_whc_res",
+   "value": 45,
+   "matched_tokens": [
+    "45"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_worst_diff",
+   "value": -1341,
+   "matched_tokens": [
+    "−1,341",
+    "1,341"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2011_worst_state",
+   "token": "IN",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "cs2012_common_n",
+   "value": 36,
+   "matched_tokens": [
+    "36.00",
+    "36"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_mmwr_all",
+   "value": 24024,
+   "matched_tokens": [
+    "24,024"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_whc_all",
+   "value": 23772,
+   "matched_tokens": [
+    "23,772"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_diff_all",
+   "value": -252,
+   "matched_tokens": [
+    "252"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_diff_all_pct",
+   "value": -1.05,
+   "matched_tokens": [
+    "−1.05",
+    "1.05",
+    "-1"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_mmwr_res",
+   "value": 22842,
+   "matched_tokens": [
+    "22,842"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_whc_res",
+   "value": 21750,
+   "matched_tokens": [
+    "21,750"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_diff_res",
+   "value": -1092,
+   "matched_tokens": [
+    "1,092"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_diff_res_pct",
+   "value": -4.78,
+   "matched_tokens": [
+    "−4.78",
+    "4.78",
+    "−5"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_worst_mmwr_res",
+   "value": 969,
+   "matched_tokens": [
+    "969"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_worst_whc_res",
+   "value": 137,
+   "matched_tokens": [
+    "137"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_worst_diff",
+   "value": -832,
+   "matched_tokens": [
+    "−832",
+    "832"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs2012_worst_state",
+   "token": "AL",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "cs_2011_IN_diff",
+   "value": -1341,
+   "matched_tokens": [
+    "−1,341",
+    "1,341"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "cs_2012_AL_diff",
+   "value": -832,
+   "matched_tokens": [
+    "−832",
+    "832"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_table5_2010_all",
+   "value": 30738,
+   "matched_tokens": [
+    "30,738"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_table5_2011_all",
+   "value": 28456,
+   "matched_tokens": [
+    "28,456"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_table5_2012_all",
+   "value": 27218,
+   "matched_tokens": [
+    "27,218"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_table5_2010_res",
+   "value": 28928,
+   "matched_tokens": [
+    "28,928"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_table5_2011_res",
+   "value": 27279,
+   "matched_tokens": [
+    "27,279"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_table5_2012_res",
+   "value": 26034,
+   "matched_tokens": [
+    "26,034"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_whc_2010_all",
+   "value": 27987,
+   "matched_tokens": [
+    "27,987"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_whc_2011_all",
+   "value": 24765,
+   "matched_tokens": [
+    "24,765"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_whc_2012_all",
+   "value": 24241,
+   "matched_tokens": [
+    "24,241"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_whc_2010_res",
+   "value": 25958,
+   "matched_tokens": [
+    "25,958"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_whc_2011_res",
+   "value": 22183,
+   "matched_tokens": [
+    "22,183"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm15_whc_2012_res",
+   "value": 22210,
+   "matched_tokens": [
+    "22,210"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_mmwr_2013_all_BLL10",
+   "value": 20880,
+   "matched_tokens": [
+    "20,880"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_mmwr_2013_all_BLL25",
+   "value": 5504,
+   "matched_tokens": [
+    "5,504"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_mmwr_2013_res_BLL10",
+   "value": 19603,
+   "matched_tokens": [
+    "19,603"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_whc_2013_all_BLL10",
+   "value": 22258,
+   "matched_tokens": [
+    "22,258"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_whc_2013_all_BLL25",
+   "value": 6514,
+   "matched_tokens": [
+    "6,514"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_whc_2013_res_BLL10",
+   "value": 20807,
+   "matched_tokens": [
+    "20,807"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_diff_2013_all_BLL10",
+   "value": 1378,
+   "matched_tokens": [
+    "+1,378",
+    "1,378"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_diff_2013_all_BLL10_pct",
+   "value": 6.6,
+   "matched_tokens": [
+    "+6.60",
+    "6.60",
+    "+7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_diff_2013_all_BLL25",
+   "value": 1010,
+   "matched_tokens": [
+    "+1,010",
+    "1,010"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_rate_2010_mmwr",
+   "value": 26.6,
+   "matched_tokens": [
+    "27"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_rate_2013_mmwr",
+   "value": 20.4,
+   "matched_tokens": [
+    "20"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_rate_2010_whc",
+   "value": 23.218,
+   "matched_tokens": [
+    "23.218",
+    "23"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "mm16_rate_2013_whc",
+   "value": 18.516,
+   "matched_tokens": [
+    "18.516",
+    "19"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "quote_37_states",
+   "token": "37 states contribute data",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "quote_2011_start",
+   "token": "not collected until 2011",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "fedreg_respondents_individual",
+   "value": 32,
+   "matched_tokens": [
+    "32"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "fedreg_respondents_aggregate",
+   "value": 8,
+   "matched_tokens": [
+    "8.00",
+    "8.0",
+    "8"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "fedreg_respondents_total",
+   "value": 40,
+   "matched_tokens": [
+    "40"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "whc_l06_2010",
+   "value": 34989,
+   "matched_tokens": [
+    "34,989"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "whc_l06_2010_states",
+   "value": 26,
+   "matched_tokens": [
+    "26.0",
+    "26"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "data_updated",
+   "token": "March 2025",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "state_rep",
+   "token": "StateRep",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "state_res",
+   "token": "StateRes",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "state_res_codes",
+   "token": "99",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "state_exp",
+   "token": "StateExp",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "R1_national_L03_trend_2010_2023",
+   "value": -3.603,
+   "matched_tokens": [
+    "−3.603",
+    "3.603"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R1_national_L03_trend_2011_2023",
+   "value": -3.411,
+   "matched_tokens": [
+    "−3.411",
+    "3.411"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R1_national_rate_trend_2010_2023",
+   "value": -4.098,
+   "matched_tokens": [
+    "−4.098",
+    "4.098"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R1_national_rate_trend_2011_2023",
+   "value": -3.886,
+   "matched_tokens": [
+    "−3.886",
+    "3.886"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R1_same7_L03_trend_2010_2024",
+   "value": -3.426,
+   "matched_tokens": [
+    "−3.426",
+    "3.426"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R1_same7_L03_trend_2011_2024",
+   "value": -3.292,
+   "matched_tokens": [
+    "−3.292",
+    "3.292"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R1_balanced6_L03_trend_2010_2024",
+   "value": -4.349,
+   "matched_tokens": [
+    "−4.349",
+    "4.349"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R1_balanced6_L03_trend_2011_2024",
+   "value": -4.486,
+   "matched_tokens": [
+    "−4.486",
+    "4.486"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R3_same7_L03_trend_2015_2024_annual_pct_change",
+   "value": -4.888,
+   "matched_tokens": [
+    "−4.888",
+    "4.888"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R3_same7_L03_trend_2015_2024_ci95_low",
+   "value": -6.617,
+   "matched_tokens": [
+    "−6.617",
+    "6.617"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R3_same7_L03_trend_2015_2024_ci95_high",
+   "value": -3.128,
+   "matched_tokens": [
+    "−3.128",
+    "3.128"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R3_same7_rate_trend_2015_2024_annual_pct_change",
+   "value": -5.406,
+   "matched_tokens": [
+    "−5.406",
+    "5.406"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R3_same7_rate_trend_2015_2024_ci95_low",
+   "value": -6.908,
+   "matched_tokens": [
+    "−6.908",
+    "6.908"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R3_same7_rate_trend_2015_2024_ci95_high",
+   "value": -3.879,
+   "matched_tokens": [
+    "−3.879",
+    "3.879"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R3_chg",
+   "value": -24.35,
+   "matched_tokens": [
+    "−24.35",
+    "24.35"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R3_rate_chg",
+   "value": -29.69,
+   "matched_tokens": [
+    "29.69"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R7_min",
+   "value": 4.96,
+   "matched_tokens": [
+    "+4.96",
+    "4.96"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R7_max",
+   "value": 10.03,
+   "matched_tokens": [
+    "+10.03",
+    "10.03"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R7_min_drop",
+   "token": "MA",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "R7_max_drop",
+   "token": "NC",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "R7_2010_min",
+   "value": -40.38,
+   "matched_tokens": [
+    "−40.38",
+    "40.38"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R7_2010_max",
+   "value": -28.24,
+   "matched_tokens": [
+    "−28.24",
+    "28.24"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R8_pct",
+   "value": 5.46,
+   "matched_tokens": [
+    "5.46"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R8_2023_cases",
+   "value": 2197,
+   "matched_tokens": [
+    "2,197"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R8_2024_cases",
+   "value": 2317,
+   "matched_tokens": [
+    "2,317"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_national_L03_2010_2023_annual_pct_change",
+   "value": -3.514,
+   "matched_tokens": [
+    "−3.514",
+    "3.514"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_national_L03_2010_2023_ci95_low",
+   "value": -4.345,
+   "matched_tokens": [
+    "−4.345",
+    "4.345"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_national_L03_2010_2023_ci95_high",
+   "value": -2.676,
+   "matched_tokens": [
+    "−2.676",
+    "2.676"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_national_L03_2011_2023_annual_pct_change",
+   "value": -3.264,
+   "matched_tokens": [
+    "−3.264",
+    "3.264"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_national_L03_2010_2024_annual_pct_change",
+   "value": -5.201,
+   "matched_tokens": [
+    "−5.201",
+    "5.201"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_national_L01_2010_2023_annual_pct_change",
+   "value": -3.146,
+   "matched_tokens": [
+    "−3.146",
+    "3.146"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_national_L04_2010_2023_annual_pct_change",
+   "value": -10.133,
+   "matched_tokens": [
+    "−10.133",
+    "10.133"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_national_L06_2010_2023_annual_pct_change",
+   "value": -0.282,
+   "matched_tokens": [
+    "−0.282",
+    "0.282"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R9_L06_p",
+   "token": "0.408",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "R10_raw_ratio_L03_L04_trend_2010_2023",
+   "value": 7.696,
+   "matched_tokens": [
+    "+7.696",
+    "7.696"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R10_common_ratio_L03_L04_trend_2010_2023",
+   "value": 4.398,
+   "matched_tokens": [
+    "+4.398",
+    "4.398"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R10_raw_ratio_L06_L03_trend_2010_2023",
+   "value": 3.464,
+   "matched_tokens": [
+    "+3.464",
+    "3.464"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R10_common_ratio_L06_L03_trend_2010_2023",
+   "value": 0.294,
+   "matched_tokens": [
+    "+0.294",
+    "0.294"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R10_raw_ratio_L03_L04_change_2010_2023_pct",
+   "value": 108.4,
+   "matched_tokens": [
+    "+108.40",
+    "108.40"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R10_common_ratio_L03_L04_change_2010_2023_pct",
+   "value": 59.41,
+   "matched_tokens": [
+    "+59.41",
+    "59.41"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R10_raw_ratio_L06_L03_change_2010_2023_pct",
+   "value": 57.6,
+   "matched_tokens": [
+    "+57.60",
+    "57.60"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "R10_common_ratio_L06_L03_change_2010_2023_pct",
+   "value": 5.39,
+   "matched_tokens": [
+    "+5.39",
+    "5.39"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "verdict_GO",
+   "token": "GO",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "verdict_criteria_all_pass",
+   "detail": "",
+   "pass": true,
+   "kind": "cond"
+  },
+  {
+   "name": "robustness_count",
+   "value": 11,
+   "matched_tokens": [
+    "11"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "external_count",
+   "value": 7,
+   "matched_tokens": [
+    "7.0",
+    "+7",
+    "7"
+   ],
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "num"
+  },
+  {
+   "name": "verdict_innov_34",
+   "token": "34/40",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "verdict_10_items",
+   "token": "10 项",
+   "doc": "结果.md",
+   "pass": true,
+   "kind": "text"
+  },
+  {
+   "name": "token_scan",
+   "kind": "scan",
+   "misses_total": 0,
+   "unique": [],
+   "pass": true
+  }
+ ],
+ "failed": []
+}

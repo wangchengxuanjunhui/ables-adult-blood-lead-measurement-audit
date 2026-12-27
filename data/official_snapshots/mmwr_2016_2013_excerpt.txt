@@ -1,0 +1,16 @@
+Source: https://www.cdc.gov/mmwr/volumes/63/wr/mm6355a5.htm
+Retrieved: 2026-12-27 via web_fetch (HTTP 200). Exact sentences copied from the CDC page.
+Title: Elevated Blood Lead Levels Among Employed Adults — United States, 1994–2013
+MMWR Morb Mortal Wkly Rep 2016;63(55):59–65. DOI: 10.15585/mmwr.mm6355a5
+
+"Prevalence rates of adults with BLLs ≥25 μg/dL are available since 1994. Beginning in 2002, state ABLES programs reported individual BLL laboratory test results and state of residence. Formerly, state resident and nonresident data could not be separated. When an adult has multiple blood lead tests in a given year, only the highest BLL for that adult in that year is counted. Prevalence rates of BLLs ≥10 μg/dL are available for 2010 forward."
+
+"Although federal funding for state ABLES programs was discontinued in September 2013, a total of 30 states continue to collaborate with NIOSH (down from a peak of 41 states) to provide data. In August 2015, funding to support adult BLL surveillance was resumed at a reduced level."
+
+"In 2013, a total of 30 states submitted data on 5,504 adults with BLLs ≥25 μg/dL, and 29 states submitted data on 20,880 adults with BLLs ≥10 μg/dL (Table 1)."
+
+"Overall, the national prevalence rate of BLLs ≥10 μg/dL declined from 26.6 adults per 100,000 employed in 2010 (among 37 states) to 20.4 in 2013 (among 29 reporting states)."
+
+"Cases meet the publication criteria if the employed adult (aged ≥ 16 years) had a venous BLL ≥25 μg/dL during 1994–2013 or a venous BLL ≥10 μg/dL during 2010–2013. When an adult had multiple blood lead tests in a given year, only the highest BLL for that adult in that year was counted."
+
+"Information is provided by geographic division and reporting state, for 'all cases' reported by a state (these include cases among adult residents in the reporting state plus cases identified by the reporting state but occurring among persons who reside in another state) and 'state-residents' only, by exposure source, for BLLs ≥10 μg/dL (definition of elevated BLL from 2009 until 2014) ... and for BLLs ≥25 μg/dL (previous definition of elevated BLL)."

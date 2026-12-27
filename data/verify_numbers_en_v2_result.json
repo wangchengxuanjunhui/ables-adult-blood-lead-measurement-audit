@@ -1,0 +1,392 @@
+{
+  "task": "B-30",
+  "stage": 3,
+  "file": "Manuscript_en_v2_JOMT.md",
+  "abstract_words": 348,
+  "main_words": 6113,
+  "n_tables": 4,
+  "n_figures": 3,
+  "n_references": 20,
+  "n_self_citations": 5,
+  "strobe": {
+    "reported": 33,
+    "partial": 0,
+    "pending": 0,
+    "na": 1,
+    "rows": 34
+  },
+  "checks_total": 60,
+  "checks_failed": 0,
+  "unmatched_manuscript": {
+    "name": "manuscript",
+    "n_tokens": 1452,
+    "n_unmatched": 0,
+    "unmatched": []
+  },
+  "unmatched_appendix": {
+    "name": "appendix",
+    "n_tokens": 1124,
+    "n_unmatched": 0,
+    "unmatched": []
+  },
+  "checks": [
+    {
+      "name": "abstract_words_le_350",
+      "pass": true,
+      "detail": 348
+    },
+    {
+      "name": "word_count_line_matches",
+      "pass": true,
+      "detail": 6113
+    },
+    {
+      "name": "word_count_line_abstract",
+      "pass": true,
+      "detail": 348
+    },
+    {
+      "name": "keywords_3_to_10",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "tables_eq_4",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "figures_eq_3",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "references_consecutive_1_to_20",
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "name": "no_placeholder",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "manuscript_sections",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "strobe_rows_34",
+      "pass": true,
+      "detail": 34
+    },
+    {
+      "name": "strobe_applicable_100pct",
+      "pass": true,
+      "detail": {
+        "reported": 33,
+        "partial": 0,
+        "pending": 0,
+        "na": 1,
+        "rows": 34
+      }
+    },
+    {
+      "name": "self_citations_ge_3",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "self_citations_all_5",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "selfcite_json_all_verified",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "all_references_cited_in_text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "references_first_appearance_order",
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "name": "jomt_selfcite_dois_in_refs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "numbers_manuscript_all_matched",
+      "pass": true,
+      "detail": {
+        "name": "manuscript",
+        "n_tokens": 1452,
+        "n_unmatched": 0,
+        "unmatched": []
+      }
+    },
+    {
+      "name": "numbers_appendix_all_matched",
+      "pass": true,
+      "detail": {
+        "name": "appendix",
+        "n_tokens": 1124,
+        "n_unmatched": 0,
+        "unmatched": []
+      }
+    },
+    {
+      "name": "key_number_27987",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_15534",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_3437",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_77.87",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_7.07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_4.96",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_3.603",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_4.423",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_103.31",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_0.34",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_4.398",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_7.696",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_0.294",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_0.331",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_6.571",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_3.153",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_4.122",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_20.66",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_36.29",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_38.21",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_5.511",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_3.411",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_4.281",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_0.022",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_0.912",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_12.11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_2.13",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_28.42",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_3.352",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_4.111",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_6.887",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_1.970",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_1.952",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "caption_Figure 1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "caption_Figure 2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "caption_Figure 3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "figure_manifest_Figure1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "figure_manifest_Figure2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "figure_manifest_Figure3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "refs_doi_count_eq_11",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "all_ref_dois_in_verified_metadata",
+      "pass": true,
+      "detail": []
+    }
+  ]
+}

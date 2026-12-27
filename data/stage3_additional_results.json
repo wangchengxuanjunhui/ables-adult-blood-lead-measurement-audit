@@ -1,0 +1,635 @@
+{
+  "task": "B-30",
+  "generated_at": "2026-12-27",
+  "source": "阶段2-B-血铅监测测量审计/state_year_panel.csv",
+  "constant_state_threshold_panels": {
+    "L03_L04": {
+      "states_n": 21,
+      "states": [
+        "CA",
+        "CT",
+        "FL",
+        "GA",
+        "HI",
+        "IL",
+        "IN",
+        "MI",
+        "MN",
+        "MO",
+        "MT",
+        "NC",
+        "NE",
+        "NH",
+        "NJ",
+        "NY",
+        "OK",
+        "OR",
+        "TN",
+        "TX",
+        "WI"
+      ],
+      "ratio_2010": 4.111,
+      "ratio_2019": 6.441,
+      "ratio_2023": 6.887,
+      "change_2010_2023_pct": 67.54,
+      "trend": {
+        "n": 14,
+        "beta_log": 0.04191541622662803,
+        "se_hc1": 0.004653930993838122,
+        "annual_pct_change": 4.280627053106634,
+        "ci95_low": 3.333735161871787,
+        "ci95_high": 5.236195725958659,
+        "p_value": 2.1282632028732897e-19,
+        "r2": 0.8908645336608484
+      },
+      "rows": [
+        {
+          "year": 2010,
+          "numerator": 17829.0,
+          "denominator": 4337.0,
+          "ratio": 4.11090615632926
+        },
+        {
+          "year": 2011,
+          "numerator": 17671.0,
+          "denominator": 3994.0,
+          "ratio": 4.424386579869805
+        },
+        {
+          "year": 2012,
+          "numerator": 17055.0,
+          "denominator": 3704.0,
+          "ratio": 4.604481641468682
+        },
+        {
+          "year": 2013,
+          "numerator": 16186.0,
+          "denominator": 3189.0,
+          "ratio": 5.075572279711508
+        },
+        {
+          "year": 2014,
+          "numerator": 15604.0,
+          "denominator": 2796.0,
+          "ratio": 5.580829756795422
+        },
+        {
+          "year": 2015,
+          "numerator": 15239.0,
+          "denominator": 2496.0,
+          "ratio": 6.105368589743589
+        },
+        {
+          "year": 2016,
+          "numerator": 15656.0,
+          "denominator": 2788.0,
+          "ratio": 5.615494978479196
+        },
+        {
+          "year": 2017,
+          "numerator": 14693.0,
+          "denominator": 2312.0,
+          "ratio": 6.355103806228374
+        },
+        {
+          "year": 2018,
+          "numerator": 15377.0,
+          "denominator": 2567.0,
+          "ratio": 5.990261005064277
+        },
+        {
+          "year": 2019,
+          "numerator": 14602.0,
+          "denominator": 2267.0,
+          "ratio": 6.441111601235113
+        },
+        {
+          "year": 2020,
+          "numerator": 10796.0,
+          "denominator": 1548.0,
+          "ratio": 6.974160206718346
+        },
+        {
+          "year": 2021,
+          "numerator": 11799.0,
+          "denominator": 1588.0,
+          "ratio": 7.430100755667507
+        },
+        {
+          "year": 2022,
+          "numerator": 12798.0,
+          "denominator": 1828.0,
+          "ratio": 7.00109409190372
+        },
+        {
+          "year": 2023,
+          "numerator": 13527.0,
+          "denominator": 1964.0,
+          "ratio": 6.887474541751527
+        }
+      ]
+    },
+    "L06_L03": {
+      "states_n": 12,
+      "states": [
+        "CA",
+        "GA",
+        "HI",
+        "IN",
+        "MN",
+        "MO",
+        "NC",
+        "NH",
+        "OK",
+        "TN",
+        "TX",
+        "WI"
+      ],
+      "ratio_2010": 1.97,
+      "ratio_2019": 1.913,
+      "ratio_2023": 1.952,
+      "change_2010_2023_pct": -0.88,
+      "trend": {
+        "n": 14,
+        "beta_log": -0.0002210429277723358,
+        "se_hc1": 0.0019953150362027198,
+        "annual_pct_change": -0.02210184995843356,
+        "ci95_low": -0.4123336008124423,
+        "ci95_high": 0.36965901413701374,
+        "p_value": 0.9117900391331064,
+        "r2": 0.0007847280880122209
+      },
+      "rows": [
+        {
+          "year": 2010,
+          "numerator": 22062.0,
+          "denominator": 11201.0,
+          "ratio": 1.9696455673600572
+        },
+        {
+          "year": 2011,
+          "numerator": 22360.0,
+          "denominator": 11233.0,
+          "ratio": 1.990563518205288
+        },
+        {
+          "year": 2012,
+          "numerator": 21775.0,
+          "denominator": 10619.0,
+          "ratio": 2.050569733496563
+        },
+        {
+          "year": 2013,
+          "numerator": 18811.0,
+          "denominator": 10074.0,
+          "ratio": 1.8672821123684733
+        },
+        {
+          "year": 2014,
+          "numerator": 17809.0,
+          "denominator": 9337.0,
+          "ratio": 1.9073578237121132
+        },
+        {
+          "year": 2015,
+          "numerator": 17317.0,
+          "denominator": 9251.0,
+          "ratio": 1.8719057399200087
+        },
+        {
+          "year": 2016,
+          "numerator": 17844.0,
+          "denominator": 9637.0,
+          "ratio": 1.851613572688596
+        },
+        {
+          "year": 2017,
+          "numerator": 17477.0,
+          "denominator": 9181.0,
+          "ratio": 1.9036052717568892
+        },
+        {
+          "year": 2018,
+          "numerator": 18408.0,
+          "denominator": 9954.0,
+          "ratio": 1.8493068113321278
+        },
+        {
+          "year": 2019,
+          "numerator": 17058.0,
+          "denominator": 8919.0,
+          "ratio": 1.9125462495795493
+        },
+        {
+          "year": 2020,
+          "numerator": 13138.0,
+          "denominator": 6492.0,
+          "ratio": 2.0237215033887863
+        },
+        {
+          "year": 2021,
+          "numerator": 14813.0,
+          "denominator": 7469.0,
+          "ratio": 1.9832641585218904
+        },
+        {
+          "year": 2022,
+          "numerator": 16184.0,
+          "denominator": 8320.0,
+          "ratio": 1.9451923076923077
+        },
+        {
+          "year": 2023,
+          "numerator": 16556.0,
+          "denominator": 8480.0,
+          "ratio": 1.9523584905660378
+        }
+      ]
+    }
+  },
+  "state_fixed_effects_panel": {
+    "all_states_L03_2010_2023": {
+      "states": 42,
+      "obs": 472,
+      "clusters": 42,
+      "annual_pct_change": -3.352323691937842,
+      "ci95_low": -4.833209438838082,
+      "ci95_high": -1.8483939547712436,
+      "p_value": 1.5033883750739833e-05,
+      "r2": 0.9198258866263298,
+      "note": "OLS of log(L03 counts) on year with state fixed effects; SE clustered by state (normal 95% CI)."
+    },
+    "same7_L03_2010_2024": {
+      "states": 7,
+      "obs": 101,
+      "clusters": 7,
+      "annual_pct_change": -3.962106011175648,
+      "ci95_low": -7.511029914531909,
+      "ci95_high": -0.27700521169681247,
+      "p_value": 0.03534431485292664,
+      "r2": 0.9185772869355209,
+      "note": "OLS of log(L03 counts) on year with state fixed effects; SE clustered by state (normal 95% CI)."
+    },
+    "same7_L03_2015_2024": {
+      "states": 7,
+      "obs": 70,
+      "clusters": 7,
+      "annual_pct_change": -5.461142533986196,
+      "ci95_low": -10.072671009812018,
+      "ci95_high": -0.6131320551680308,
+      "p_value": 0.027732910556771625,
+      "r2": 0.9422270348536851,
+      "note": "OLS of log(L03 counts) on year with state fixed effects; SE clustered by state (normal 95% CI)."
+    },
+    "balanced6_L03_2010_2024": {
+      "states": 6,
+      "obs": 90,
+      "clusters": 6,
+      "annual_pct_change": -4.12457609279352,
+      "ci95_low": -8.03777299841737,
+      "ci95_high": -0.04486397193983471,
+      "p_value": 0.04757936900948899,
+      "r2": 0.9225481850535463,
+      "note": "OLS of log(L03 counts) on year with state fixed effects; SE clustered by state (normal 95% CI)."
+    }
+  },
+  "same7_2023_2024_between_state": {
+    "states": {
+      "CA": {
+        "2023": 1013,
+        "2024": 1120,
+        "pct_change": 10.56,
+        "log_ratio": 0.1004124600404568
+      },
+      "MA": {
+        "2023": 367,
+        "2024": 453,
+        "pct_change": 23.43,
+        "log_ratio": 0.21053027742846367
+      },
+      "MI": {
+        "2023": 333,
+        "2024": 371,
+        "pct_change": 11.41,
+        "log_ratio": 0.1080595726269914
+      },
+      "MT": {
+        "2023": 28,
+        "2024": 41,
+        "pct_change": 46.43,
+        "log_ratio": 0.3813675565291038
+      },
+      "NC": {
+        "2023": 549,
+        "2024": 509,
+        "pct_change": -7.29,
+        "log_ratio": -0.0756504249590079
+      },
+      "TN": {
+        "2023": 767,
+        "2024": 781,
+        "pct_change": 1.83,
+        "log_ratio": 0.018088348472429815
+      },
+      "WI": {
+        "2023": 153,
+        "2024": 162,
+        "pct_change": 5.88,
+        "log_ratio": 0.05715841383994862
+      }
+    },
+    "min_state": "NC",
+    "max_state": "MT",
+    "min_pct": -7.29,
+    "max_pct": 46.43,
+    "state_mean_pct_geometric": 12.106697299844571,
+    "state_mean_geometric_ci95_low": -2.1318265771431144,
+    "state_mean_geometric_ci95_high": 28.416737943775416,
+    "sd_log": 0.1468673760504288,
+    "tcrit_df6": 2.4469118511449786,
+    "note": "State-level mean of log(2024/2023) across the 7 states with t-based 95% CI (df=6); descriptive; differs from the aggregate change (+7.07%)."
+  },
+  "newey_west_hac_lag1": {
+    "national_L03_2010_2023": {
+      "n": 14,
+      "maxlags": 1,
+      "beta_log": -0.03669075241147346,
+      "se_hac": 0.0042405900743108646,
+      "annual_pct_change": -3.602580404508282,
+      "ci95_low": -4.400472552154677,
+      "ci95_high": -2.7980288946634513,
+      "p_value": 5.048272154114946e-18,
+      "r2": 0.7943255740786408
+    },
+    "national_L03_2011_2023": {
+      "n": 13,
+      "maxlags": 1,
+      "beta_log": -0.03470775664372108,
+      "se_hac": 0.004632305683654759,
+      "annual_pct_change": -3.4112350736393515,
+      "ci95_low": -4.2842262161390865,
+      "ci95_high": -2.530281674713597,
+      "p_value": 6.755099577783891e-14,
+      "r2": 0.7432836977920582
+    },
+    "national_L03_2010_2024": {
+      "n": 15,
+      "maxlags": 1,
+      "beta_log": -0.07498856978790192,
+      "se_hac": 0.029211372406996727,
+      "annual_pct_change": -7.224590930602082,
+      "ci95_low": -12.387180699514,
+      "ci95_high": -1.757795300779963,
+      "p_value": 0.010255246886957977,
+      "r2": 0.45858323596306516
+    },
+    "national_rate_2010_2023": {
+      "n": 14,
+      "maxlags": 1,
+      "beta_log": -0.04184103302886258,
+      "se_hac": 0.0029050888416748554,
+      "annual_pct_change": -4.097777868658225,
+      "ci95_low": -4.642290947607853,
+      "ci95_high": -3.5501555026242637,
+      "p_value": 4.978323591714166e-47,
+      "r2": 0.9063667784487865
+    },
+    "national_L01_2010_2023": {
+      "n": 14,
+      "maxlags": 1,
+      "beta_log": -0.033051360180341494,
+      "se_hac": 0.0048867147119412155,
+      "annual_pct_change": -3.251113208977807,
+      "ci95_low": -4.173346649385601,
+      "ci95_high": -2.320004215799809,
+      "p_value": 1.3468495918205194e-11,
+      "r2": 0.7222467637722987
+    },
+    "national_L04_2010_2023": {
+      "n": 14,
+      "maxlags": 1,
+      "beta_log": -0.11082961556009824,
+      "se_hac": 0.00669493393803015,
+      "annual_pct_change": -10.490875444232895,
+      "ci95_low": -11.65774785420587,
+      "ci95_high": -9.308590350203493,
+      "p_value": 1.4918696408898562e-61,
+      "r2": 0.9441796652695544
+    },
+    "national_L06_2010_2023": {
+      "n": 14,
+      "maxlags": 1,
+      "beta_log": -0.002638227156371409,
+      "se_hac": 0.00323222708452509,
+      "annual_pct_change": -0.26347500935397505,
+      "ci95_low": -0.8933251513772,
+      "ci95_high": 0.37037800333374893,
+      "p_value": 0.41437100004472693,
+      "r2": 0.039364448732694624
+    },
+    "same7_L03_2010_2024": {
+      "n": 15,
+      "maxlags": 1,
+      "beta_log": -0.034855503401894694,
+      "se_hac": 0.0047694250930190064,
+      "annual_pct_change": -3.425504696362014,
+      "ci95_low": -4.324083611648422,
+      "ci95_high": -2.5184864151674646,
+      "p_value": 2.7091743909418546e-13,
+      "r2": 0.7018651740177604
+    }
+  },
+  "implied_denominator_rounding": {
+    "2010": {
+      "implied_den": 120539991,
+      "low": 120537395,
+      "high": 120542587,
+      "rel_pct": 0.0022
+    },
+    "2019": {
+      "implied_den": 132769785,
+      "low": 132765983,
+      "high": 132773587,
+      "rel_pct": 0.0029
+    },
+    "2023": {
+      "implied_den": 123948687,
+      "low": 123943742,
+      "high": 123953632,
+      "rel_pct": 0.004
+    },
+    "2024": {
+      "implied_den": 39207331,
+      "low": 39205095,
+      "high": 39209567,
+      "rel_pct": 0.0057
+    }
+  },
+  "same7_L06_states_by_year": {
+    "2010": {
+      "n": 4,
+      "states": [
+        "CA",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2011": {
+      "n": 4,
+      "states": [
+        "CA",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2012": {
+      "n": 4,
+      "states": [
+        "CA",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2013": {
+      "n": 5,
+      "states": [
+        "CA",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2014": {
+      "n": 5,
+      "states": [
+        "CA",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2015": {
+      "n": 6,
+      "states": [
+        "CA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2016": {
+      "n": 6,
+      "states": [
+        "CA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2017": {
+      "n": 7,
+      "states": [
+        "CA",
+        "MA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2018": {
+      "n": 7,
+      "states": [
+        "CA",
+        "MA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2019": {
+      "n": 7,
+      "states": [
+        "CA",
+        "MA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2020": {
+      "n": 7,
+      "states": [
+        "CA",
+        "MA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2021": {
+      "n": 7,
+      "states": [
+        "CA",
+        "MA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2022": {
+      "n": 7,
+      "states": [
+        "CA",
+        "MA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2023": {
+      "n": 7,
+      "states": [
+        "CA",
+        "MA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    },
+    "2024": {
+      "n": 7,
+      "states": [
+        "CA",
+        "MA",
+        "MI",
+        "MT",
+        "NC",
+        "TN",
+        "WI"
+      ]
+    }
+  }
+}

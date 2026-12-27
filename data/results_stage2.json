@@ -1,0 +1,6825 @@
+{
+ "task": "B-29",
+ "stage": 2,
+ "generated_at": "2026-12-27T16:53:54",
+ "source": "NIOSH Worker Health Charts ABLES-aB chart API; Data Updated: March 2025; MMWR 2015/2016 and CDC pages as external anchors",
+ "inputs": {
+  "cache_dir": "_src\\round022_ables\\_cache\\ables",
+  "n_inputs": 240,
+  "total_bytes": 1089598,
+  "aggregate_manifest_sha256": "cec72d647f4257e304d9c874b73ae8b15f152d8813d668a6c2d92caccaca7f17",
+  "build_meta_sha256": "c6e2d82365197ccb2dfd92cc5a0ed0704bea0061d74c06e61dad1aee3ccfe01a",
+  "mmwr_table7_parsed_sha256": "271e26272c0e8004dbac55df10652b56051b82343df3aee489b950de52def9fb",
+  "panels": {
+   "annual_panel.csv": {
+    "rows": 15,
+    "columns": [
+     "year",
+     "states_L03",
+     "states_L04",
+     "states_L06",
+     "states_L01",
+     "L03_cases",
+     "L03_rate",
+     "L01_cases",
+     "L01_rate",
+     "L04_cases",
+     "L04_rate",
+     "L02_cases",
+     "L02_rate",
+     "L05_cases",
+     "L05_rate",
+     "L06_cases",
+     "L06_rate",
+     "res_gap",
+     "res_gap_pct",
+     "ratio_L03_L04",
+     "ratio_L06_L03",
+     "ratio_L05_L01",
+     "implied_den_L03",
+     "implied_den_L01",
+     "implied_den_L04",
+     "implied_den_L06",
+     "boundary_2010",
+     "partial_2024"
+    ],
+    "bytes": 3862,
+    "sha256": "462e420d3354b58a94c3c4523cb57862accb517402e0c3b683dd565c7fd63305"
+   },
+   "state_year_panel.csv": {
+    "rows": 630,
+    "columns": [
+     "year",
+     "state",
+     "L03_cases",
+     "L03_rate",
+     "L01_cases",
+     "L04_cases",
+     "L06_cases",
+     "in_L03",
+     "in_L01",
+     "in_L04",
+     "in_L06",
+     "res_gap",
+     "implied_den",
+     "share_L03_pct"
+    ],
+    "bytes": 49507,
+    "sha256": "6e2296591191ef0e62ff89b129623779a33a5f01cfa0113d6444615972fdc9e7"
+   },
+   "threshold_panel.csv": {
+    "rows": 90,
+    "columns": [
+     "year",
+     "ou",
+     "threshold",
+     "population",
+     "cases",
+     "rate",
+     "implied_den",
+     "n_states"
+    ],
+    "bytes": 6054,
+    "sha256": "67136c2582ebc761a051fd526fcadc573f2887ed69dd97f614b329e2db445c42"
+   },
+   "same7_panel.csv": {
+    "rows": 15,
+    "columns": [
+     "year",
+     "n_of_n_present",
+     "n_present_L03",
+     "n_present_L01",
+     "n_present_L04",
+     "n_present_L06",
+     "present_states",
+     "missing_states",
+     "L03_cases",
+     "L01_cases",
+     "L04_cases",
+     "L06_cases",
+     "den_L03",
+     "rate_L03",
+     "res_gap",
+     "res_gap_pct",
+     "share_of_national_L03_pct",
+     "ratio_L03_L04",
+     "ratio_L06_L03"
+    ],
+    "bytes": 1824,
+    "sha256": "a171262d9835eb831d173e883bb29f0c0d8151f52298ef5f56ba90d296d6f14e"
+   },
+   "balanced6_panel.csv": {
+    "rows": 15,
+    "columns": [
+     "year",
+     "n_of_n_present",
+     "n_present_L03",
+     "n_present_L01",
+     "n_present_L04",
+     "n_present_L06",
+     "present_states",
+     "missing_states",
+     "L03_cases",
+     "L01_cases",
+     "L04_cases",
+     "L06_cases",
+     "den_L03",
+     "rate_L03",
+     "res_gap",
+     "res_gap_pct",
+     "share_of_national_L03_pct",
+     "ratio_L03_L04",
+     "ratio_L06_L03"
+    ],
+    "bytes": 1784,
+    "sha256": "ade421743b4ef90d0bd583ec351381a2ef1d369cc10a183872a55d0529b9d92f"
+   },
+   "common_state_2010_panel.csv": {
+    "rows": 41,
+    "columns": [
+     "state",
+     "in_mmwr_table7",
+     "in_mmwr_value_2010",
+     "in_whc_L03_2010",
+     "mmwr_all_2010",
+     "mmwr_res_2010",
+     "whc_L03_2010",
+     "whc_L01_2010",
+     "diff_all_whc_minus_mmwr",
+     "diff_res_whc_minus_mmwr",
+     "category"
+    ],
+    "bytes": 2508,
+    "sha256": "6a94557e496eccaa9d1ce46efa3d84d3a824ef595fe8676ac39a668a3c101e87"
+   }
+  },
+  "official_snapshots": {
+   "whc_chart_page.html": {
+    "bytes": 100258,
+    "sha256": "e0f003d100b47f03fa0d88cb1499bc45189b738465047fef887167e5e5679413",
+    "source_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round022_ables\\stage2\\whc_chart_page.html"
+   },
+   "cdc_trends_excerpt.txt": {
+    "bytes": 1494,
+    "sha256": "dd130cdb8dccd244e9dc64e04c3231f0a0be7ac35cd73d7b5941cf4bb965bc8f",
+    "source_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-血铅监测测量审计\\_cache\\cdc_trends_excerpt.txt"
+   },
+   "cdc_programs_excerpt.txt": {
+    "bytes": 462,
+    "sha256": "4717f020185bb8c8d80c1da0a238740ed034065ab001eba7f620e7abda52e4ab",
+    "source_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-血铅监测测量审计\\_cache\\cdc_programs_excerpt.txt"
+   },
+   "mmwr_2016_2013_excerpt.txt": {
+    "bytes": 2179,
+    "sha256": "20e2f25eedcbc88c3e5830018e4a3bfd48266866610e8bf55e64e20e8256abc9",
+    "source_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-血铅监测测量审计\\_cache\\mmwr_2016_2013_excerpt.txt"
+   },
+   "mmwr_1994_2012.txt": {
+    "bytes": 76283,
+    "sha256": "a3044c85eeea0663b50636fbf6884b636b4f5d152c45da4c33bf946bde3a0d77",
+    "source_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round022_ables\\_cache\\mmwr_1994_2012.txt"
+   },
+   "ables_data_submission_2024.txt": {
+    "bytes": 9392,
+    "sha256": "e4a29bcfa8db3d17e1739a0951c4f8ec7a056dc78da3e572b6de56566eaedc50",
+    "source_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round022_ables\\_cache\\ables_data_submission_2024.txt"
+   },
+   "ables_federal_register_2024.txt": {
+    "bytes": 7628,
+    "sha256": "2aafa33ebb89aca75e4d24c697cfd501028d6cc20dcf762fe887022061e62e7c",
+    "source_path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round022_ables\\_cache\\ables_federal_register_2024.txt"
+   }
+  },
+  "stage1_inputs": {
+   "stage1_ables_check.json": {
+    "exists": true,
+    "bytes": 25663
+   },
+   "stage1_ables_analysis.json": {
+    "exists": true,
+    "bytes": 37942
+   },
+   "stage1_ables_validation.json": {
+    "exists": true,
+    "bytes": 35903
+   },
+   "stage1_ables_doc_check.json": {
+    "exists": true,
+    "bytes": 14810
+   },
+   "ables_annual_series.csv": {
+    "exists": true,
+    "bytes": 4228
+   },
+   "ables_state_year.csv": {
+    "exists": true,
+    "bytes": 47624
+   }
+  }
+ },
+ "definitions": {
+  "source": "NIOSH WHC ABLES-aB chart API (T=ZY by year, T=ZS by state, OU=level/population, V=C count, V=R rate per 100,000 employed adults)",
+  "ou": {
+   "L01": "State residents, BLL>=10",
+   "L02": "State residents, BLL>=25",
+   "L03": "All cases, BLL>=10",
+   "L04": "All cases, BLL>=25",
+   "L05": "State residents, BLL>=5",
+   "L06": "All cases, BLL>=5"
+  },
+  "windows": {
+   "main": "2010-2024",
+   "primary_trend": "2010-2023",
+   "standalone": "2024",
+   "long_L04": "1994-2024"
+  },
+  "trend_method": "OLS of log(value) on year with HC1 robust SE; annual % change = 100*(exp(beta)-1); 95% CI normal approximation (1.96); sensitivity Poisson GLM log link HC1.",
+  "change_method": "Percent change = (b-a)/a*100; 95% CI Poisson log-ratio approximation with SE=sqrt(1/count_a+1/count_b) for counts and (for rates) using underlying counts; descriptive precision band, not an official CI.",
+  "threshold_ratio": "L03/L04 = BLL>=10 all cases divided by BLL>=25 all cases; L06/L03 = BLL>=5 divided by BLL>=10; L05/L01 residents.",
+  "state_coverage_note": "State counts are states with a reported value in that OU-year; L04/L06 sets can differ from L03 (e.g., PA in L04 2010-2018, MA in L04 2011-2014, KY in L06 2023).",
+  "causal_boundary": "Monitoring measurement audit; no causal claims; 2024 7-state cross-section is not a national estimate."
+ },
+ "annual": {
+  "series_by_year": [
+   {
+    "year": 2010,
+    "states_L03": 38,
+    "states_L04": 39,
+    "states_L06": 26,
+    "L03_cases": 27987,
+    "L03_rate": 23.218,
+    "L01_cases": 25958,
+    "L01_rate": 21.535,
+    "L04_cases": 8876,
+    "L04_rate": 7.023,
+    "L02_cases": 8460,
+    "L02_rate": 6.694,
+    "L05_cases": 31890,
+    "L05_rate": 39.354,
+    "L06_cases": 34989,
+    "L06_rate": 43.178,
+    "res_gap": 2029,
+    "res_gap_pct": 7.25,
+    "ratio_L03_L04": 3.153,
+    "ratio_L06_L03": 1.25,
+    "ratio_L05_L01": 1.228,
+    "implied_den_L03": 120539991,
+    "implied_den_L01": 120539991
+   },
+   {
+    "year": 2011,
+    "states_L03": 37,
+    "states_L04": 39,
+    "states_L06": 23,
+    "L03_cases": 24765,
+    "L03_rate": 20.824,
+    "L01_cases": 22183,
+    "L01_rate": 18.653,
+    "L04_cases": 8436,
+    "L04_rate": 6.588,
+    "L02_cases": 7786,
+    "L02_rate": 6.08,
+    "L05_cases": 27980,
+    "L05_rate": 38.457,
+    "L06_cases": 32304,
+    "L06_rate": 44.196,
+    "res_gap": 2582,
+    "res_gap_pct": 10.426,
+    "ratio_L03_L04": 2.936,
+    "ratio_L06_L03": 1.304,
+    "ratio_L05_L01": 1.261,
+    "implied_den_L03": 118925472,
+    "implied_den_L01": 118925472
+   },
+   {
+    "year": 2012,
+    "states_L03": 37,
+    "states_L04": 39,
+    "states_L06": 24,
+    "L03_cases": 24241,
+    "L03_rate": 20.107,
+    "L01_cases": 22210,
+    "L01_rate": 18.422,
+    "L04_cases": 7373,
+    "L04_rate": 5.68,
+    "L02_cases": 6832,
+    "L02_rate": 5.288,
+    "L05_cases": 31340,
+    "L05_rate": 39.063,
+    "L06_cases": 35214,
+    "L06_rate": 43.891,
+    "res_gap": 2031,
+    "res_gap_pct": 8.378,
+    "ratio_L03_L04": 3.288,
+    "ratio_L06_L03": 1.453,
+    "ratio_L05_L01": 1.411,
+    "implied_den_L03": 120559522,
+    "implied_den_L01": 120559522
+   },
+   {
+    "year": 2013,
+    "states_L03": 35,
+    "states_L04": 37,
+    "states_L06": 25,
+    "L03_cases": 22258,
+    "L03_rate": 18.516,
+    "L01_cases": 20807,
+    "L01_rate": 17.309,
+    "L04_cases": 6514,
+    "L04_rate": 5.03,
+    "L02_cases": 6170,
+    "L02_rate": 4.765,
+    "L05_cases": 28428,
+    "L05_rate": 34.814,
+    "L06_cases": 30980,
+    "L06_rate": 37.783,
+    "res_gap": 1451,
+    "res_gap_pct": 6.519,
+    "ratio_L03_L04": 3.417,
+    "ratio_L06_L03": 1.392,
+    "ratio_L05_L01": 1.366,
+    "implied_den_L03": 120211729,
+    "implied_den_L01": 120211729
+   },
+   {
+    "year": 2014,
+    "states_L03": 34,
+    "states_L04": 36,
+    "states_L06": 25,
+    "L03_cases": 21613,
+    "L03_rate": 18.085,
+    "L01_cases": 20209,
+    "L01_rate": 16.91,
+    "L04_cases": 5848,
+    "L04_rate": 4.535,
+    "L02_cases": 5580,
+    "L02_rate": 4.328,
+    "L05_cases": 27573,
+    "L05_rate": 33.083,
+    "L06_cases": 30206,
+    "L06_rate": 36.242,
+    "res_gap": 1404,
+    "res_gap_pct": 6.496,
+    "ratio_L03_L04": 3.696,
+    "ratio_L06_L03": 1.398,
+    "ratio_L05_L01": 1.364,
+    "implied_den_L03": 119508544,
+    "implied_den_L01": 119508544
+   },
+   {
+    "year": 2015,
+    "states_L03": 36,
+    "states_L04": 37,
+    "states_L06": 27,
+    "L03_cases": 21176,
+    "L03_rate": 16.629,
+    "L01_cases": 19998,
+    "L01_rate": 15.704,
+    "L04_cases": 5224,
+    "L04_rate": 3.914,
+    "L02_cases": 5007,
+    "L02_rate": 3.752,
+    "L05_cases": 27721,
+    "L05_rate": 30.62,
+    "L06_cases": 30179,
+    "L06_rate": 33.335,
+    "res_gap": 1178,
+    "res_gap_pct": 5.563,
+    "ratio_L03_L04": 4.054,
+    "ratio_L06_L03": 1.425,
+    "ratio_L05_L01": 1.386,
+    "implied_den_L03": 127341210,
+    "implied_den_L01": 127341210
+   },
+   {
+    "year": 2016,
+    "states_L03": 36,
+    "states_L04": 37,
+    "states_L06": 26,
+    "L03_cases": 22297,
+    "L03_rate": 17.103,
+    "L01_cases": 20975,
+    "L01_rate": 16.089,
+    "L04_cases": 5570,
+    "L04_rate": 4.079,
+    "L02_cases": 5312,
+    "L02_rate": 3.89,
+    "L05_cases": 27281,
+    "L05_rate": 31.708,
+    "L06_cases": 29258,
+    "L06_rate": 34.005,
+    "res_gap": 1322,
+    "res_gap_pct": 5.929,
+    "ratio_L03_L04": 4.003,
+    "ratio_L06_L03": 1.312,
+    "ratio_L05_L01": 1.301,
+    "implied_den_L03": 130371870,
+    "implied_den_L01": 130371870
+   },
+   {
+    "year": 2017,
+    "states_L03": 36,
+    "states_L04": 37,
+    "states_L06": 30,
+    "L03_cases": 21724,
+    "L03_rate": 16.404,
+    "L01_cases": 20757,
+    "L01_rate": 15.674,
+    "L04_cases": 4672,
+    "L04_rate": 3.371,
+    "L02_cases": 4534,
+    "L02_rate": 3.271,
+    "L05_cases": 30067,
+    "L05_rate": 30.443,
+    "L06_cases": 31666,
+    "L06_rate": 32.062,
+    "res_gap": 967,
+    "res_gap_pct": 4.451,
+    "ratio_L03_L04": 4.65,
+    "ratio_L06_L03": 1.458,
+    "ratio_L05_L01": 1.448,
+    "implied_den_L03": 132432321,
+    "implied_den_L01": 132432321
+   },
+   {
+    "year": 2018,
+    "states_L03": 35,
+    "states_L04": 36,
+    "states_L06": 30,
+    "L03_cases": 21663,
+    "L03_rate": 16.258,
+    "L01_cases": 20511,
+    "L01_rate": 15.393,
+    "L04_cases": 4737,
+    "L04_rate": 3.396,
+    "L02_cases": 4494,
+    "L02_rate": 3.222,
+    "L05_cases": 29463,
+    "L05_rate": 29.166,
+    "L06_cases": 31438,
+    "L06_rate": 31.122,
+    "res_gap": 1152,
+    "res_gap_pct": 5.318,
+    "ratio_L03_L04": 4.573,
+    "ratio_L06_L03": 1.451,
+    "ratio_L05_L01": 1.436,
+    "implied_den_L03": 133244941,
+    "implied_den_L01": 133244941
+   },
+   {
+    "year": 2019,
+    "states_L03": 32,
+    "states_L04": 32,
+    "states_L06": 27,
+    "L03_cases": 23184,
+    "L03_rate": 17.462,
+    "L01_cases": 22355,
+    "L01_rate": 16.837,
+    "L04_cases": 3702,
+    "L04_rate": 2.788,
+    "L02_cases": 3537,
+    "L02_rate": 2.664,
+    "L05_cases": 32356,
+    "L05_rate": 31.723,
+    "L06_cases": 33794,
+    "L06_rate": 33.133,
+    "res_gap": 829,
+    "res_gap_pct": 3.576,
+    "ratio_L03_L04": 6.263,
+    "ratio_L06_L03": 1.458,
+    "ratio_L05_L01": 1.447,
+    "implied_den_L03": 132769785,
+    "implied_den_L01": 132769785
+   },
+   {
+    "year": 2020,
+    "states_L03": 32,
+    "states_L04": 31,
+    "states_L06": 31,
+    "L03_cases": 17425,
+    "L03_rate": 14.01,
+    "L01_cases": 16832,
+    "L01_rate": 13.533,
+    "L04_cases": 2513,
+    "L04_rate": 2.039,
+    "L02_cases": 2404,
+    "L02_rate": 1.951,
+    "L05_cases": 30611,
+    "L05_rate": 25.226,
+    "L06_cases": 31861,
+    "L06_rate": 26.256,
+    "res_gap": 593,
+    "res_gap_pct": 3.403,
+    "ratio_L03_L04": 6.934,
+    "ratio_L06_L03": 1.829,
+    "ratio_L05_L01": 1.819,
+    "implied_den_L03": 124373100,
+    "implied_den_L01": 124373100
+   },
+   {
+    "year": 2021,
+    "states_L03": 30,
+    "states_L04": 30,
+    "states_L06": 30,
+    "L03_cases": 16236,
+    "L03_rate": 12.827,
+    "L01_cases": 15079,
+    "L01_rate": 11.913,
+    "L04_cases": 2280,
+    "L04_rate": 1.801,
+    "L02_cases": 2037,
+    "L02_rate": 1.609,
+    "L05_cases": 29916,
+    "L05_rate": 23.635,
+    "L06_cases": 32347,
+    "L06_rate": 25.556,
+    "res_gap": 1157,
+    "res_gap_pct": 7.126,
+    "ratio_L03_L04": 7.121,
+    "ratio_L06_L03": 1.992,
+    "ratio_L05_L01": 1.984,
+    "implied_den_L03": 126573573,
+    "implied_den_L01": 126573573
+   },
+   {
+    "year": 2022,
+    "states_L03": 27,
+    "states_L04": 27,
+    "states_L06": 27,
+    "L03_cases": 17039,
+    "L03_rate": 13.534,
+    "L01_cases": 16277,
+    "L01_rate": 12.929,
+    "L04_cases": 2531,
+    "L04_rate": 2.01,
+    "L02_cases": 2415,
+    "L02_rate": 1.918,
+    "L05_cases": 31511,
+    "L05_rate": 25.029,
+    "L06_cases": 33332,
+    "L06_rate": 26.475,
+    "res_gap": 762,
+    "res_gap_pct": 4.472,
+    "ratio_L03_L04": 6.732,
+    "ratio_L06_L03": 1.956,
+    "ratio_L05_L01": 1.936,
+    "implied_den_L03": 125898122,
+    "implied_den_L01": 125898122
+   },
+   {
+    "year": 2023,
+    "states_L03": 27,
+    "states_L04": 27,
+    "states_L06": 26,
+    "L03_cases": 15534,
+    "L03_rate": 12.533,
+    "L01_cases": 14880,
+    "L01_rate": 12.005,
+    "L04_cases": 2364,
+    "L04_rate": 1.907,
+    "L02_cases": 2245,
+    "L02_rate": 1.811,
+    "L05_cases": 29385,
+    "L05_rate": 24.09,
+    "L06_cases": 30606,
+    "L06_rate": 25.091,
+    "res_gap": 654,
+    "res_gap_pct": 4.21,
+    "ratio_L03_L04": 6.571,
+    "ratio_L06_L03": 1.97,
+    "ratio_L05_L01": 1.975,
+    "implied_den_L03": 123948687,
+    "implied_den_L01": 123948687
+   },
+   {
+    "year": 2024,
+    "states_L03": 7,
+    "states_L04": 7,
+    "states_L06": 7,
+    "L03_cases": 3437,
+    "L03_rate": 8.766,
+    "L01_cases": 3396,
+    "L01_rate": 8.662,
+    "L04_cases": 532,
+    "L04_rate": 1.357,
+    "L02_cases": 529,
+    "L02_rate": 1.349,
+    "L05_cases": 7310,
+    "L05_rate": 18.644,
+    "L06_cases": 7691,
+    "L06_rate": 19.616,
+    "res_gap": 41,
+    "res_gap_pct": 1.193,
+    "ratio_L03_L04": 6.46,
+    "ratio_L06_L03": 2.238,
+    "ratio_L05_L01": 2.152,
+    "implied_den_L03": 39207331,
+    "implied_den_L01": 39207331
+   }
+  ],
+  "key_years": {
+   "2010": {
+    "states_L03": 38,
+    "states_L04": 39,
+    "states_L06": 26,
+    "L03_cases": 27987,
+    "L03_rate": 23.218,
+    "L01_cases": 25958,
+    "L01_rate": 21.535,
+    "L04_cases": 8876,
+    "L04_rate": 7.023,
+    "L02_cases": 8460,
+    "L05_cases": 31890,
+    "L06_cases": 34989,
+    "res_gap": 2029,
+    "res_gap_pct": 7.25,
+    "ratio_L03_L04": 3.153,
+    "ratio_L06_L03": 1.25,
+    "ratio_L05_L01": 1.228,
+    "implied_den_L03": 120539991,
+    "implied_den_L01": 120539991
+   },
+   "2019": {
+    "states_L03": 32,
+    "states_L04": 32,
+    "states_L06": 27,
+    "L03_cases": 23184,
+    "L03_rate": 17.462,
+    "L01_cases": 22355,
+    "L01_rate": 16.837,
+    "L04_cases": 3702,
+    "L04_rate": 2.788,
+    "L02_cases": 3537,
+    "L05_cases": 32356,
+    "L06_cases": 33794,
+    "res_gap": 829,
+    "res_gap_pct": 3.576,
+    "ratio_L03_L04": 6.263,
+    "ratio_L06_L03": 1.458,
+    "ratio_L05_L01": 1.447,
+    "implied_den_L03": 132769785,
+    "implied_den_L01": 132769785
+   },
+   "2020": {
+    "states_L03": 32,
+    "states_L04": 31,
+    "states_L06": 31,
+    "L03_cases": 17425,
+    "L03_rate": 14.01,
+    "L01_cases": 16832,
+    "L01_rate": 13.533,
+    "L04_cases": 2513,
+    "L04_rate": 2.039,
+    "L02_cases": 2404,
+    "L05_cases": 30611,
+    "L06_cases": 31861,
+    "res_gap": 593,
+    "res_gap_pct": 3.403,
+    "ratio_L03_L04": 6.934,
+    "ratio_L06_L03": 1.829,
+    "ratio_L05_L01": 1.819,
+    "implied_den_L03": 124373100,
+    "implied_den_L01": 124373100
+   },
+   "2022": {
+    "states_L03": 27,
+    "states_L04": 27,
+    "states_L06": 27,
+    "L03_cases": 17039,
+    "L03_rate": 13.534,
+    "L01_cases": 16277,
+    "L01_rate": 12.929,
+    "L04_cases": 2531,
+    "L04_rate": 2.01,
+    "L02_cases": 2415,
+    "L05_cases": 31511,
+    "L06_cases": 33332,
+    "res_gap": 762,
+    "res_gap_pct": 4.472,
+    "ratio_L03_L04": 6.732,
+    "ratio_L06_L03": 1.956,
+    "ratio_L05_L01": 1.936,
+    "implied_den_L03": 125898122,
+    "implied_den_L01": 125898122
+   },
+   "2023": {
+    "states_L03": 27,
+    "states_L04": 27,
+    "states_L06": 26,
+    "L03_cases": 15534,
+    "L03_rate": 12.533,
+    "L01_cases": 14880,
+    "L01_rate": 12.005,
+    "L04_cases": 2364,
+    "L04_rate": 1.907,
+    "L02_cases": 2245,
+    "L05_cases": 29385,
+    "L06_cases": 30606,
+    "res_gap": 654,
+    "res_gap_pct": 4.21,
+    "ratio_L03_L04": 6.571,
+    "ratio_L06_L03": 1.97,
+    "ratio_L05_L01": 1.975,
+    "implied_den_L03": 123948687,
+    "implied_den_L01": 123948687
+   },
+   "2024": {
+    "states_L03": 7,
+    "states_L04": 7,
+    "states_L06": 7,
+    "L03_cases": 3437,
+    "L03_rate": 8.766,
+    "L01_cases": 3396,
+    "L01_rate": 8.662,
+    "L04_cases": 532,
+    "L04_rate": 1.357,
+    "L02_cases": 529,
+    "L05_cases": 7310,
+    "L06_cases": 7691,
+    "res_gap": 41,
+    "res_gap_pct": 1.193,
+    "ratio_L03_L04": 6.46,
+    "ratio_L06_L03": 2.238,
+    "ratio_L05_L01": 2.152,
+    "implied_den_L03": 39207331,
+    "implied_den_L01": 39207331
+   }
+  },
+  "changes": {
+   "L03_C_2010_2024": {
+    "value_from": 27987,
+    "value_to": 3437,
+    "pct_change": -87.72,
+    "ci95_low": -88.15,
+    "ci95_high": -87.28,
+    "from": 2010,
+    "to": 2024
+   },
+   "L03_C_2010_2023": {
+    "value_from": 27987,
+    "value_to": 15534,
+    "pct_change": -44.5,
+    "ci95_low": -45.57,
+    "ci95_high": -43.4,
+    "from": 2010,
+    "to": 2023
+   },
+   "L03_C_2010_2019": {
+    "value_from": 27987,
+    "value_to": 23184,
+    "pct_change": -17.16,
+    "ci95_low": -18.59,
+    "ci95_high": -15.71,
+    "from": 2010,
+    "to": 2019
+   },
+   "L03_C_2019_2020": {
+    "value_from": 23184,
+    "value_to": 17425,
+    "pct_change": -24.84,
+    "ci95_low": -26.3,
+    "ci95_high": -23.35,
+    "from": 2019,
+    "to": 2020
+   },
+   "L03_C_2023_2024": {
+    "value_from": 15534,
+    "value_to": 3437,
+    "pct_change": -77.87,
+    "ci95_low": -78.68,
+    "ci95_high": -77.04,
+    "from": 2023,
+    "to": 2024
+   },
+   "L03_C_2011_2023": {
+    "value_from": 24765,
+    "value_to": 15534,
+    "pct_change": -37.27,
+    "ci95_low": -38.52,
+    "ci95_high": -36.0,
+    "from": 2011,
+    "to": 2023
+   },
+   "L03_C_2011_2024": {
+    "value_from": 24765,
+    "value_to": 3437,
+    "pct_change": -86.12,
+    "ci95_low": -86.61,
+    "ci95_high": -85.62,
+    "from": 2011,
+    "to": 2024
+   },
+   "L01_C_2010_2024": {
+    "value_from": 25958,
+    "value_to": 3396,
+    "pct_change": -86.92,
+    "ci95_low": -87.38,
+    "ci95_high": -86.44,
+    "from": 2010,
+    "to": 2024
+   },
+   "L01_C_2010_2023": {
+    "value_from": 25958,
+    "value_to": 14880,
+    "pct_change": -42.68,
+    "ci95_low": -43.82,
+    "ci95_high": -41.51,
+    "from": 2010,
+    "to": 2023
+   },
+   "L01_C_2023_2024": {
+    "value_from": 14880,
+    "value_to": 3396,
+    "pct_change": -77.18,
+    "ci95_low": -78.01,
+    "ci95_high": -76.31,
+    "from": 2023,
+    "to": 2024
+   },
+   "L01_C_2011_2023": {
+    "value_from": 22183,
+    "value_to": 14880,
+    "pct_change": -32.92,
+    "ci95_low": -34.3,
+    "ci95_high": -31.51,
+    "from": 2011,
+    "to": 2023
+   },
+   "L04_C_2010_2024": {
+    "value_from": 8876,
+    "value_to": 532,
+    "pct_change": -94.01,
+    "ci95_low": -94.51,
+    "ci95_high": -93.46,
+    "from": 2010,
+    "to": 2024
+   },
+   "L04_C_2010_2023": {
+    "value_from": 8876,
+    "value_to": 2364,
+    "pct_change": -73.37,
+    "ci95_low": -74.55,
+    "ci95_high": -72.13,
+    "from": 2010,
+    "to": 2023
+   },
+   "L04_C_2023_2024": {
+    "value_from": 2364,
+    "value_to": 532,
+    "pct_change": -77.5,
+    "ci95_low": -79.52,
+    "ci95_high": -75.28,
+    "from": 2023,
+    "to": 2024
+   },
+   "L04_C_2011_2023": {
+    "value_from": 8436,
+    "value_to": 2364,
+    "pct_change": -71.98,
+    "ci95_low": -73.23,
+    "ci95_high": -70.67,
+    "from": 2011,
+    "to": 2023
+   },
+   "L06_C_2010_2024": {
+    "value_from": 34989,
+    "value_to": 7691,
+    "pct_change": -78.02,
+    "ci95_low": -78.55,
+    "ci95_high": -77.47,
+    "from": 2010,
+    "to": 2024
+   },
+   "L06_C_2010_2023": {
+    "value_from": 34989,
+    "value_to": 30606,
+    "pct_change": -12.53,
+    "ci95_low": -13.86,
+    "ci95_high": -11.17,
+    "from": 2010,
+    "to": 2023
+   },
+   "L06_C_2023_2024": {
+    "value_from": 30606,
+    "value_to": 7691,
+    "pct_change": -74.87,
+    "ci95_low": -75.49,
+    "ci95_high": -74.23,
+    "from": 2023,
+    "to": 2024
+   },
+   "L06_C_2011_2023": {
+    "value_from": 32304,
+    "value_to": 30606,
+    "pct_change": -5.26,
+    "ci95_low": -6.73,
+    "ci95_high": -3.76,
+    "from": 2011,
+    "to": 2023
+   },
+   "L05_C_2010_2024": {
+    "value_from": 31890,
+    "value_to": 7310,
+    "pct_change": -77.08,
+    "ci95_low": -77.65,
+    "ci95_high": -76.49,
+    "from": 2010,
+    "to": 2024
+   },
+   "L05_C_2010_2023": {
+    "value_from": 31890,
+    "value_to": 29385,
+    "pct_change": -7.86,
+    "ci95_low": -9.3,
+    "ci95_high": -6.38,
+    "from": 2010,
+    "to": 2023
+   }
+  },
+  "rate_changes": {
+   "L03_R_2010_2024": {
+    "rate_from": 23.218,
+    "rate_to": 8.766,
+    "pct_change": -62.24,
+    "ci95_low": -63.56,
+    "ci95_high": -60.88,
+    "from": 2010,
+    "to": 2024
+   },
+   "L03_R_2010_2023": {
+    "rate_from": 23.218,
+    "rate_to": 12.533,
+    "pct_change": -46.02,
+    "ci95_low": -47.07,
+    "ci95_high": -44.95,
+    "from": 2010,
+    "to": 2023
+   },
+   "L03_R_2019_2020": {
+    "rate_from": 17.462,
+    "rate_to": 14.01,
+    "pct_change": -19.77,
+    "ci95_low": -21.33,
+    "ci95_high": -18.17,
+    "from": 2019,
+    "to": 2020
+   },
+   "L03_R_2023_2024": {
+    "rate_from": 12.533,
+    "rate_to": 8.766,
+    "pct_change": -30.05,
+    "ci95_low": -32.59,
+    "ci95_high": -27.42,
+    "from": 2023,
+    "to": 2024
+   },
+   "L03_R_2011_2023": {
+    "rate_from": 20.824,
+    "rate_to": 12.533,
+    "pct_change": -39.82,
+    "ci95_low": -41.01,
+    "ci95_high": -38.6,
+    "from": 2011,
+    "to": 2023
+   },
+   "L03_R_2011_2024": {
+    "rate_from": 20.824,
+    "rate_to": 8.766,
+    "pct_change": -57.9,
+    "ci95_low": -59.38,
+    "ci95_high": -56.37,
+    "from": 2011,
+    "to": 2024
+   },
+   "L01_R_2010_2024": {
+    "rate_from": 21.535,
+    "rate_to": 8.662,
+    "pct_change": -59.78,
+    "ci95_low": -61.19,
+    "ci95_high": -58.31,
+    "from": 2010,
+    "to": 2024
+   },
+   "L01_R_2010_2023": {
+    "rate_from": 21.535,
+    "rate_to": 12.005,
+    "pct_change": -44.25,
+    "ci95_low": -45.37,
+    "ci95_high": -43.12,
+    "from": 2010,
+    "to": 2023
+   },
+   "L01_R_2023_2024": {
+    "rate_from": 12.005,
+    "rate_to": 8.662,
+    "pct_change": -27.85,
+    "ci95_low": -30.49,
+    "ci95_high": -25.11,
+    "from": 2023,
+    "to": 2024
+   },
+   "L04_R_2010_2024": {
+    "rate_from": 7.023,
+    "rate_to": 1.357,
+    "pct_change": -80.68,
+    "ci95_low": -82.3,
+    "ci95_high": -78.91,
+    "from": 2010,
+    "to": 2024
+   },
+   "L04_R_2010_2023": {
+    "rate_from": 7.023,
+    "rate_to": 1.907,
+    "pct_change": -72.84,
+    "ci95_low": -74.05,
+    "ci95_high": -71.58,
+    "from": 2010,
+    "to": 2023
+   },
+   "L04_R_2023_2024": {
+    "rate_from": 1.907,
+    "rate_to": 1.357,
+    "pct_change": -28.86,
+    "ci95_low": -35.24,
+    "ci95_high": -21.84,
+    "from": 2023,
+    "to": 2024
+   },
+   "L06_R_2010_2024": {
+    "rate_from": 43.178,
+    "rate_to": 19.616,
+    "pct_change": -54.57,
+    "ci95_low": -55.68,
+    "ci95_high": -53.43,
+    "from": 2010,
+    "to": 2024
+   },
+   "L06_R_2010_2023": {
+    "rate_from": 43.178,
+    "rate_to": 25.091,
+    "pct_change": -41.89,
+    "ci95_low": -42.77,
+    "ci95_high": -40.99,
+    "from": 2010,
+    "to": 2023
+   },
+   "L06_R_2023_2024": {
+    "rate_from": 25.091,
+    "rate_to": 19.616,
+    "pct_change": -21.82,
+    "ci95_low": -23.75,
+    "ci95_high": -19.84,
+    "from": 2023,
+    "to": 2024
+   }
+  },
+  "trends": {
+   "L03_C_2010_2023": {
+    "label": "L03_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.603,
+    "ci95_low": -4.423,
+    "ci95_high": -2.775,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.794,
+    "beta_log": -0.03669075,
+    "se_hc1": 0.00435907
+   },
+   "L03_C_2010_2024": {
+    "label": "L03_C 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -7.225,
+    "ci95_low": -13.048,
+    "ci95_high": -1.011,
+    "p_value": 0.0233671,
+    "p_display": "0.023",
+    "r2": 0.459,
+    "beta_log": -0.07498857,
+    "se_hc1": 0.0330728
+   },
+   "L03_C_2011_2023": {
+    "label": "L03_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -3.411,
+    "ci95_low": -4.275,
+    "ci95_high": -2.54,
+    "p_value": 3.66374e-14,
+    "p_display": "<0.001",
+    "r2": 0.743,
+    "beta_log": -0.03470776,
+    "se_hc1": 0.00458347
+   },
+   "L03_C_2011_2024": {
+    "label": "L03_C 2011-2024",
+    "start": 2011,
+    "end": 2024,
+    "n": 14,
+    "annual_pct_change": -7.574,
+    "ci95_low": -14.167,
+    "ci95_high": -0.475,
+    "p_value": 0.0369744,
+    "p_display": "0.037",
+    "r2": 0.434,
+    "beta_log": -0.07875998,
+    "se_hc1": 0.03775562
+   },
+   "L03_C_2010_2019": {
+    "label": "L03_C 2010-2019",
+    "start": 2010,
+    "end": 2019,
+    "n": 10,
+    "annual_pct_change": -1.917,
+    "ci95_low": -3.617,
+    "ci95_high": -0.188,
+    "p_value": 0.0299468,
+    "p_display": "0.030",
+    "r2": 0.466,
+    "beta_log": -0.01936117,
+    "se_hc1": 0.00891893
+   },
+   "L03_C_2019_2023": {
+    "label": "L03_C 2019-2023",
+    "start": 2019,
+    "end": 2023,
+    "n": 5,
+    "annual_pct_change": -7.903,
+    "ci95_low": -13.467,
+    "ci95_high": -1.981,
+    "p_value": 0.00962146,
+    "p_display": "0.010",
+    "r2": 0.684,
+    "beta_log": -0.08232636,
+    "se_hc1": 0.03179674
+   },
+   "L03_C_2015_2023": {
+    "label": "L03_C 2015-2023",
+    "start": 2015,
+    "end": 2023,
+    "n": 9,
+    "annual_pct_change": -4.633,
+    "ci95_low": -6.266,
+    "ci95_high": -2.972,
+    "p_value": 7.26824e-08,
+    "p_display": "<0.001",
+    "r2": 0.699,
+    "beta_log": -0.04743774,
+    "se_hc1": 0.0088102
+   },
+   "L03_R_2010_2023": {
+    "label": "L03_R 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -4.098,
+    "ci95_low": -4.707,
+    "ci95_high": -3.484,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.906,
+    "beta_log": -0.04184103,
+    "se_hc1": 0.00325248
+   },
+   "L03_R_2010_2024": {
+    "label": "L03_R 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -4.888,
+    "ci95_low": -6.25,
+    "ci95_high": -3.506,
+    "p_value": 9.85012e-12,
+    "p_display": "<0.001",
+    "r2": 0.85,
+    "beta_log": -0.0501111,
+    "se_hc1": 0.00735989
+   },
+   "L03_R_2011_2023": {
+    "label": "L03_R 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -3.886,
+    "ci95_low": -4.461,
+    "ci95_high": -3.306,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.886,
+    "beta_log": -0.03963156,
+    "se_hc1": 0.00306566
+   },
+   "L03_R_2010_2019": {
+    "label": "L03_R 2010-2019",
+    "start": 2010,
+    "end": 2019,
+    "n": 10,
+    "annual_pct_change": -3.358,
+    "ci95_low": -4.906,
+    "ci95_high": -1.786,
+    "p_value": 3.33727e-05,
+    "p_display": "<0.001",
+    "r2": 0.774,
+    "beta_log": -0.03416173,
+    "se_hc1": 0.00823345
+   },
+   "L03_R_2019_2023": {
+    "label": "L03_R 2019-2023",
+    "start": 2019,
+    "end": 2023,
+    "n": 5,
+    "annual_pct_change": -6.742,
+    "ci95_low": -11.208,
+    "ci95_high": -2.051,
+    "p_value": 0.00530899,
+    "p_display": "0.005",
+    "r2": 0.697,
+    "beta_log": -0.06979526,
+    "se_hc1": 0.02503721
+   },
+   "L03_R_2015_2023": {
+    "label": "L03_R 2015-2023",
+    "start": 2015,
+    "end": 2023,
+    "n": 9,
+    "annual_pct_change": -4.04,
+    "ci95_low": -5.204,
+    "ci95_high": -2.861,
+    "p_value": 3.53635e-11,
+    "p_display": "<0.001",
+    "r2": 0.744,
+    "beta_log": -0.04123502,
+    "se_hc1": 0.00622669
+   },
+   "L01_C_2010_2023": {
+    "label": "L01_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.251,
+    "ci95_low": -4.209,
+    "ci95_high": -2.283,
+    "p_value": 7.56517e-11,
+    "p_display": "<0.001",
+    "r2": 0.722,
+    "beta_log": -0.03305136,
+    "se_hc1": 0.00507779
+   },
+   "L01_C_2011_2023": {
+    "label": "L01_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -3.023,
+    "ci95_low": -4.021,
+    "ci95_high": -2.013,
+    "p_value": 6.25142e-09,
+    "p_display": "<0.001",
+    "r2": 0.654,
+    "beta_log": -0.0306913,
+    "se_hc1": 0.0052826
+   },
+   "L01_C_2010_2019": {
+    "label": "L01_C 2010-2019",
+    "start": 2010,
+    "end": 2019,
+    "n": 10,
+    "annual_pct_change": -1.335,
+    "ci95_low": -3.224,
+    "ci95_high": 0.59,
+    "p_value": 0.172747,
+    "p_display": "0.173",
+    "r2": 0.28,
+    "beta_log": -0.01344296,
+    "se_hc1": 0.00985966
+   },
+   "L01_C_2019_2023": {
+    "label": "L01_C 2019-2023",
+    "start": 2019,
+    "end": 2023,
+    "n": 5,
+    "annual_pct_change": -8.127,
+    "ci95_low": -13.933,
+    "ci95_high": -1.929,
+    "p_value": 0.0109319,
+    "p_display": "0.011",
+    "r2": 0.66,
+    "beta_log": -0.08475927,
+    "se_hc1": 0.03330596
+   },
+   "L01_R_2010_2023": {
+    "label": "L01_R 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.748,
+    "ci95_low": -4.488,
+    "ci95_high": -3.002,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.865,
+    "beta_log": -0.03820164,
+    "se_hc1": 0.00393712
+   },
+   "L01_R_2011_2023": {
+    "label": "L01_R 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -3.499,
+    "ci95_low": -4.184,
+    "ci95_high": -2.809,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.834,
+    "beta_log": -0.0356151,
+    "se_hc1": 0.00363509
+   },
+   "L04_C_2010_2023": {
+    "label": "L04_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -10.491,
+    "ci95_low": -11.595,
+    "ci95_high": -9.373,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.944,
+    "beta_log": -0.11082962,
+    "se_hc1": 0.00633019
+   },
+   "L04_C_2010_2024": {
+    "label": "L04_C 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -13.394,
+    "ci95_low": -18.224,
+    "ci95_high": -8.279,
+    "p_value": 9.04064e-07,
+    "p_display": "<0.001",
+    "r2": 0.796,
+    "beta_log": -0.14379986,
+    "se_hc1": 0.02927851
+   },
+   "L04_C_2011_2023": {
+    "label": "L04_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -10.683,
+    "ci95_low": -11.885,
+    "ci95_high": -9.465,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.935,
+    "beta_log": -0.11298199,
+    "se_hc1": 0.00691133
+   },
+   "L04_C_2010_2019": {
+    "label": "L04_C 2010-2019",
+    "start": 2010,
+    "end": 2019,
+    "n": 10,
+    "annual_pct_change": -8.565,
+    "ci95_low": -9.733,
+    "ci95_high": -7.381,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.956,
+    "beta_log": -0.08953775,
+    "se_hc1": 0.00655944
+   },
+   "L04_C_2019_2023": {
+    "label": "L04_C 2019-2023",
+    "start": 2019,
+    "end": 2023,
+    "n": 5,
+    "annual_pct_change": -8.515,
+    "ci95_low": -16.934,
+    "ci95_high": 0.758,
+    "p_value": 0.0708127,
+    "p_display": "0.071",
+    "r2": 0.52,
+    "beta_log": -0.0889899,
+    "se_hc1": 0.04925612
+   },
+   "L04_R_2010_2023": {
+    "label": "L04_R 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -10.349,
+    "ci95_low": -11.374,
+    "ci95_high": -9.312,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.964,
+    "beta_log": -0.10924367,
+    "se_hc1": 0.00586604
+   },
+   "L04_R_2010_2024": {
+    "label": "L04_R 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -10.642,
+    "ci95_low": -11.561,
+    "ci95_high": -9.713,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.969,
+    "beta_log": -0.11251916,
+    "se_hc1": 0.00527567
+   },
+   "L04_R_2011_2023": {
+    "label": "L04_R 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -10.405,
+    "ci95_low": -11.563,
+    "ci95_high": -9.233,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.956,
+    "beta_log": -0.10987565,
+    "se_hc1": 0.0066348
+   },
+   "L06_C_2010_2023": {
+    "label": "L06_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -0.263,
+    "ci95_low": -0.974,
+    "ci95_high": 0.452,
+    "p_value": 0.469512,
+    "p_display": "0.470",
+    "r2": 0.039,
+    "beta_log": -0.00263823,
+    "se_hc1": 0.00364763
+   },
+   "L06_C_2011_2023": {
+    "label": "L06_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": 0.018,
+    "ci95_low": -0.775,
+    "ci95_high": 0.817,
+    "p_value": 0.965169,
+    "p_display": "0.965",
+    "r2": 0.0,
+    "beta_log": 0.00017738,
+    "se_hc1": 0.00406207
+   },
+   "L06_C_2010_2019": {
+    "label": "L06_C 2010-2019",
+    "start": 2010,
+    "end": 2019,
+    "n": 10,
+    "annual_pct_change": -0.729,
+    "ci95_low": -2.143,
+    "ci95_high": 0.706,
+    "p_value": 0.317868,
+    "p_display": "0.318",
+    "r2": 0.121,
+    "beta_log": -0.00731171,
+    "se_hc1": 0.00732014
+   },
+   "L06_C_2019_2023": {
+    "label": "L06_C 2019-2023",
+    "start": 2019,
+    "end": 2023,
+    "n": 5,
+    "annual_pct_change": -1.519,
+    "ci95_low": -3.455,
+    "ci95_high": 0.457,
+    "p_value": 0.130961,
+    "p_display": "0.131",
+    "r2": 0.384,
+    "beta_log": -0.01530392,
+    "se_hc1": 0.01013289
+   },
+   "L06_R_2010_2023": {
+    "label": "L06_R 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -4.473,
+    "ci95_low": -5.078,
+    "ci95_high": -3.864,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.93,
+    "beta_log": -0.04576264,
+    "se_hc1": 0.00324254
+   },
+   "L06_R_2010_2024": {
+    "label": "L06_R 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -4.904,
+    "ci95_low": -5.787,
+    "ci95_high": -4.013,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.921,
+    "beta_log": -0.05028113,
+    "se_hc1": 0.00475861
+   },
+   "L06_R_2011_2023": {
+    "label": "L06_R 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -4.592,
+    "ci95_low": -5.27,
+    "ci95_high": -3.91,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.921,
+    "beta_log": -0.04701062,
+    "se_hc1": 0.00363531
+   },
+   "L05_C_2010_2023": {
+    "label": "L05_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 0.313,
+    "ci95_low": -0.469,
+    "ci95_high": 1.101,
+    "p_value": 0.433429,
+    "p_display": "0.433",
+    "r2": 0.052,
+    "beta_log": 0.00312763,
+    "se_hc1": 0.0039927
+   },
+   "L05_C_2011_2023": {
+    "label": "L05_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": 0.675,
+    "ci95_low": -0.06,
+    "ci95_high": 1.416,
+    "p_value": 0.0718776,
+    "p_display": "0.072",
+    "r2": 0.222,
+    "beta_log": 0.00673066,
+    "se_hc1": 0.00373948
+   },
+   "L02_C_2010_2023": {
+    "label": "L02_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -10.48,
+    "ci95_low": -11.73,
+    "ci95_high": -9.213,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.934,
+    "beta_log": -0.11071358,
+    "se_hc1": 0.0071725
+   },
+   "L02_C_2011_2023": {
+    "label": "L02_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -10.644,
+    "ci95_low": -12.037,
+    "ci95_high": -9.229,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.923,
+    "beta_log": -0.11254236,
+    "se_hc1": 0.00801624
+   },
+   "L04_C_1994_2024": {
+    "label": "L04_C 1994-2024",
+    "start": 1994,
+    "end": 2024,
+    "n": 31,
+    "annual_pct_change": -6.116,
+    "ci95_low": -8.135,
+    "ci95_high": -4.053,
+    "p_value": 1.27016e-08,
+    "p_display": "<0.001",
+    "r2": 0.695,
+    "beta_log": -0.06311074,
+    "se_hc1": 0.01109146
+   },
+   "L04_C_1994_2009": {
+    "label": "L04_C 1994-2009",
+    "start": 1994,
+    "end": 2009,
+    "n": 16,
+    "annual_pct_change": -1.131,
+    "ci95_low": -2.366,
+    "ci95_high": 0.119,
+    "p_value": 0.0760993,
+    "p_display": "0.076",
+    "r2": 0.278,
+    "beta_log": -0.01137297,
+    "se_hc1": 0.00641171
+   }
+  },
+  "ratios_by_year": {
+   "2010": {
+    "L03_L04": 3.153,
+    "L06_L03": 1.25,
+    "L05_L01": 1.228
+   },
+   "2011": {
+    "L03_L04": 2.936,
+    "L06_L03": 1.304,
+    "L05_L01": 1.261
+   },
+   "2012": {
+    "L03_L04": 3.288,
+    "L06_L03": 1.453,
+    "L05_L01": 1.411
+   },
+   "2013": {
+    "L03_L04": 3.417,
+    "L06_L03": 1.392,
+    "L05_L01": 1.366
+   },
+   "2014": {
+    "L03_L04": 3.696,
+    "L06_L03": 1.398,
+    "L05_L01": 1.364
+   },
+   "2015": {
+    "L03_L04": 4.054,
+    "L06_L03": 1.425,
+    "L05_L01": 1.386
+   },
+   "2016": {
+    "L03_L04": 4.003,
+    "L06_L03": 1.312,
+    "L05_L01": 1.301
+   },
+   "2017": {
+    "L03_L04": 4.65,
+    "L06_L03": 1.458,
+    "L05_L01": 1.448
+   },
+   "2018": {
+    "L03_L04": 4.573,
+    "L06_L03": 1.451,
+    "L05_L01": 1.436
+   },
+   "2019": {
+    "L03_L04": 6.263,
+    "L06_L03": 1.458,
+    "L05_L01": 1.447
+   },
+   "2020": {
+    "L03_L04": 6.934,
+    "L06_L03": 1.829,
+    "L05_L01": 1.819
+   },
+   "2021": {
+    "L03_L04": 7.121,
+    "L06_L03": 1.992,
+    "L05_L01": 1.984
+   },
+   "2022": {
+    "L03_L04": 6.732,
+    "L06_L03": 1.956,
+    "L05_L01": 1.936
+   },
+   "2023": {
+    "L03_L04": 6.571,
+    "L06_L03": 1.97,
+    "L05_L01": 1.975
+   },
+   "2024": {
+    "L03_L04": 6.46,
+    "L06_L03": 2.238,
+    "L05_L01": 2.152
+   }
+  },
+  "long_l04": {
+   "years": [
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "values": {
+    "1994": 9225,
+    "1995": 10260,
+    "1996": 11607,
+    "1997": 12613,
+    "1998": 10454,
+    "1999": 10309,
+    "2000": 10718,
+    "2001": 9517,
+    "2002": 10690,
+    "2003": 10404,
+    "2004": 9530,
+    "2005": 9235,
+    "2006": 9880,
+    "2007": 10190,
+    "2008": 9709,
+    "2009": 7992,
+    "2010": 8876,
+    "2011": 8436,
+    "2012": 7373,
+    "2013": 6514,
+    "2014": 5848,
+    "2015": 5224,
+    "2016": 5570,
+    "2017": 4672,
+    "2018": 4737,
+    "2019": 3702,
+    "2020": 2513,
+    "2021": 2280,
+    "2022": 2531,
+    "2023": 2364,
+    "2024": 532
+   },
+   "peak_year": 1997,
+   "peak_value": 12613,
+   "trough_year": 2024,
+   "trough_value": 532,
+   "value_1994": 9225,
+   "value_2009": 7992,
+   "value_2010": 8876,
+   "value_2019": 3702,
+   "value_2020": 2513,
+   "value_2021": 2280,
+   "value_2023": 2364,
+   "value_2024": 532,
+   "change_1994_2024_pct": -94.23,
+   "change_2010_2024_pct": -94.01,
+   "n_years_dedup": 31,
+   "note": "1994-2009 raw responses contain two identical records per year; deduplicated by year."
+  }
+ },
+ "state_year": {
+  "n_rows": 630,
+  "n_states_union": 42,
+  "participation_by_year": [
+   {
+    "year": 2010,
+    "n_states_L03": 38,
+    "n_states_L04": 39,
+    "n_states_L06": 26,
+    "n_added": 0,
+    "n_removed": 0,
+    "added": [],
+    "removed": [],
+    "total_cases": 27987,
+    "top1_share_pct": 10.71,
+    "top5_share_pct": 43.06,
+    "hhi": 549.76
+   },
+   {
+    "year": 2011,
+    "n_states_L03": 37,
+    "n_states_L04": 39,
+    "n_states_L06": 23,
+    "n_added": 1,
+    "n_removed": 2,
+    "added": [
+     "CO"
+    ],
+    "removed": [
+     "KY",
+     "MA"
+    ],
+    "total_cases": 24765,
+    "top1_share_pct": 12.07,
+    "top5_share_pct": 42.87,
+    "hhi": 576.32
+   },
+   {
+    "year": 2012,
+    "n_states_L03": 37,
+    "n_states_L04": 39,
+    "n_states_L06": 24,
+    "n_added": 0,
+    "n_removed": 0,
+    "added": [],
+    "removed": [],
+    "total_cases": 24241,
+    "top1_share_pct": 12.26,
+    "top5_share_pct": 43.43,
+    "hhi": 578.83
+   },
+   {
+    "year": 2013,
+    "n_states_L03": 35,
+    "n_states_L04": 37,
+    "n_states_L06": 25,
+    "n_added": 2,
+    "n_removed": 4,
+    "added": [
+     "KY",
+     "WY"
+    ],
+    "removed": [
+     "KS",
+     "ME",
+     "RI",
+     "UT"
+    ],
+    "total_cases": 22258,
+    "top1_share_pct": 14.13,
+    "top5_share_pct": 45.77,
+    "hhi": 615.6
+   },
+   {
+    "year": 2014,
+    "n_states_L03": 34,
+    "n_states_L04": 36,
+    "n_states_L06": 25,
+    "n_added": 0,
+    "n_removed": 1,
+    "added": [],
+    "removed": [
+     "AZ"
+    ],
+    "total_cases": 21613,
+    "top1_share_pct": 12.52,
+    "top5_share_pct": 44.13,
+    "hhi": 585.84
+   },
+   {
+    "year": 2015,
+    "n_states_L03": 36,
+    "n_states_L04": 37,
+    "n_states_L06": 27,
+    "n_added": 3,
+    "n_removed": 1,
+    "added": [
+     "AZ",
+     "KS",
+     "MA"
+    ],
+    "removed": [
+     "KY"
+    ],
+    "total_cases": 21176,
+    "top1_share_pct": 11.41,
+    "top5_share_pct": 40.52,
+    "hhi": 532.36
+   },
+   {
+    "year": 2016,
+    "n_states_L03": 36,
+    "n_states_L04": 37,
+    "n_states_L06": 26,
+    "n_added": 1,
+    "n_removed": 1,
+    "added": [
+     "MS"
+    ],
+    "removed": [
+     "AK"
+    ],
+    "total_cases": 22297,
+    "top1_share_pct": 11.11,
+    "top5_share_pct": 38.0,
+    "hhi": 498.59
+   },
+   {
+    "year": 2017,
+    "n_states_L03": 36,
+    "n_states_L04": 37,
+    "n_states_L06": 30,
+    "n_added": 0,
+    "n_removed": 0,
+    "added": [],
+    "removed": [],
+    "total_cases": 21724,
+    "top1_share_pct": 11.22,
+    "top5_share_pct": 40.03,
+    "hhi": 519.02
+   },
+   {
+    "year": 2018,
+    "n_states_L03": 35,
+    "n_states_L04": 36,
+    "n_states_L06": 30,
+    "n_added": 0,
+    "n_removed": 1,
+    "added": [],
+    "removed": [
+     "NM"
+    ],
+    "total_cases": 21663,
+    "top1_share_pct": 10.79,
+    "top5_share_pct": 37.79,
+    "hhi": 516.76
+   },
+   {
+    "year": 2019,
+    "n_states_L03": 32,
+    "n_states_L04": 32,
+    "n_states_L06": 27,
+    "n_added": 1,
+    "n_removed": 4,
+    "added": [
+     "PA"
+    ],
+    "removed": [
+     "AL",
+     "SC",
+     "WA",
+     "WY"
+    ],
+    "total_cases": 23184,
+    "top1_share_pct": 16.99,
+    "top5_share_pct": 43.85,
+    "hhi": 669.01
+   },
+   {
+    "year": 2020,
+    "n_states_L03": 32,
+    "n_states_L04": 31,
+    "n_states_L06": 31,
+    "n_added": 0,
+    "n_removed": 0,
+    "added": [],
+    "removed": [],
+    "total_cases": 17425,
+    "top1_share_pct": 17.9,
+    "top5_share_pct": 46.9,
+    "hhi": 724.35
+   },
+   {
+    "year": 2021,
+    "n_states_L03": 30,
+    "n_states_L04": 30,
+    "n_states_L06": 30,
+    "n_added": 1,
+    "n_removed": 3,
+    "added": [
+     "WA"
+    ],
+    "removed": [
+     "IA",
+     "MD",
+     "MS"
+    ],
+    "total_cases": 16236,
+    "top1_share_pct": 12.57,
+    "top5_share_pct": 43.06,
+    "hhi": 622.12
+   },
+   {
+    "year": 2022,
+    "n_states_L03": 27,
+    "n_states_L04": 27,
+    "n_states_L06": 27,
+    "n_added": 0,
+    "n_removed": 3,
+    "added": [],
+    "removed": [
+     "CO",
+     "LA",
+     "VT"
+    ],
+    "total_cases": 17039,
+    "top1_share_pct": 14.48,
+    "top5_share_pct": 43.51,
+    "hhi": 665.43
+   },
+   {
+    "year": 2023,
+    "n_states_L03": 27,
+    "n_states_L04": 27,
+    "n_states_L06": 26,
+    "n_added": 2,
+    "n_removed": 2,
+    "added": [
+     "KY",
+     "NM"
+    ],
+    "removed": [
+     "KS",
+     "OH"
+    ],
+    "total_cases": 15534,
+    "top1_share_pct": 14.93,
+    "top5_share_pct": 44.91,
+    "hhi": 685.04
+   },
+   {
+    "year": 2024,
+    "n_states_L03": 7,
+    "n_states_L04": 7,
+    "n_states_L06": 7,
+    "n_added": 0,
+    "n_removed": 20,
+    "added": [],
+    "removed": [
+     "AZ",
+     "CT",
+     "FL",
+     "GA",
+     "HI",
+     "IL",
+     "IN",
+     "KY",
+     "MN",
+     "MO",
+     "NE",
+     "NH",
+     "NJ",
+     "NM",
+     "NY",
+     "OK",
+     "OR",
+     "PA",
+     "TX",
+     "WA"
+    ],
+    "total_cases": 3437,
+    "top1_share_pct": 32.59,
+    "top5_share_pct": 94.09,
+    "hhi": 2111.42
+   }
+  ],
+  "transitions": {
+   "2010": {
+    "added": [],
+    "removed": [],
+    "n_added": 0,
+    "n_removed": 0
+   },
+   "2011": {
+    "added": [
+     "CO"
+    ],
+    "removed": [
+     "KY",
+     "MA"
+    ],
+    "n_added": 1,
+    "n_removed": 2
+   },
+   "2013": {
+    "added": [
+     "KY",
+     "WY"
+    ],
+    "removed": [
+     "KS",
+     "ME",
+     "RI",
+     "UT"
+    ],
+    "n_added": 2,
+    "n_removed": 4
+   },
+   "2014": {
+    "added": [],
+    "removed": [
+     "AZ"
+    ],
+    "n_added": 0,
+    "n_removed": 1
+   },
+   "2015": {
+    "added": [
+     "AZ",
+     "KS",
+     "MA"
+    ],
+    "removed": [
+     "KY"
+    ],
+    "n_added": 3,
+    "n_removed": 1
+   },
+   "2016": {
+    "added": [
+     "MS"
+    ],
+    "removed": [
+     "AK"
+    ],
+    "n_added": 1,
+    "n_removed": 1
+   },
+   "2018": {
+    "added": [],
+    "removed": [
+     "NM"
+    ],
+    "n_added": 0,
+    "n_removed": 1
+   },
+   "2019": {
+    "added": [
+     "PA"
+    ],
+    "removed": [
+     "AL",
+     "SC",
+     "WA",
+     "WY"
+    ],
+    "n_added": 1,
+    "n_removed": 4
+   },
+   "2021": {
+    "added": [
+     "WA"
+    ],
+    "removed": [
+     "IA",
+     "MD",
+     "MS"
+    ],
+    "n_added": 1,
+    "n_removed": 3
+   },
+   "2022": {
+    "added": [],
+    "removed": [
+     "CO",
+     "LA",
+     "VT"
+    ],
+    "n_added": 0,
+    "n_removed": 3
+   },
+   "2023": {
+    "added": [
+     "KY",
+     "NM"
+    ],
+    "removed": [
+     "KS",
+     "OH"
+    ],
+    "n_added": 2,
+    "n_removed": 2
+   },
+   "2024": {
+    "added": [],
+    "removed": [
+     "AZ",
+     "CT",
+     "FL",
+     "GA",
+     "HI",
+     "IL",
+     "IN",
+     "KY",
+     "MN",
+     "MO",
+     "NE",
+     "NH",
+     "NJ",
+     "NM",
+     "NY",
+     "OK",
+     "OR",
+     "PA",
+     "TX",
+     "WA"
+    ],
+    "n_added": 0,
+    "n_removed": 20
+   }
+  },
+  "top5": {
+   "2010": [
+    {
+     "state": "OH",
+     "cases": 2998,
+     "share_pct": 10.71
+    },
+    {
+     "state": "MO",
+     "cases": 2951,
+     "share_pct": 10.54
+    },
+    {
+     "state": "NY",
+     "cases": 2551,
+     "share_pct": 9.11
+    },
+    {
+     "state": "KY",
+     "cases": 1805,
+     "share_pct": 6.45
+    },
+    {
+     "state": "CA",
+     "cases": 1746,
+     "share_pct": 6.24
+    }
+   ],
+   "2010_sum_share_pct": 43.06,
+   "2019": [
+    {
+     "state": "PA",
+     "cases": 3939,
+     "share_pct": 16.99
+    },
+    {
+     "state": "MO",
+     "cases": 1706,
+     "share_pct": 7.36
+    },
+    {
+     "state": "NY",
+     "cases": 1633,
+     "share_pct": 7.04
+    },
+    {
+     "state": "OH",
+     "cases": 1461,
+     "share_pct": 6.3
+    },
+    {
+     "state": "CA",
+     "cases": 1427,
+     "share_pct": 6.16
+    }
+   ],
+   "2019_sum_share_pct": 43.85,
+   "2023": [
+    {
+     "state": "MO",
+     "cases": 2320,
+     "share_pct": 14.93
+    },
+    {
+     "state": "NY",
+     "cases": 1322,
+     "share_pct": 8.51
+    },
+    {
+     "state": "FL",
+     "cases": 1185,
+     "share_pct": 7.63
+    },
+    {
+     "state": "IL",
+     "cases": 1136,
+     "share_pct": 7.31
+    },
+    {
+     "state": "CA",
+     "cases": 1013,
+     "share_pct": 6.52
+    }
+   ],
+   "2023_sum_share_pct": 44.91,
+   "2024": [
+    {
+     "state": "CA",
+     "cases": 1120,
+     "share_pct": 32.59
+    },
+    {
+     "state": "TN",
+     "cases": 781,
+     "share_pct": 22.72
+    },
+    {
+     "state": "NC",
+     "cases": 509,
+     "share_pct": 14.81
+    },
+    {
+     "state": "MA",
+     "cases": 453,
+     "share_pct": 13.18
+    },
+    {
+     "state": "MI",
+     "cases": 371,
+     "share_pct": 10.79
+    }
+   ],
+   "2024_sum_share_pct": 94.09
+  },
+  "state_set_2024": [
+   {
+    "state": "CA",
+    "cases": 1120,
+    "share_pct": 32.59
+   },
+   {
+    "state": "TN",
+    "cases": 781,
+    "share_pct": 22.72
+   },
+   {
+    "state": "NC",
+    "cases": 509,
+    "share_pct": 14.81
+   },
+   {
+    "state": "MA",
+    "cases": 453,
+    "share_pct": 13.18
+   },
+   {
+    "state": "MI",
+    "cases": 371,
+    "share_pct": 10.79
+   },
+   {
+    "state": "WI",
+    "cases": 162,
+    "share_pct": 4.71
+   },
+   {
+    "state": "MT",
+    "cases": 41,
+    "share_pct": 1.19
+   }
+  ],
+  "n_states_2010": 38,
+  "n_states_2024": 7,
+  "states_2010": [
+   "AK",
+   "AL",
+   "AZ",
+   "CA",
+   "CT",
+   "FL",
+   "GA",
+   "HI",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MT",
+   "NC",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "OR",
+   "RI",
+   "SC",
+   "TN",
+   "TX",
+   "UT",
+   "VT",
+   "WA",
+   "WI"
+  ],
+  "note_2024_removed": [
+   "AZ",
+   "CT",
+   "FL",
+   "GA",
+   "HI",
+   "IL",
+   "IN",
+   "KY",
+   "MN",
+   "MO",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OK",
+   "OR",
+   "PA",
+   "TX",
+   "WA"
+  ],
+  "closure_all_years": true
+ },
+ "same7": {
+  "states": [
+   "CA",
+   "MA",
+   "MI",
+   "MT",
+   "NC",
+   "TN",
+   "WI"
+  ],
+  "panel": [
+   {
+    "year": 2010,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 4,
+    "missing_states": "",
+    "L03_cases": 5395,
+    "L01_cases": 4860,
+    "L04_cases": 1217,
+    "L06_cases": 9348,
+    "den_L03": 33669391,
+    "rate_L03": 16.023,
+    "res_gap": 535,
+    "res_gap_pct": 9.917,
+    "share_of_national_L03_pct": 19.277,
+    "ratio_L03_L04": 4.433,
+    "ratio_L06_L03": 1.733
+   },
+   {
+    "year": 2011,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 7,
+    "n_present_L06": 4,
+    "missing_states": "MA",
+    "L03_cases": 4956,
+    "L01_cases": 4640,
+    "L04_cases": 1124,
+    "L06_cases": 9741,
+    "den_L03": 30715622,
+    "rate_L03": 16.135,
+    "res_gap": 316,
+    "res_gap_pct": 6.376,
+    "share_of_national_L03_pct": 20.012,
+    "ratio_L03_L04": 4.409,
+    "ratio_L06_L03": 1.966
+   },
+   {
+    "year": 2012,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 7,
+    "n_present_L06": 4,
+    "missing_states": "MA",
+    "L03_cases": 4477,
+    "L01_cases": 4309,
+    "L04_cases": 915,
+    "L06_cases": 8664,
+    "den_L03": 31266429,
+    "rate_L03": 14.319,
+    "res_gap": 168,
+    "res_gap_pct": 3.752,
+    "share_of_national_L03_pct": 18.469,
+    "ratio_L03_L04": 4.893,
+    "ratio_L06_L03": 1.935
+   },
+   {
+    "year": 2013,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 7,
+    "n_present_L06": 5,
+    "missing_states": "MA",
+    "L03_cases": 4261,
+    "L01_cases": 4169,
+    "L04_cases": 802,
+    "L06_cases": 7843,
+    "den_L03": 31756899,
+    "rate_L03": 13.418,
+    "res_gap": 92,
+    "res_gap_pct": 2.159,
+    "share_of_national_L03_pct": 19.144,
+    "ratio_L03_L04": 5.313,
+    "ratio_L06_L03": 1.841
+   },
+   {
+    "year": 2014,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 7,
+    "n_present_L06": 5,
+    "missing_states": "MA",
+    "L03_cases": 4151,
+    "L01_cases": 4019,
+    "L04_cases": 702,
+    "L06_cases": 7929,
+    "den_L03": 32348198,
+    "rate_L03": 12.832,
+    "res_gap": 132,
+    "res_gap_pct": 3.18,
+    "share_of_national_L03_pct": 19.206,
+    "ratio_L03_L04": 5.913,
+    "ratio_L06_L03": 1.91
+   },
+   {
+    "year": 2015,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 4543,
+    "L01_cases": 4410,
+    "L04_cases": 689,
+    "L06_cases": 9019,
+    "den_L03": 36440030,
+    "rate_L03": 12.467,
+    "res_gap": 133,
+    "res_gap_pct": 2.928,
+    "share_of_national_L03_pct": 21.453,
+    "ratio_L03_L04": 6.594,
+    "ratio_L06_L03": 1.985
+   },
+   {
+    "year": 2016,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 4799,
+    "L01_cases": 4601,
+    "L04_cases": 849,
+    "L06_cases": 9311,
+    "den_L03": 37161948,
+    "rate_L03": 12.914,
+    "res_gap": 198,
+    "res_gap_pct": 4.126,
+    "share_of_national_L03_pct": 21.523,
+    "ratio_L03_L04": 5.652,
+    "ratio_L06_L03": 1.94
+   },
+   {
+    "year": 2017,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 7,
+    "missing_states": "",
+    "L03_cases": 4574,
+    "L01_cases": 4476,
+    "L04_cases": 682,
+    "L06_cases": 9679,
+    "den_L03": 37799655,
+    "rate_L03": 12.101,
+    "res_gap": 98,
+    "res_gap_pct": 2.143,
+    "share_of_national_L03_pct": 21.055,
+    "ratio_L03_L04": 6.707,
+    "ratio_L06_L03": 2.116
+   },
+   {
+    "year": 2018,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 7,
+    "missing_states": "",
+    "L03_cases": 4315,
+    "L01_cases": 4169,
+    "L04_cases": 667,
+    "L06_cases": 8952,
+    "den_L03": 38303397,
+    "rate_L03": 11.265,
+    "res_gap": 146,
+    "res_gap_pct": 3.384,
+    "share_of_national_L03_pct": 19.919,
+    "ratio_L03_L04": 6.469,
+    "ratio_L06_L03": 2.075
+   },
+   {
+    "year": 2019,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 7,
+    "missing_states": "",
+    "L03_cases": 4237,
+    "L01_cases": 4084,
+    "L04_cases": 556,
+    "L06_cases": 9123,
+    "den_L03": 38674133,
+    "rate_L03": 10.956,
+    "res_gap": 153,
+    "res_gap_pct": 3.611,
+    "share_of_national_L03_pct": 18.276,
+    "ratio_L03_L04": 7.62,
+    "ratio_L06_L03": 2.153
+   },
+   {
+    "year": 2020,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 7,
+    "missing_states": "",
+    "L03_cases": 2922,
+    "L01_cases": 2765,
+    "L04_cases": 387,
+    "L06_cases": 6647,
+    "den_L03": 35757504,
+    "rate_L03": 8.172,
+    "res_gap": 157,
+    "res_gap_pct": 5.373,
+    "share_of_national_L03_pct": 16.769,
+    "ratio_L03_L04": 7.55,
+    "ratio_L06_L03": 2.275
+   },
+   {
+    "year": 2021,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 7,
+    "missing_states": "",
+    "L03_cases": 3249,
+    "L01_cases": 2938,
+    "L04_cases": 474,
+    "L06_cases": 7221,
+    "den_L03": 36986531,
+    "rate_L03": 8.784,
+    "res_gap": 311,
+    "res_gap_pct": 9.572,
+    "share_of_national_L03_pct": 20.011,
+    "ratio_L03_L04": 6.854,
+    "ratio_L06_L03": 2.223
+   },
+   {
+    "year": 2022,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 7,
+    "missing_states": "",
+    "L03_cases": 3242,
+    "L01_cases": 2964,
+    "L04_cases": 416,
+    "L06_cases": 7238,
+    "den_L03": 38472040,
+    "rate_L03": 8.427,
+    "res_gap": 278,
+    "res_gap_pct": 8.575,
+    "share_of_national_L03_pct": 19.027,
+    "ratio_L03_L04": 7.793,
+    "ratio_L06_L03": 2.233
+   },
+   {
+    "year": 2023,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 7,
+    "missing_states": "",
+    "L03_cases": 3210,
+    "L01_cases": 3194,
+    "L04_cases": 512,
+    "L06_cases": 6859,
+    "den_L03": 38990081,
+    "rate_L03": 8.233,
+    "res_gap": 16,
+    "res_gap_pct": 0.498,
+    "share_of_national_L03_pct": 20.664,
+    "ratio_L03_L04": 6.269,
+    "ratio_L06_L03": 2.137
+   },
+   {
+    "year": 2024,
+    "n_present_L03": 7,
+    "n_present_L01": 7,
+    "n_present_L04": 7,
+    "n_present_L06": 7,
+    "missing_states": "",
+    "L03_cases": 3437,
+    "L01_cases": 3396,
+    "L04_cases": 532,
+    "L06_cases": 7691,
+    "den_L03": 39207331,
+    "rate_L03": 8.766,
+    "res_gap": 41,
+    "res_gap_pct": 1.193,
+    "share_of_national_L03_pct": 100.0,
+    "ratio_L03_L04": 6.46,
+    "ratio_L06_L03": 2.238
+   }
+  ],
+  "changes": {
+   "L03_2010_2024": {
+    "value_from": 5395,
+    "value_to": 3437,
+    "pct_change": -36.29,
+    "ci95_low": -38.96,
+    "ci95_high": -33.51,
+    "from": 2010,
+    "to": 2024
+   },
+   "L03_2010_2023": {
+    "value_from": 5395,
+    "value_to": 3210,
+    "pct_change": -40.5,
+    "ci95_low": -43.04,
+    "ci95_high": -37.84,
+    "from": 2010,
+    "to": 2023
+   },
+   "L03_2011_2024": {
+    "value_from": 4956,
+    "value_to": 3437,
+    "pct_change": -30.65,
+    "ci95_low": -33.6,
+    "ci95_high": -27.57,
+    "from": 2011,
+    "to": 2024
+   },
+   "L03_2012_2024": {
+    "value_from": 4477,
+    "value_to": 3437,
+    "pct_change": -23.23,
+    "ci95_low": -26.57,
+    "ci95_high": -19.74,
+    "from": 2012,
+    "to": 2024
+   },
+   "L03_2015_2024": {
+    "value_from": 4543,
+    "value_to": 3437,
+    "pct_change": -24.35,
+    "ci95_low": -27.62,
+    "ci95_high": -20.92,
+    "from": 2015,
+    "to": 2024
+   },
+   "L03_2023_2024": {
+    "value_from": 3210,
+    "value_to": 3437,
+    "pct_change": 7.07,
+    "ci95_low": 2.04,
+    "ci95_high": 12.35,
+    "from": 2023,
+    "to": 2024
+   },
+   "L03_2010_2019": {
+    "value_from": 5395,
+    "value_to": 4237,
+    "pct_change": -21.46,
+    "ci95_low": -24.56,
+    "ci95_high": -18.24,
+    "from": 2010,
+    "to": 2019
+   },
+   "R_2010_2024": {
+    "rate_from": 16.023,
+    "rate_to": 8.766,
+    "pct_change": -45.29,
+    "ci95_low": -47.58,
+    "ci95_high": -42.9,
+    "from": 2010,
+    "to": 2024
+   },
+   "R_2010_2023": {
+    "rate_from": 16.023,
+    "rate_to": 8.233,
+    "pct_change": -48.62,
+    "ci95_low": -50.82,
+    "ci95_high": -46.33,
+    "from": 2010,
+    "to": 2023
+   },
+   "R_2011_2024": {
+    "rate_from": 16.135,
+    "rate_to": 8.766,
+    "pct_change": -45.67,
+    "ci95_low": -47.98,
+    "ci95_high": -43.25,
+    "from": 2011,
+    "to": 2024
+   },
+   "R_2012_2024": {
+    "rate_from": 14.319,
+    "rate_to": 8.766,
+    "pct_change": -38.78,
+    "ci95_low": -41.44,
+    "ci95_high": -36.0,
+    "from": 2012,
+    "to": 2024
+   },
+   "R_2015_2024": {
+    "rate_from": 12.467,
+    "rate_to": 8.766,
+    "pct_change": -29.69,
+    "ci95_low": -32.73,
+    "ci95_high": -26.5,
+    "from": 2015,
+    "to": 2024
+   },
+   "R_2023_2024": {
+    "rate_from": 8.233,
+    "rate_to": 8.766,
+    "pct_change": 6.48,
+    "ci95_low": 1.48,
+    "ci95_high": 11.73,
+    "from": 2023,
+    "to": 2024
+   },
+   "L01_2010_2024": {
+    "value_from": 4860,
+    "value_to": 3396,
+    "pct_change": -30.12,
+    "ci95_low": -33.12,
+    "ci95_high": -26.99,
+    "from": 2010,
+    "to": 2024
+   },
+   "L01_2023_2024": {
+    "value_from": 3194,
+    "value_to": 3396,
+    "pct_change": 6.32,
+    "ci95_low": 1.31,
+    "ci95_high": 11.59,
+    "from": 2023,
+    "to": 2024
+   },
+   "L01_2011_2024": {
+    "value_from": 4640,
+    "value_to": 3396,
+    "pct_change": -26.81,
+    "ci95_low": -29.98,
+    "ci95_high": -23.5,
+    "from": 2011,
+    "to": 2024
+   },
+   "L04_2010_2024": {
+    "value_from": 1217,
+    "value_to": 532,
+    "pct_change": -56.29,
+    "ci95_low": -60.52,
+    "ci95_high": -51.6,
+    "from": 2010,
+    "to": 2024
+   },
+   "L06_2010_2024": {
+    "value_from": 9348,
+    "value_to": 7691,
+    "pct_change": -17.73,
+    "ci95_low": -20.17,
+    "ci95_high": -15.21,
+    "from": 2010,
+    "to": 2024
+   },
+   "L04_2010_2023": {
+    "value_from": 1217,
+    "value_to": 512,
+    "pct_change": -57.93,
+    "ci95_low": -62.06,
+    "ci95_high": -53.35,
+    "from": 2010,
+    "to": 2023
+   },
+   "L06_2010_2023": {
+    "value_from": 9348,
+    "value_to": 6859,
+    "pct_change": -26.63,
+    "ci95_low": -28.88,
+    "ci95_high": -24.3,
+    "from": 2010,
+    "to": 2023
+   },
+   "L04_2015_2024": {
+    "value_from": 689,
+    "value_to": 532,
+    "pct_change": -22.79,
+    "ci95_low": -31.05,
+    "ci95_high": -13.54,
+    "from": 2015,
+    "to": 2024
+   },
+   "L06_2015_2024": {
+    "value_from": 9019,
+    "value_to": 7691,
+    "pct_change": -14.72,
+    "ci95_low": -17.28,
+    "ci95_high": -12.09,
+    "from": 2015,
+    "to": 2024
+   }
+  },
+  "trends": {
+   "L03_2010_2024": {
+    "label": "same7 L03 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -3.426,
+    "ci95_low": -4.294,
+    "ci95_high": -2.549,
+    "p_value": 3.9746e-14,
+    "p_display": "<0.001",
+    "r2": 0.702,
+    "beta_log": -0.0348555,
+    "se_hc1": 0.00460959
+   },
+   "R_2010_2024": {
+    "label": "same7 rate 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -4.997,
+    "ci95_low": -5.713,
+    "ci95_high": -4.275,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.917,
+    "beta_log": -0.05126169,
+    "se_hc1": 0.00386187
+   },
+   "L03_2011_2024": {
+    "label": "same7 L03 2011-2024",
+    "start": 2011,
+    "end": 2024,
+    "n": 14,
+    "annual_pct_change": -3.292,
+    "ci95_low": -4.24,
+    "ci95_high": -2.335,
+    "p_value": 2.71076e-11,
+    "p_display": "<0.001",
+    "r2": 0.642,
+    "beta_log": -0.03347447,
+    "se_hc1": 0.00502508
+   },
+   "R_2011_2024": {
+    "label": "same7 rate 2011-2024",
+    "start": 2011,
+    "end": 2024,
+    "n": 14,
+    "annual_pct_change": -5.041,
+    "ci95_low": -5.86,
+    "ci95_high": -4.215,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.901,
+    "beta_log": -0.05172569,
+    "se_hc1": 0.00442117
+   },
+   "L03_2012_2024": {
+    "label": "same7 L03 2012-2024",
+    "start": 2012,
+    "end": 2024,
+    "n": 13,
+    "annual_pct_change": -3.278,
+    "ci95_low": -4.421,
+    "ci95_high": -2.121,
+    "p_value": 3.93903e-08,
+    "p_display": "<0.001",
+    "r2": 0.587,
+    "beta_log": -0.03332669,
+    "se_hc1": 0.0060665
+   },
+   "R_2012_2024": {
+    "label": "same7 rate 2012-2024",
+    "start": 2012,
+    "end": 2024,
+    "n": 13,
+    "annual_pct_change": -4.894,
+    "ci95_low": -5.749,
+    "ci95_high": -4.032,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.877,
+    "beta_log": -0.05018313,
+    "se_hc1": 0.0046055
+   },
+   "L03_2015_2024": {
+    "label": "same7 L03 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -4.888,
+    "ci95_low": -6.617,
+    "ci95_high": -3.128,
+    "p_value": 8.54174e-08,
+    "p_display": "<0.001",
+    "r2": 0.677,
+    "beta_log": -0.05011927,
+    "se_hc1": 0.00935883
+   },
+   "R_2015_2024": {
+    "label": "same7 rate 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -5.406,
+    "ci95_low": -6.908,
+    "ci95_high": -3.879,
+    "p_value": 1.03335e-11,
+    "p_display": "<0.001",
+    "r2": 0.81,
+    "beta_log": -0.05557181,
+    "se_hc1": 0.00817019
+   },
+   "L03_2010_2023": {
+    "label": "same7 L03 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.677,
+    "ci95_low": -4.615,
+    "ci95_high": -2.729,
+    "p_value": 6.4837e-14,
+    "p_display": "<0.001",
+    "r2": 0.701,
+    "beta_log": -0.03745973,
+    "se_hc1": 0.00499603
+   },
+   "R_2010_2023": {
+    "label": "same7 rate 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -5.311,
+    "ci95_low": -5.933,
+    "ci95_high": -4.685,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.927,
+    "beta_log": -0.05457277,
+    "se_hc1": 0.00336372
+   },
+   "L03_2015_2023": {
+    "label": "same7 L03 2015-2023",
+    "start": 2015,
+    "end": 2023,
+    "n": 9,
+    "annual_pct_change": -5.886,
+    "ci95_low": -7.573,
+    "ci95_high": -4.168,
+    "p_value": 4.88682e-11,
+    "p_display": "<0.001",
+    "r2": 0.748,
+    "beta_log": -0.06066381,
+    "se_hc1": 0.00922736
+   },
+   "R_2015_2023": {
+    "label": "same7 rate 2015-2023",
+    "start": 2015,
+    "end": 2023,
+    "n": 9,
+    "annual_pct_change": -6.296,
+    "ci95_low": -7.582,
+    "ci95_high": -4.993,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.863,
+    "beta_log": -0.06503378,
+    "se_hc1": 0.00704965
+   },
+   "L03_2015_2019": {
+    "label": "same7 L03 2015-2019",
+    "start": 2015,
+    "end": 2019,
+    "n": 5,
+    "annual_pct_change": -2.428,
+    "ci95_low": -4.591,
+    "ci95_high": -0.216,
+    "p_value": 0.0316345,
+    "p_display": "0.032",
+    "r2": 0.613,
+    "beta_log": -0.02457745,
+    "se_hc1": 0.0114367
+   },
+   "R_2015_2019": {
+    "label": "same7 rate 2015-2019",
+    "start": 2015,
+    "end": 2019,
+    "n": 5,
+    "annual_pct_change": -3.873,
+    "ci95_low": -5.839,
+    "ci95_high": -1.867,
+    "p_value": 0.000177661,
+    "p_display": "<0.001",
+    "r2": 0.823,
+    "beta_log": -0.03950464,
+    "se_hc1": 0.01053786
+   },
+   "L03_2019_2024": {
+    "label": "same7 L03 2019-2024",
+    "start": 2019,
+    "end": 2024,
+    "n": 6,
+    "annual_pct_change": -2.166,
+    "ci95_low": -9.266,
+    "ci95_high": 5.489,
+    "p_value": 0.568886,
+    "p_display": "0.569",
+    "r2": 0.107,
+    "beta_log": -0.02189804,
+    "se_hc1": 0.03843833
+   },
+   "R_2019_2024": {
+    "label": "same7 rate 2019-2024",
+    "start": 2019,
+    "end": 2024,
+    "n": 6,
+    "annual_pct_change": -3.188,
+    "ci95_low": -8.686,
+    "ci95_high": 2.642,
+    "p_value": 0.277478,
+    "p_display": "0.277",
+    "r2": 0.308,
+    "beta_log": -0.03239685,
+    "se_hc1": 0.02983131
+   },
+   "L04_2010_2024": {
+    "label": "same7 L04 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -6.565,
+    "ci95_low": -8.425,
+    "ci95_high": -4.666,
+    "p_value": 3.68965e-11,
+    "p_display": "<0.001",
+    "r2": 0.797,
+    "beta_log": -0.06789997,
+    "se_hc1": 0.01026294
+   },
+   "L04_2015_2024": {
+    "label": "same7 L04 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -5.724,
+    "ci95_low": -9.113,
+    "ci95_high": -2.209,
+    "p_value": 0.00159802,
+    "p_display": "0.002",
+    "r2": 0.522,
+    "beta_log": -0.05894749,
+    "se_hc1": 0.01867632
+   },
+   "L04_2010_2023": {
+    "label": "same7 L04 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -7.341,
+    "ci95_low": -9.08,
+    "ci95_high": -5.569,
+    "p_value": 3.10862e-15,
+    "p_display": "<0.001",
+    "r2": 0.844,
+    "beta_log": -0.0762455,
+    "se_hc1": 0.00966324
+   },
+   "L06_2010_2024": {
+    "label": "same7 L06 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -1.856,
+    "ci95_low": -2.704,
+    "ci95_high": -1.001,
+    "p_value": 2.30895e-05,
+    "p_display": "<0.001",
+    "r2": 0.418,
+    "beta_log": -0.01873435,
+    "se_hc1": 0.00442609
+   },
+   "L06_2015_2024": {
+    "label": "same7 L06 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -3.564,
+    "ci95_low": -5.189,
+    "ci95_high": -1.91,
+    "p_value": 2.86496e-05,
+    "p_display": "<0.001",
+    "r2": 0.597,
+    "beta_log": -0.03628691,
+    "se_hc1": 0.0086729
+   },
+   "L06_2010_2023": {
+    "label": "same7 L06 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -2.039,
+    "ci95_low": -2.986,
+    "ci95_high": -1.082,
+    "p_value": 3.26342e-05,
+    "p_display": "<0.001",
+    "r2": 0.422,
+    "beta_log": -0.02059755,
+    "se_hc1": 0.00495817
+   }
+  },
+  "present_counts_L03": {
+   "2010": 7,
+   "2011": 6,
+   "2012": 6,
+   "2013": 6,
+   "2014": 6,
+   "2015": 7,
+   "2016": 7,
+   "2017": 7,
+   "2018": 7,
+   "2019": 7,
+   "2020": 7,
+   "2021": 7,
+   "2022": 7,
+   "2023": 7,
+   "2024": 7
+  },
+  "present_counts_L04": {
+   "2010": 7,
+   "2011": 7,
+   "2012": 7,
+   "2013": 7,
+   "2014": 7,
+   "2015": 7,
+   "2016": 7,
+   "2017": 7,
+   "2018": 7,
+   "2019": 7,
+   "2020": 7,
+   "2021": 7,
+   "2022": 7,
+   "2023": 7,
+   "2024": 7
+  },
+  "present_counts_L06": {
+   "2010": 4,
+   "2011": 4,
+   "2012": 4,
+   "2013": 5,
+   "2014": 5,
+   "2015": 6,
+   "2016": 6,
+   "2017": 7,
+   "2018": 7,
+   "2019": 7,
+   "2020": 7,
+   "2021": 7,
+   "2022": 7,
+   "2023": 7,
+   "2024": 7
+  },
+  "threshold_ratios_key": {
+   "2010": {
+    "L03_L04": 4.433,
+    "L06_L03": 1.733
+   },
+   "2019": {
+    "L03_L04": 7.62,
+    "L06_L03": 2.153
+   },
+   "2023": {
+    "L03_L04": 6.269,
+    "L06_L03": 2.137
+   },
+   "2024": {
+    "L03_L04": 6.46,
+    "L06_L03": 2.238
+   }
+  },
+  "share_of_national_key": {
+   "2010": 19.277,
+   "2019": 18.276,
+   "2023": 20.664,
+   "2024": 100.0
+  },
+  "gap_key": {
+   "2010": {
+    "gap": 535,
+    "gap_pct": 9.917
+   },
+   "2019": {
+    "gap": 153,
+    "gap_pct": 3.611
+   },
+   "2020": {
+    "gap": 157,
+    "gap_pct": 5.373
+   },
+   "2023": {
+    "gap": 16,
+    "gap_pct": 0.498
+   },
+   "2024": {
+    "gap": 41,
+    "gap_pct": 1.193
+   }
+  },
+  "state_set_note": "States = 2024 L03 set. MA absent from L03/L01 in 2011-2014, present in L04 all years, present in L06 from 2017. Constant 7-state composition window = 2015-2024."
+ },
+ "balanced6": {
+  "states": [
+   "CA",
+   "MI",
+   "MT",
+   "NC",
+   "TN",
+   "WI"
+  ],
+  "panel": [
+   {
+    "year": 2010,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 4,
+    "missing_states": "",
+    "L03_cases": 4829,
+    "L01_cases": 4367,
+    "L04_cases": 1045,
+    "L06_cases": 9348,
+    "den_L03": 30481428,
+    "rate_L03": 15.842,
+    "res_gap": 462,
+    "res_gap_pct": 9.567,
+    "share_of_national_L03_pct": 17.254,
+    "ratio_L03_L04": 4.621,
+    "ratio_L06_L03": 1.936
+   },
+   {
+    "year": 2011,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 4,
+    "missing_states": "",
+    "L03_cases": 4956,
+    "L01_cases": 4640,
+    "L04_cases": 930,
+    "L06_cases": 9741,
+    "den_L03": 30715622,
+    "rate_L03": 16.135,
+    "res_gap": 316,
+    "res_gap_pct": 6.376,
+    "share_of_national_L03_pct": 20.012,
+    "ratio_L03_L04": 5.329,
+    "ratio_L06_L03": 1.966
+   },
+   {
+    "year": 2012,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 4,
+    "missing_states": "",
+    "L03_cases": 4477,
+    "L01_cases": 4309,
+    "L04_cases": 791,
+    "L06_cases": 8664,
+    "den_L03": 31266429,
+    "rate_L03": 14.319,
+    "res_gap": 168,
+    "res_gap_pct": 3.752,
+    "share_of_national_L03_pct": 18.469,
+    "ratio_L03_L04": 5.66,
+    "ratio_L06_L03": 1.935
+   },
+   {
+    "year": 2013,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 5,
+    "missing_states": "",
+    "L03_cases": 4261,
+    "L01_cases": 4169,
+    "L04_cases": 678,
+    "L06_cases": 7843,
+    "den_L03": 31756899,
+    "rate_L03": 13.418,
+    "res_gap": 92,
+    "res_gap_pct": 2.159,
+    "share_of_national_L03_pct": 19.144,
+    "ratio_L03_L04": 6.285,
+    "ratio_L06_L03": 1.841
+   },
+   {
+    "year": 2014,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 5,
+    "missing_states": "",
+    "L03_cases": 4151,
+    "L01_cases": 4019,
+    "L04_cases": 553,
+    "L06_cases": 7929,
+    "den_L03": 32348198,
+    "rate_L03": 12.832,
+    "res_gap": 132,
+    "res_gap_pct": 3.18,
+    "share_of_national_L03_pct": 19.206,
+    "ratio_L03_L04": 7.506,
+    "ratio_L06_L03": 1.91
+   },
+   {
+    "year": 2015,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 4217,
+    "L01_cases": 4107,
+    "L04_cases": 607,
+    "L06_cases": 9019,
+    "den_L03": 32994268,
+    "rate_L03": 12.781,
+    "res_gap": 110,
+    "res_gap_pct": 2.608,
+    "share_of_national_L03_pct": 19.914,
+    "ratio_L03_L04": 6.947,
+    "ratio_L06_L03": 2.139
+   },
+   {
+    "year": 2016,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 4171,
+    "L01_cases": 4026,
+    "L04_cases": 724,
+    "L06_cases": 9311,
+    "den_L03": 33654337,
+    "rate_L03": 12.394,
+    "res_gap": 145,
+    "res_gap_pct": 3.476,
+    "share_of_national_L03_pct": 18.707,
+    "ratio_L03_L04": 5.761,
+    "ratio_L06_L03": 2.232
+   },
+   {
+    "year": 2017,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 3934,
+    "L01_cases": 3852,
+    "L04_cases": 584,
+    "L06_cases": 8550,
+    "den_L03": 34213991,
+    "rate_L03": 11.498,
+    "res_gap": 82,
+    "res_gap_pct": 2.084,
+    "share_of_national_L03_pct": 18.109,
+    "ratio_L03_L04": 6.736,
+    "ratio_L06_L03": 2.173
+   },
+   {
+    "year": 2018,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 3916,
+    "L01_cases": 3796,
+    "L04_cases": 591,
+    "L06_cases": 8245,
+    "den_L03": 34613347,
+    "rate_L03": 11.314,
+    "res_gap": 120,
+    "res_gap_pct": 3.064,
+    "share_of_national_L03_pct": 18.077,
+    "ratio_L03_L04": 6.626,
+    "ratio_L06_L03": 2.106
+   },
+   {
+    "year": 2019,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 3748,
+    "L01_cases": 3622,
+    "L04_cases": 480,
+    "L06_cases": 8233,
+    "den_L03": 34944052,
+    "rate_L03": 10.726,
+    "res_gap": 126,
+    "res_gap_pct": 3.362,
+    "share_of_national_L03_pct": 16.166,
+    "ratio_L03_L04": 7.808,
+    "ratio_L06_L03": 2.197
+   },
+   {
+    "year": 2020,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 2503,
+    "L01_cases": 2370,
+    "L04_cases": 328,
+    "L06_cases": 5914,
+    "den_L03": 32361711,
+    "rate_L03": 7.734,
+    "res_gap": 133,
+    "res_gap_pct": 5.314,
+    "share_of_national_L03_pct": 14.364,
+    "ratio_L03_L04": 7.631,
+    "ratio_L06_L03": 2.363
+   },
+   {
+    "year": 2021,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 2733,
+    "L01_cases": 2480,
+    "L04_cases": 369,
+    "L06_cases": 6349,
+    "den_L03": 33452146,
+    "rate_L03": 8.17,
+    "res_gap": 253,
+    "res_gap_pct": 9.257,
+    "share_of_national_L03_pct": 16.833,
+    "ratio_L03_L04": 7.407,
+    "ratio_L06_L03": 2.323
+   },
+   {
+    "year": 2022,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 2910,
+    "L01_cases": 2632,
+    "L04_cases": 374,
+    "L06_cases": 6593,
+    "den_L03": 34845572,
+    "rate_L03": 8.351,
+    "res_gap": 278,
+    "res_gap_pct": 9.553,
+    "share_of_national_L03_pct": 17.078,
+    "ratio_L03_L04": 7.781,
+    "ratio_L06_L03": 2.266
+   },
+   {
+    "year": 2023,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 2843,
+    "L01_cases": 2827,
+    "L04_cases": 462,
+    "L06_cases": 6134,
+    "den_L03": 35317826,
+    "rate_L03": 8.05,
+    "res_gap": 16,
+    "res_gap_pct": 0.563,
+    "share_of_national_L03_pct": 18.302,
+    "ratio_L03_L04": 6.154,
+    "ratio_L06_L03": 2.158
+   },
+   {
+    "year": 2024,
+    "n_present_L03": 6,
+    "n_present_L01": 6,
+    "n_present_L04": 6,
+    "n_present_L06": 6,
+    "missing_states": "",
+    "L03_cases": 2984,
+    "L01_cases": 2943,
+    "L04_cases": 469,
+    "L06_cases": 6763,
+    "den_L03": 35463130,
+    "rate_L03": 8.414,
+    "res_gap": 41,
+    "res_gap_pct": 1.374,
+    "share_of_national_L03_pct": 86.82,
+    "ratio_L03_L04": 6.362,
+    "ratio_L06_L03": 2.266
+   }
+  ],
+  "changes": {
+   "L03_2010_2024": {
+    "value_from": 4829,
+    "value_to": 2984,
+    "pct_change": -38.21,
+    "ci95_low": -40.96,
+    "ci95_high": -35.32,
+    "from": 2010,
+    "to": 2024
+   },
+   "L03_2010_2023": {
+    "value_from": 4829,
+    "value_to": 2843,
+    "pct_change": -41.13,
+    "ci95_low": -43.79,
+    "ci95_high": -38.33,
+    "from": 2010,
+    "to": 2023
+   },
+   "L03_2011_2024": {
+    "value_from": 4956,
+    "value_to": 2984,
+    "pct_change": -39.79,
+    "ci95_low": -42.46,
+    "ci95_high": -36.99,
+    "from": 2011,
+    "to": 2024
+   },
+   "L03_2012_2024": {
+    "value_from": 4477,
+    "value_to": 2984,
+    "pct_change": -33.35,
+    "ci95_low": -36.37,
+    "ci95_high": -30.19,
+    "from": 2012,
+    "to": 2024
+   },
+   "L03_2015_2024": {
+    "value_from": 4217,
+    "value_to": 2984,
+    "pct_change": -29.24,
+    "ci95_low": -32.48,
+    "ci95_high": -25.84,
+    "from": 2015,
+    "to": 2024
+   },
+   "L03_2023_2024": {
+    "value_from": 2843,
+    "value_to": 2984,
+    "pct_change": 4.96,
+    "ci95_low": -0.3,
+    "ci95_high": 10.49,
+    "from": 2023,
+    "to": 2024
+   },
+   "L03_2010_2019": {
+    "value_from": 4829,
+    "value_to": 3748,
+    "pct_change": -22.39,
+    "ci95_low": -25.63,
+    "ci95_high": -19.0,
+    "from": 2010,
+    "to": 2019
+   },
+   "R_2010_2024": {
+    "rate_from": 15.842,
+    "rate_to": 8.414,
+    "pct_change": -46.89,
+    "ci95_low": -49.26,
+    "ci95_high": -44.41,
+    "from": 2010,
+    "to": 2024
+   },
+   "R_2010_2023": {
+    "rate_from": 15.842,
+    "rate_to": 8.05,
+    "pct_change": -49.19,
+    "ci95_low": -51.49,
+    "ci95_high": -46.78,
+    "from": 2010,
+    "to": 2023
+   },
+   "R_2011_2024": {
+    "rate_from": 16.135,
+    "rate_to": 8.414,
+    "pct_change": -47.85,
+    "ci95_low": -50.17,
+    "ci95_high": -45.43,
+    "from": 2011,
+    "to": 2024
+   },
+   "R_2012_2024": {
+    "rate_from": 14.319,
+    "rate_to": 8.414,
+    "pct_change": -41.24,
+    "ci95_low": -43.9,
+    "ci95_high": -38.45,
+    "from": 2012,
+    "to": 2024
+   },
+   "R_2015_2024": {
+    "rate_from": 12.781,
+    "rate_to": 8.414,
+    "pct_change": -34.16,
+    "ci95_low": -37.18,
+    "ci95_high": -31.0,
+    "from": 2015,
+    "to": 2024
+   },
+   "R_2023_2024": {
+    "rate_from": 8.05,
+    "rate_to": 8.414,
+    "pct_change": 4.53,
+    "ci95_low": -0.7,
+    "ci95_high": 10.04,
+    "from": 2023,
+    "to": 2024
+   },
+   "L01_2010_2024": {
+    "value_from": 4367,
+    "value_to": 2943,
+    "pct_change": -32.61,
+    "ci95_low": -35.69,
+    "ci95_high": -29.38,
+    "from": 2010,
+    "to": 2024
+   },
+   "L01_2023_2024": {
+    "value_from": 2827,
+    "value_to": 2943,
+    "pct_change": 4.1,
+    "ci95_low": -1.13,
+    "ci95_high": 9.62,
+    "from": 2023,
+    "to": 2024
+   },
+   "L01_2011_2024": {
+    "value_from": 4640,
+    "value_to": 2943,
+    "pct_change": -36.57,
+    "ci95_low": -39.44,
+    "ci95_high": -33.58,
+    "from": 2011,
+    "to": 2024
+   },
+   "L04_2010_2024": {
+    "value_from": 1045,
+    "value_to": 469,
+    "pct_change": -55.12,
+    "ci95_low": -59.75,
+    "ci95_high": -49.95,
+    "from": 2010,
+    "to": 2024
+   },
+   "L06_2010_2024": {
+    "value_from": 9348,
+    "value_to": 6763,
+    "pct_change": -27.65,
+    "ci95_low": -29.88,
+    "ci95_high": -25.35,
+    "from": 2010,
+    "to": 2024
+   },
+   "L04_2010_2023": {
+    "value_from": 1045,
+    "value_to": 462,
+    "pct_change": -55.79,
+    "ci95_low": -60.38,
+    "ci95_high": -50.67,
+    "from": 2010,
+    "to": 2023
+   },
+   "L06_2010_2023": {
+    "value_from": 9348,
+    "value_to": 6134,
+    "pct_change": -34.38,
+    "ci95_low": -36.46,
+    "ci95_high": -32.23,
+    "from": 2010,
+    "to": 2023
+   },
+   "L04_2015_2024": {
+    "value_from": 607,
+    "value_to": 469,
+    "pct_change": -22.73,
+    "ci95_low": -31.51,
+    "ci95_high": -12.84,
+    "from": 2015,
+    "to": 2024
+   },
+   "L06_2015_2024": {
+    "value_from": 9019,
+    "value_to": 6763,
+    "pct_change": -25.01,
+    "ci95_low": -27.34,
+    "ci95_high": -22.61,
+    "from": 2015,
+    "to": 2024
+   }
+  },
+  "trends": {
+   "L03_2010_2024": {
+    "label": "balanced6 L03 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -4.349,
+    "ci95_low": -5.237,
+    "ci95_high": -3.453,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.811,
+    "beta_log": -0.04446764,
+    "se_hc1": 0.00475941
+   },
+   "R_2010_2024": {
+    "label": "balanced6 rate 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -5.298,
+    "ci95_low": -6.068,
+    "ci95_high": -4.522,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.913,
+    "beta_log": -0.05443694,
+    "se_hc1": 0.0041628
+   },
+   "L03_2011_2024": {
+    "label": "balanced6 L03 2011-2024",
+    "start": 2011,
+    "end": 2024,
+    "n": 14,
+    "annual_pct_change": -4.486,
+    "ci95_low": -5.457,
+    "ci95_high": -3.504,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.792,
+    "beta_log": -0.04589391,
+    "se_hc1": 0.00521552
+   },
+   "R_2011_2024": {
+    "label": "balanced6 rate 2011-2024",
+    "start": 2011,
+    "end": 2024,
+    "n": 14,
+    "annual_pct_change": -5.385,
+    "ci95_low": -6.245,
+    "ci95_high": -4.518,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.9,
+    "beta_log": -0.05535874,
+    "se_hc1": 0.00465709
+   },
+   "L03_2010_2023": {
+    "label": "balanced6 L03 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -4.658,
+    "ci95_low": -5.652,
+    "ci95_high": -3.652,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.817,
+    "beta_log": -0.0476954,
+    "se_hc1": 0.00535097
+   },
+   "R_2010_2023": {
+    "label": "balanced6 rate 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -5.614,
+    "ci95_low": -6.376,
+    "ci95_high": -4.846,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.921,
+    "beta_log": -0.05778013,
+    "se_hc1": 0.00413394
+   },
+   "L03_2015_2024": {
+    "label": "balanced6 L03 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -5.186,
+    "ci95_low": -6.818,
+    "ci95_high": -3.525,
+    "p_value": 1.84191e-09,
+    "p_display": "<0.001",
+    "r2": 0.668,
+    "beta_log": -0.0532489,
+    "se_hc1": 0.00885833
+   },
+   "R_2015_2024": {
+    "label": "balanced6 rate 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -5.701,
+    "ci95_low": -7.115,
+    "ci95_high": -4.265,
+    "p_value": 2.64233e-14,
+    "p_display": "<0.001",
+    "r2": 0.797,
+    "beta_log": -0.05869979,
+    "se_hc1": 0.0077085
+   },
+   "L03_2015_2019": {
+    "label": "balanced6 L03 2015-2019",
+    "start": 2015,
+    "end": 2019,
+    "n": 5,
+    "annual_pct_change": -2.945,
+    "ci95_low": -3.468,
+    "ci95_high": -2.418,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.941,
+    "beta_log": -0.02988883,
+    "se_hc1": 0.00276109
+   },
+   "R_2015_2019": {
+    "label": "balanced6 rate 2015-2019",
+    "start": 2015,
+    "end": 2019,
+    "n": 5,
+    "annual_pct_change": -4.322,
+    "ci95_low": -4.689,
+    "ci95_high": -3.954,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.971,
+    "beta_log": -0.04418086,
+    "se_hc1": 0.00196008
+   },
+   "L03_2019_2024": {
+    "label": "balanced6 L03 2019-2024",
+    "start": 2019,
+    "end": 2024,
+    "n": 6,
+    "annual_pct_change": -1.966,
+    "ci95_low": -9.615,
+    "ci95_high": 6.33,
+    "p_value": 0.631894,
+    "p_display": "0.632",
+    "r2": 0.075,
+    "beta_log": -0.01985502,
+    "se_hc1": 0.04144561
+   },
+   "R_2019_2024": {
+    "label": "balanced6 rate 2019-2024",
+    "start": 2019,
+    "end": 2024,
+    "n": 6,
+    "annual_pct_change": -3.015,
+    "ci95_low": -9.051,
+    "ci95_high": 3.421,
+    "p_value": 0.350295,
+    "p_display": "0.350",
+    "r2": 0.242,
+    "beta_log": -0.03061847,
+    "se_hc1": 0.03278149
+   },
+   "L04_2010_2024": {
+    "label": "balanced6 L04 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -6.301,
+    "ci95_low": -8.347,
+    "ci95_high": -4.21,
+    "p_value": 7.47051e-09,
+    "p_display": "<0.001",
+    "r2": 0.745,
+    "beta_log": -0.06508575,
+    "se_hc1": 0.01126053
+   },
+   "L04_2015_2024": {
+    "label": "balanced6 L04 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -5.588,
+    "ci95_low": -9.129,
+    "ci95_high": -1.909,
+    "p_value": 0.00319657,
+    "p_display": "0.003",
+    "r2": 0.468,
+    "beta_log": -0.05750289,
+    "se_hc1": 0.01950458
+   },
+   "L06_2010_2024": {
+    "label": "balanced6 L06 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -2.968,
+    "ci95_low": -3.807,
+    "ci95_high": -2.121,
+    "p_value": 1.06064e-11,
+    "p_display": "<0.001",
+    "r2": 0.659,
+    "beta_log": -0.03012699,
+    "se_hc1": 0.00443173
+   },
+   "L06_2015_2024": {
+    "label": "balanced6 L06 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -4.69,
+    "ci95_low": -6.288,
+    "ci95_high": -3.066,
+    "p_value": 2.52005e-08,
+    "p_display": "<0.001",
+    "r2": 0.715,
+    "beta_log": -0.04804011,
+    "se_hc1": 0.00862189
+   }
+  },
+  "threshold_ratios_key": {
+   "2010": {
+    "L03_L04": 4.621,
+    "L06_L03": 1.936
+   },
+   "2019": {
+    "L03_L04": 7.808,
+    "L06_L03": 2.197
+   },
+   "2023": {
+    "L03_L04": 6.154,
+    "L06_L03": 2.158
+   },
+   "2024": {
+    "L03_L04": 6.362,
+    "L06_L03": 2.266
+   }
+  },
+  "present_counts_L03": {
+   "2010": 6,
+   "2011": 6,
+   "2012": 6,
+   "2013": 6,
+   "2014": 6,
+   "2015": 6,
+   "2016": 6,
+   "2017": 6,
+   "2018": 6,
+   "2019": 6,
+   "2020": 6,
+   "2021": 6,
+   "2022": 6,
+   "2023": 6,
+   "2024": 6
+  }
+ },
+ "residence_gap": {
+  "annual": [
+   {
+    "year": 2010,
+    "L03_cases": 27987,
+    "L01_cases": 25958,
+    "gap": 2029,
+    "gap_pct": 7.25
+   },
+   {
+    "year": 2011,
+    "L03_cases": 24765,
+    "L01_cases": 22183,
+    "gap": 2582,
+    "gap_pct": 10.426
+   },
+   {
+    "year": 2012,
+    "L03_cases": 24241,
+    "L01_cases": 22210,
+    "gap": 2031,
+    "gap_pct": 8.378
+   },
+   {
+    "year": 2013,
+    "L03_cases": 22258,
+    "L01_cases": 20807,
+    "gap": 1451,
+    "gap_pct": 6.519
+   },
+   {
+    "year": 2014,
+    "L03_cases": 21613,
+    "L01_cases": 20209,
+    "gap": 1404,
+    "gap_pct": 6.496
+   },
+   {
+    "year": 2015,
+    "L03_cases": 21176,
+    "L01_cases": 19998,
+    "gap": 1178,
+    "gap_pct": 5.563
+   },
+   {
+    "year": 2016,
+    "L03_cases": 22297,
+    "L01_cases": 20975,
+    "gap": 1322,
+    "gap_pct": 5.929
+   },
+   {
+    "year": 2017,
+    "L03_cases": 21724,
+    "L01_cases": 20757,
+    "gap": 967,
+    "gap_pct": 4.451
+   },
+   {
+    "year": 2018,
+    "L03_cases": 21663,
+    "L01_cases": 20511,
+    "gap": 1152,
+    "gap_pct": 5.318
+   },
+   {
+    "year": 2019,
+    "L03_cases": 23184,
+    "L01_cases": 22355,
+    "gap": 829,
+    "gap_pct": 3.576
+   },
+   {
+    "year": 2020,
+    "L03_cases": 17425,
+    "L01_cases": 16832,
+    "gap": 593,
+    "gap_pct": 3.403
+   },
+   {
+    "year": 2021,
+    "L03_cases": 16236,
+    "L01_cases": 15079,
+    "gap": 1157,
+    "gap_pct": 7.126
+   },
+   {
+    "year": 2022,
+    "L03_cases": 17039,
+    "L01_cases": 16277,
+    "gap": 762,
+    "gap_pct": 4.472
+   },
+   {
+    "year": 2023,
+    "L03_cases": 15534,
+    "L01_cases": 14880,
+    "gap": 654,
+    "gap_pct": 4.21
+   },
+   {
+    "year": 2024,
+    "L03_cases": 3437,
+    "L01_cases": 3396,
+    "gap": 41,
+    "gap_pct": 1.193
+   }
+  ],
+  "max_gap_year": 2011,
+  "max_gap": 2582,
+  "max_gap_pct_year": 2011,
+  "max_gap_pct": 10.426,
+  "min_gap_year": 2024,
+  "min_gap": 41,
+  "min_gap_pct_year": 2024,
+  "min_gap_pct": 1.193,
+  "trends": {
+   "2010_2023": {
+    "label": "res_gap_pct 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -5.511,
+    "ci95_low": -8.355,
+    "ci95_high": -2.578,
+    "p_value": 0.000278189,
+    "p_display": "<0.001",
+    "r2": 0.539,
+    "beta_log": -0.05668207,
+    "se_hc1": 0.01559424
+   },
+   "2011_2023": {
+    "label": "res_gap_pct 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -5.946,
+    "ci95_low": -9.125,
+    "ci95_high": -2.655,
+    "p_value": 0.000475754,
+    "p_display": "<0.001",
+    "r2": 0.53,
+    "beta_log": -0.0612961,
+    "se_hc1": 0.017543
+   },
+   "2010_2024": {
+    "label": "res_gap_pct 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -8.145,
+    "ci95_low": -13.092,
+    "ci95_high": -2.916,
+    "p_value": 0.00263037,
+    "p_display": "0.003",
+    "r2": 0.559,
+    "beta_log": -0.08495713,
+    "se_hc1": 0.02824442
+   },
+   "2010_2019": {
+    "label": "res_gap_pct 2010-2019",
+    "start": 2010,
+    "end": 2019,
+    "n": 10,
+    "annual_pct_change": -8.51,
+    "ci95_low": -12.326,
+    "ci95_high": -4.529,
+    "p_value": 4.26273e-05,
+    "p_display": "<0.001",
+    "r2": 0.778,
+    "beta_log": -0.08894545,
+    "se_hc1": 0.0217324
+   },
+   "2019_2023": {
+    "label": "res_gap_pct 2019-2023",
+    "start": 2019,
+    "end": 2023,
+    "n": 5,
+    "annual_pct_change": 6.181,
+    "ci95_low": -4.455,
+    "ci95_high": 18.002,
+    "p_value": 0.265396,
+    "p_display": "0.265",
+    "r2": 0.105,
+    "beta_log": 0.05997928,
+    "se_hc1": 0.05385453
+   }
+  },
+  "state_decomposition": {
+   "n_states_negative_gap_all_years": 0,
+   "2010": {
+    "total_gap": 2029,
+    "n_positive": 26,
+    "n_zero": 12,
+    "top5": [
+     {
+      "state": "TN",
+      "gap": 349,
+      "share_pct": 17.2
+     },
+     {
+      "state": "NY",
+      "gap": 330,
+      "share_pct": 16.26
+     },
+     {
+      "state": "AK",
+      "gap": 220,
+      "share_pct": 10.84
+     },
+     {
+      "state": "WA",
+      "gap": 171,
+      "share_pct": 8.43
+     },
+     {
+      "state": "SC",
+      "gap": 138,
+      "share_pct": 6.8
+     }
+    ],
+    "top5_share_pct": 59.54,
+    "closure_to_annual": true
+   },
+   "2019": {
+    "total_gap": 829,
+    "n_positive": 18,
+    "n_zero": 14,
+    "top5": [
+     {
+      "state": "FL",
+      "gap": 158,
+      "share_pct": 19.06
+     },
+     {
+      "state": "NY",
+      "gap": 153,
+      "share_pct": 18.46
+     },
+     {
+      "state": "LA",
+      "gap": 130,
+      "share_pct": 15.68
+     },
+     {
+      "state": "TX",
+      "gap": 75,
+      "share_pct": 9.05
+     },
+     {
+      "state": "IL",
+      "gap": 69,
+      "share_pct": 8.32
+     }
+    ],
+    "top5_share_pct": 70.57,
+    "closure_to_annual": true
+   },
+   "2020": {
+    "total_gap": 593,
+    "n_positive": 18,
+    "n_zero": 14,
+    "top5": [
+     {
+      "state": "IL",
+      "gap": 182,
+      "share_pct": 30.69
+     },
+     {
+      "state": "FL",
+      "gap": 107,
+      "share_pct": 18.04
+     },
+     {
+      "state": "NY",
+      "gap": 82,
+      "share_pct": 13.83
+     },
+     {
+      "state": "TN",
+      "gap": 81,
+      "share_pct": 13.66
+     },
+     {
+      "state": "CA",
+      "gap": 48,
+      "share_pct": 8.09
+     }
+    ],
+    "top5_share_pct": 84.32,
+    "closure_to_annual": true
+   },
+   "2023": {
+    "total_gap": 654,
+    "n_positive": 12,
+    "n_zero": 15,
+    "top5": [
+     {
+      "state": "IL",
+      "gap": 237,
+      "share_pct": 36.24
+     },
+     {
+      "state": "FL",
+      "gap": 186,
+      "share_pct": 28.44
+     },
+     {
+      "state": "NY",
+      "gap": 133,
+      "share_pct": 20.34
+     },
+     {
+      "state": "KY",
+      "gap": 35,
+      "share_pct": 5.35
+     },
+     {
+      "state": "WA",
+      "gap": 17,
+      "share_pct": 2.6
+     }
+    ],
+    "top5_share_pct": 92.97,
+    "closure_to_annual": true
+   },
+   "2024": {
+    "total_gap": 41,
+    "n_positive": 3,
+    "n_zero": 4,
+    "top5": [
+     {
+      "state": "CA",
+      "gap": 27,
+      "share_pct": 65.85
+     },
+     {
+      "state": "WI",
+      "gap": 13,
+      "share_pct": 31.71
+     },
+     {
+      "state": "MI",
+      "gap": 1,
+      "share_pct": 2.44
+     },
+     {
+      "state": "MA",
+      "gap": 0,
+      "share_pct": 0.0
+     },
+     {
+      "state": "MT",
+      "gap": 0,
+      "share_pct": 0.0
+     }
+    ],
+    "top5_share_pct": 100.0,
+    "closure_to_annual": true
+   }
+  },
+  "same7_vs_non7": {
+   "2010": {
+    "national": 2029,
+    "same7": 535,
+    "non7": 1494
+   },
+   "2019": {
+    "national": 829,
+    "same7": 153,
+    "non7": 676
+   },
+   "2020": {
+    "national": 593,
+    "same7": 157,
+    "non7": 436
+   },
+   "2023": {
+    "national": 654,
+    "same7": 16,
+    "non7": 638
+   },
+   "2024": {
+    "national": 41,
+    "same7": 41,
+    "non7": 0
+   }
+  },
+  "gap_change_decomposition": {
+   "2010_2023": {
+    "national_change": -1375,
+    "same7_change": -519,
+    "non7_change": -856
+   },
+   "2010_2024": {
+    "national_change": -1988,
+    "same7_change": -494,
+    "non7_change": -1494
+   }
+  }
+ },
+ "thresholds": {
+  "key_values": {
+   "2010": {
+    "L03_ge10_all": 27987,
+    "L04_ge25_all": 8876,
+    "L06_ge5_all": 34989,
+    "L01_ge10_res": 25958,
+    "L02_ge25_res": 8460,
+    "L05_ge5_res": 31890,
+    "ratio_L03_L04": 3.153,
+    "ratio_L06_L03": 1.25,
+    "ratio_L05_L01": 1.228,
+    "n_states_L03": 38,
+    "n_states_L04": 39,
+    "n_states_L06": 26
+   },
+   "2019": {
+    "L03_ge10_all": 23184,
+    "L04_ge25_all": 3702,
+    "L06_ge5_all": 33794,
+    "L01_ge10_res": 22355,
+    "L02_ge25_res": 3537,
+    "L05_ge5_res": 32356,
+    "ratio_L03_L04": 6.263,
+    "ratio_L06_L03": 1.458,
+    "ratio_L05_L01": 1.447,
+    "n_states_L03": 32,
+    "n_states_L04": 32,
+    "n_states_L06": 27
+   },
+   "2020": {
+    "L03_ge10_all": 17425,
+    "L04_ge25_all": 2513,
+    "L06_ge5_all": 31861,
+    "L01_ge10_res": 16832,
+    "L02_ge25_res": 2404,
+    "L05_ge5_res": 30611,
+    "ratio_L03_L04": 6.934,
+    "ratio_L06_L03": 1.829,
+    "ratio_L05_L01": 1.819,
+    "n_states_L03": 32,
+    "n_states_L04": 31,
+    "n_states_L06": 31
+   },
+   "2023": {
+    "L03_ge10_all": 15534,
+    "L04_ge25_all": 2364,
+    "L06_ge5_all": 30606,
+    "L01_ge10_res": 14880,
+    "L02_ge25_res": 2245,
+    "L05_ge5_res": 29385,
+    "ratio_L03_L04": 6.571,
+    "ratio_L06_L03": 1.97,
+    "ratio_L05_L01": 1.975,
+    "n_states_L03": 27,
+    "n_states_L04": 27,
+    "n_states_L06": 26
+   },
+   "2024": {
+    "L03_ge10_all": 3437,
+    "L04_ge25_all": 532,
+    "L06_ge5_all": 7691,
+    "L01_ge10_res": 3396,
+    "L02_ge25_res": 529,
+    "L05_ge5_res": 7310,
+    "ratio_L03_L04": 6.46,
+    "ratio_L06_L03": 2.238,
+    "ratio_L05_L01": 2.152,
+    "n_states_L03": 7,
+    "n_states_L04": 7,
+    "n_states_L06": 7
+   }
+  },
+  "ratios_by_year": {
+   "2010": {
+    "L03_L04": 3.153,
+    "L06_L03": 1.25,
+    "L05_L01": 1.228
+   },
+   "2011": {
+    "L03_L04": 2.936,
+    "L06_L03": 1.304,
+    "L05_L01": 1.261
+   },
+   "2012": {
+    "L03_L04": 3.288,
+    "L06_L03": 1.453,
+    "L05_L01": 1.411
+   },
+   "2013": {
+    "L03_L04": 3.417,
+    "L06_L03": 1.392,
+    "L05_L01": 1.366
+   },
+   "2014": {
+    "L03_L04": 3.696,
+    "L06_L03": 1.398,
+    "L05_L01": 1.364
+   },
+   "2015": {
+    "L03_L04": 4.054,
+    "L06_L03": 1.425,
+    "L05_L01": 1.386
+   },
+   "2016": {
+    "L03_L04": 4.003,
+    "L06_L03": 1.312,
+    "L05_L01": 1.301
+   },
+   "2017": {
+    "L03_L04": 4.65,
+    "L06_L03": 1.458,
+    "L05_L01": 1.448
+   },
+   "2018": {
+    "L03_L04": 4.573,
+    "L06_L03": 1.451,
+    "L05_L01": 1.436
+   },
+   "2019": {
+    "L03_L04": 6.263,
+    "L06_L03": 1.458,
+    "L05_L01": 1.447
+   },
+   "2020": {
+    "L03_L04": 6.934,
+    "L06_L03": 1.829,
+    "L05_L01": 1.819
+   },
+   "2021": {
+    "L03_L04": 7.121,
+    "L06_L03": 1.992,
+    "L05_L01": 1.984
+   },
+   "2022": {
+    "L03_L04": 6.732,
+    "L06_L03": 1.956,
+    "L05_L01": 1.936
+   },
+   "2023": {
+    "L03_L04": 6.571,
+    "L06_L03": 1.97,
+    "L05_L01": 1.975
+   },
+   "2024": {
+    "L03_L04": 6.46,
+    "L06_L03": 2.238,
+    "L05_L01": 2.152
+   }
+  },
+  "ratio_trends": {
+   "L03_L04_2010_2023": {
+    "label": "L03_L04 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 7.696,
+    "ci95_low": 6.34,
+    "ci95_high": 9.068,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.923,
+    "beta_log": 0.07413952,
+    "se_hc1": 0.00646111
+   },
+   "L03_L04_2010_2024": {
+    "label": "L03_L04 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": 7.123,
+    "ci95_low": 5.8,
+    "ci95_high": 8.464,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.905,
+    "beta_log": 0.06881177,
+    "se_hc1": 0.00634342
+   },
+   "L06_L03_2010_2023": {
+    "label": "L06_L03 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 3.464,
+    "ci95_low": 2.567,
+    "ci95_high": 4.369,
+    "p_value": 1.79856e-14,
+    "p_display": "<0.001",
+    "r2": 0.758,
+    "beta_log": 0.0340516,
+    "se_hc1": 0.00444301
+   },
+   "L06_L03_2010_2024": {
+    "label": "L06_L03 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": 3.793,
+    "ci95_low": 2.94,
+    "ci95_high": 4.653,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.801,
+    "beta_log": 0.03722826,
+    "se_hc1": 0.00421219
+   },
+   "L05_L01_2010_2023": {
+    "label": "L05_L01 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 3.684,
+    "ci95_low": 2.797,
+    "ci95_high": 4.579,
+    "p_value": 2.22045e-16,
+    "p_display": "<0.001",
+    "r2": 0.787,
+    "beta_log": 0.03617935,
+    "se_hc1": 0.00438422
+   },
+   "L05_L01_2010_2024": {
+    "label": "L05_L01 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": 3.909,
+    "ci95_low": 3.15,
+    "ci95_high": 4.673,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.827,
+    "beta_log": 0.03834508,
+    "se_hc1": 0.00373838
+   }
+  },
+  "state_coverage_by_year": {
+   "2010": {
+    "n_L03": 38,
+    "n_L04": 39,
+    "n_L06": 26,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "AZ",
+     "CT",
+     "MA",
+     "MD",
+     "MI",
+     "MT",
+     "NJ",
+     "NY",
+     "OH",
+     "OR",
+     "UT",
+     "WA"
+    ]
+   },
+   "2011": {
+    "n_L03": 37,
+    "n_L04": 39,
+    "n_L06": 23,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "MA",
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "AZ",
+     "CO",
+     "CT",
+     "IL",
+     "MD",
+     "MI",
+     "MT",
+     "NE",
+     "NJ",
+     "NY",
+     "OH",
+     "OR",
+     "UT",
+     "WA"
+    ]
+   },
+   "2012": {
+    "n_L03": 37,
+    "n_L04": 39,
+    "n_L06": 24,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "MA",
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "AK",
+     "AZ",
+     "CO",
+     "CT",
+     "IL",
+     "MD",
+     "MI",
+     "MT",
+     "NJ",
+     "NY",
+     "OR",
+     "UT",
+     "WA"
+    ]
+   },
+   "2013": {
+    "n_L03": 35,
+    "n_L04": 37,
+    "n_L06": 25,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "MA",
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "AZ",
+     "CO",
+     "CT",
+     "FL",
+     "IL",
+     "MD",
+     "MI",
+     "NJ",
+     "OR",
+     "WA"
+    ]
+   },
+   "2014": {
+    "n_L03": 34,
+    "n_L04": 36,
+    "n_L06": 25,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "MA",
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "CO",
+     "CT",
+     "FL",
+     "IL",
+     "MD",
+     "MI",
+     "NJ",
+     "OR",
+     "WA"
+    ]
+   },
+   "2015": {
+    "n_L03": 36,
+    "n_L04": 37,
+    "n_L06": 27,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "AZ",
+     "CO",
+     "CT",
+     "FL",
+     "IL",
+     "MA",
+     "MD",
+     "NJ",
+     "WA"
+    ]
+   },
+   "2016": {
+    "n_L03": 36,
+    "n_L04": 37,
+    "n_L06": 26,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "AZ",
+     "CT",
+     "FL",
+     "IL",
+     "MA",
+     "MD",
+     "NJ",
+     "NY",
+     "WA",
+     "WY"
+    ]
+   },
+   "2017": {
+    "n_L03": 36,
+    "n_L04": 37,
+    "n_L06": 30,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "CT",
+     "FL",
+     "IL",
+     "MD",
+     "NY",
+     "WA"
+    ]
+   },
+   "2018": {
+    "n_L03": 35,
+    "n_L04": 36,
+    "n_L06": 30,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [
+     "PA"
+    ],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "FL",
+     "IL",
+     "MD",
+     "NY",
+     "WA"
+    ]
+   },
+   "2019": {
+    "n_L03": 32,
+    "n_L04": 32,
+    "n_L06": 27,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "CT",
+     "FL",
+     "IL",
+     "MD",
+     "NY"
+    ]
+   },
+   "2020": {
+    "n_L03": 32,
+    "n_L04": 31,
+    "n_L06": 31,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [],
+    "L03_minus_L04": [
+     "MS"
+    ],
+    "L03_minus_L06": [
+     "MD"
+    ]
+   },
+   "2021": {
+    "n_L03": 30,
+    "n_L04": 30,
+    "n_L06": 30,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [],
+    "L03_minus_L04": [],
+    "L03_minus_L06": []
+   },
+   "2022": {
+    "n_L03": 27,
+    "n_L04": 27,
+    "n_L06": 27,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [],
+    "L03_minus_L04": [],
+    "L03_minus_L06": []
+   },
+   "2023": {
+    "n_L03": 27,
+    "n_L04": 27,
+    "n_L06": 26,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [],
+    "L03_minus_L04": [],
+    "L03_minus_L06": [
+     "KY"
+    ]
+   },
+   "2024": {
+    "n_L03": 7,
+    "n_L04": 7,
+    "n_L06": 7,
+    "L06_subset_L03": true,
+    "L04_minus_L03": [],
+    "L03_minus_L04": [],
+    "L03_minus_L06": []
+   }
+  },
+  "common_state_ratios_by_year": {
+   "2010": {
+    "common_L03_L04_n": 38,
+    "common_L03_L04_L03": 27987,
+    "common_L03_L04_L04": 6789,
+    "ratio_L03_L04_common": 4.122,
+    "common_L03_L06_n": 26,
+    "common_L03_L06_L03": 18323,
+    "common_L03_L06_L06": 34989,
+    "ratio_L06_L03_common": 1.91
+   },
+   "2011": {
+    "common_L03_L04_n": 37,
+    "common_L03_L04_L03": 24765,
+    "common_L03_L04_L04": 5931,
+    "ratio_L03_L04_common": 4.176,
+    "common_L03_L06_n": 23,
+    "common_L03_L06_L03": 16403,
+    "common_L03_L06_L06": 32304,
+    "ratio_L06_L03_common": 1.969
+   },
+   "2012": {
+    "common_L03_L04_n": 37,
+    "common_L03_L04_L03": 24241,
+    "common_L03_L04_L04": 5451,
+    "ratio_L03_L04_common": 4.447,
+    "common_L03_L06_n": 24,
+    "common_L03_L06_L03": 18253,
+    "common_L03_L06_L06": 35214,
+    "ratio_L06_L03_common": 1.929
+   },
+   "2013": {
+    "common_L03_L04_n": 35,
+    "common_L03_L04_L03": 22258,
+    "common_L03_L04_L04": 4796,
+    "ratio_L03_L04_common": 4.641,
+    "common_L03_L06_n": 25,
+    "common_L03_L06_L03": 17467,
+    "common_L03_L06_L06": 30980,
+    "ratio_L06_L03_common": 1.774
+   },
+   "2014": {
+    "common_L03_L04_n": 34,
+    "common_L03_L04_L03": 21613,
+    "common_L03_L04_L04": 4274,
+    "ratio_L03_L04_common": 5.057,
+    "common_L03_L06_n": 25,
+    "common_L03_L06_L03": 16740,
+    "common_L03_L06_L06": 30206,
+    "ratio_L06_L03_common": 1.804
+   },
+   "2015": {
+    "common_L03_L04_n": 36,
+    "common_L03_L04_L03": 21176,
+    "common_L03_L04_L04": 3815,
+    "ratio_L03_L04_common": 5.551,
+    "common_L03_L06_n": 27,
+    "common_L03_L06_L03": 16838,
+    "common_L03_L06_L06": 30179,
+    "ratio_L06_L03_common": 1.792
+   },
+   "2016": {
+    "common_L03_L04_n": 36,
+    "common_L03_L04_L03": 22297,
+    "common_L03_L04_L04": 4274,
+    "ratio_L03_L04_common": 5.217,
+    "common_L03_L06_n": 26,
+    "common_L03_L06_L03": 15816,
+    "common_L03_L06_L06": 29258,
+    "ratio_L06_L03_common": 1.85
+   },
+   "2017": {
+    "common_L03_L04_n": 36,
+    "common_L03_L04_L03": 21724,
+    "common_L03_L04_L04": 3799,
+    "ratio_L03_L04_common": 5.718,
+    "common_L03_L06_n": 30,
+    "common_L03_L06_L03": 16983,
+    "common_L03_L06_L06": 31666,
+    "ratio_L06_L03_common": 1.865
+   },
+   "2018": {
+    "common_L03_L04_n": 35,
+    "common_L03_L04_L03": 21663,
+    "common_L03_L04_L04": 3825,
+    "ratio_L03_L04_common": 5.664,
+    "common_L03_L06_n": 30,
+    "common_L03_L06_L03": 17079,
+    "common_L03_L06_L06": 31438,
+    "ratio_L06_L03_common": 1.841
+   },
+   "2019": {
+    "common_L03_L04_n": 32,
+    "common_L03_L04_L03": 23184,
+    "common_L03_L04_L04": 3702,
+    "ratio_L03_L04_common": 6.263,
+    "common_L03_L06_n": 27,
+    "common_L03_L06_L03": 18462,
+    "common_L03_L06_L06": 33794,
+    "ratio_L06_L03_common": 1.83
+   },
+   "2020": {
+    "common_L03_L04_n": 31,
+    "common_L03_L04_L03": 17419,
+    "common_L03_L04_L04": 2513,
+    "ratio_L03_L04_common": 6.932,
+    "common_L03_L06_n": 31,
+    "common_L03_L06_L03": 17268,
+    "common_L03_L06_L06": 31861,
+    "ratio_L06_L03_common": 1.845
+   },
+   "2021": {
+    "common_L03_L04_n": 30,
+    "common_L03_L04_L03": 16236,
+    "common_L03_L04_L04": 2280,
+    "ratio_L03_L04_common": 7.121,
+    "common_L03_L06_n": 30,
+    "common_L03_L06_L03": 16236,
+    "common_L03_L06_L06": 32347,
+    "ratio_L06_L03_common": 1.992
+   },
+   "2022": {
+    "common_L03_L04_n": 27,
+    "common_L03_L04_L03": 17039,
+    "common_L03_L04_L04": 2531,
+    "ratio_L03_L04_common": 6.732,
+    "common_L03_L06_n": 27,
+    "common_L03_L06_L03": 17039,
+    "common_L03_L06_L06": 33332,
+    "ratio_L06_L03_common": 1.956
+   },
+   "2023": {
+    "common_L03_L04_n": 27,
+    "common_L03_L04_L03": 15534,
+    "common_L03_L04_L04": 2364,
+    "ratio_L03_L04_common": 6.571,
+    "common_L03_L06_n": 26,
+    "common_L03_L06_L03": 15207,
+    "common_L03_L06_L06": 30606,
+    "ratio_L06_L03_common": 2.013
+   },
+   "2024": {
+    "common_L03_L04_n": 7,
+    "common_L03_L04_L03": 3437,
+    "common_L03_L04_L04": 532,
+    "ratio_L03_L04_common": 6.461,
+    "common_L03_L06_n": 7,
+    "common_L03_L06_L03": 3437,
+    "common_L03_L06_L06": 7691,
+    "ratio_L06_L03_common": 2.238
+   }
+  },
+  "common_state_ratio_trends": {
+   "ratio_L03_L04_common_2010_2023": {
+    "label": "ratio_L03_L04_common 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 4.398,
+    "ci95_low": 3.578,
+    "ci95_high": 5.224,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.926,
+    "beta_log": 0.04303833,
+    "se_hc1": 0.00401999
+   },
+   "ratio_L03_L04_common_2010_2024": {
+    "label": "ratio_L03_L04_common 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": 3.978,
+    "ci95_low": 3.084,
+    "ci95_high": 4.879,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.889,
+    "beta_log": 0.03900491,
+    "se_hc1": 0.00440588
+   },
+   "ratio_L06_L03_common_2010_2023": {
+    "label": "ratio_L06_L03_common 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 0.294,
+    "ci95_low": -0.298,
+    "ci95_high": 0.889,
+    "p_value": 0.331387,
+    "p_display": "0.331",
+    "r2": 0.09,
+    "beta_log": 0.00293279,
+    "se_hc1": 0.00301937
+   },
+   "ratio_L06_L03_common_2010_2024": {
+    "label": "ratio_L06_L03_common 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": 0.674,
+    "ci95_low": -0.125,
+    "ci95_high": 1.478,
+    "p_value": 0.0983353,
+    "p_display": "0.098",
+    "r2": 0.253,
+    "beta_log": 0.00671277,
+    "se_hc1": 0.00406101
+   }
+  },
+  "ratio_distortion_2010_2012": {
+   "2010": {
+    "raw": 3.153,
+    "common": 4.122,
+    "raw_minus_common_pct": -23.51,
+    "n_L03": 38,
+    "n_L04": 39,
+    "extra_L04_states": [
+     "PA"
+    ]
+   },
+   "2011": {
+    "raw": 2.936,
+    "common": 4.176,
+    "raw_minus_common_pct": -29.7,
+    "n_L03": 37,
+    "n_L04": 39,
+    "extra_L04_states": [
+     "MA",
+     "PA"
+    ]
+   },
+   "2012": {
+    "raw": 3.288,
+    "common": 4.447,
+    "raw_minus_common_pct": -26.07,
+    "n_L03": 37,
+    "n_L04": 39,
+    "extra_L04_states": [
+     "MA",
+     "PA"
+    ]
+   }
+  },
+  "long_l04": {
+   "years": [
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "values": {
+    "1994": 9225,
+    "1995": 10260,
+    "1996": 11607,
+    "1997": 12613,
+    "1998": 10454,
+    "1999": 10309,
+    "2000": 10718,
+    "2001": 9517,
+    "2002": 10690,
+    "2003": 10404,
+    "2004": 9530,
+    "2005": 9235,
+    "2006": 9880,
+    "2007": 10190,
+    "2008": 9709,
+    "2009": 7992,
+    "2010": 8876,
+    "2011": 8436,
+    "2012": 7373,
+    "2013": 6514,
+    "2014": 5848,
+    "2015": 5224,
+    "2016": 5570,
+    "2017": 4672,
+    "2018": 4737,
+    "2019": 3702,
+    "2020": 2513,
+    "2021": 2280,
+    "2022": 2531,
+    "2023": 2364,
+    "2024": 532
+   },
+   "peak_year": 1997,
+   "peak_value": 12613,
+   "trough_year": 2024,
+   "trough_value": 532,
+   "value_1994": 9225,
+   "value_2009": 7992,
+   "value_2010": 8876,
+   "value_2019": 3702,
+   "value_2020": 2513,
+   "value_2021": 2280,
+   "value_2023": 2364,
+   "value_2024": 532,
+   "change_1994_2024_pct": -94.23,
+   "change_2010_2024_pct": -94.01,
+   "n_years_dedup": 31,
+   "note": "1994-2009 raw responses contain two identical records per year; deduplicated by year."
+  }
+ },
+ "boundary_2010": {
+  "conflict_sources": {
+   "cdc_trends_page": "In 2011, the case definition for elevated BLL was reduced from 25 to 10 ug/dL. Therefore, data for 10 ug/dL was not collected until 2011.",
+   "whc_chart_page_footnote": "BLL < 25 cases were not reported prior to 2011.",
+   "mmwr_2016": "Prevalence rates of BLLs >=10 ug/dL are available for 2010 forward.",
+   "whc_2010_data": {
+    "L03_cases": 27987,
+    "L03_states": 38,
+    "L06_cases": 34989,
+    "L06_states": 26
+   }
+  },
+  "include_2010": {
+   "national_L03_trend_2010_2023": {
+    "label": "L03_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.603,
+    "ci95_low": -4.423,
+    "ci95_high": -2.775,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.794,
+    "beta_log": -0.03669075,
+    "se_hc1": 0.00435907
+   },
+   "national_L03_rate_trend_2010_2023": {
+    "label": "L03_R 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -4.098,
+    "ci95_low": -4.707,
+    "ci95_high": -3.484,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.906,
+    "beta_log": -0.04184103,
+    "se_hc1": 0.00325248
+   },
+   "national_L01_trend_2010_2023": {
+    "label": "L01_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.251,
+    "ci95_low": -4.209,
+    "ci95_high": -2.283,
+    "p_value": 7.56517e-11,
+    "p_display": "<0.001",
+    "r2": 0.722,
+    "beta_log": -0.03305136,
+    "se_hc1": 0.00507779
+   },
+   "national_L06_trend_2010_2023": {
+    "label": "L06_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -0.263,
+    "ci95_low": -0.974,
+    "ci95_high": 0.452,
+    "p_value": 0.469512,
+    "p_display": "0.470",
+    "r2": 0.039,
+    "beta_log": -0.00263823,
+    "se_hc1": 0.00364763
+   },
+   "same7_L03_trend_2010_2024": {
+    "label": "same7 L03 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -3.426,
+    "ci95_low": -4.294,
+    "ci95_high": -2.549,
+    "p_value": 3.9746e-14,
+    "p_display": "<0.001",
+    "r2": 0.702,
+    "beta_log": -0.0348555,
+    "se_hc1": 0.00460959
+   },
+   "balanced6_L03_trend_2010_2024": {
+    "label": "balanced6 L03 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -4.349,
+    "ci95_low": -5.237,
+    "ci95_high": -3.453,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.811,
+    "beta_log": -0.04446764,
+    "se_hc1": 0.00475941
+   },
+   "gap_pct_trend_2010_2023": {
+    "label": "res_gap_pct 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -5.511,
+    "ci95_low": -8.355,
+    "ci95_high": -2.578,
+    "p_value": 0.000278189,
+    "p_display": "<0.001",
+    "r2": 0.539,
+    "beta_log": -0.05668207,
+    "se_hc1": 0.01559424
+   },
+   "national_L03_trend_2010_2024": {
+    "label": "L03_C 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -7.225,
+    "ci95_low": -13.048,
+    "ci95_high": -1.011,
+    "p_value": 0.0233671,
+    "p_display": "0.023",
+    "r2": 0.459,
+    "beta_log": -0.07498857,
+    "se_hc1": 0.0330728
+   },
+   "change_L03_2010_2023_pct": -44.5,
+   "change_L03_2010_2024_pct": -87.72
+  },
+  "exclude_2010": {
+   "national_L03_trend_2011_2023": {
+    "label": "L03_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -3.411,
+    "ci95_low": -4.275,
+    "ci95_high": -2.54,
+    "p_value": 3.66374e-14,
+    "p_display": "<0.001",
+    "r2": 0.743,
+    "beta_log": -0.03470776,
+    "se_hc1": 0.00458347
+   },
+   "national_L03_rate_trend_2011_2023": {
+    "label": "L03_R 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -3.886,
+    "ci95_low": -4.461,
+    "ci95_high": -3.306,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.886,
+    "beta_log": -0.03963156,
+    "se_hc1": 0.00306566
+   },
+   "national_L01_trend_2011_2023": {
+    "label": "L01_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -3.023,
+    "ci95_low": -4.021,
+    "ci95_high": -2.013,
+    "p_value": 6.25142e-09,
+    "p_display": "<0.001",
+    "r2": 0.654,
+    "beta_log": -0.0306913,
+    "se_hc1": 0.0052826
+   },
+   "national_L06_trend_2011_2023": {
+    "label": "L06_C 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": 0.018,
+    "ci95_low": -0.775,
+    "ci95_high": 0.817,
+    "p_value": 0.965169,
+    "p_display": "0.965",
+    "r2": 0.0,
+    "beta_log": 0.00017738,
+    "se_hc1": 0.00406207
+   },
+   "same7_L03_trend_2011_2024": {
+    "label": "same7 L03 2011-2024",
+    "start": 2011,
+    "end": 2024,
+    "n": 14,
+    "annual_pct_change": -3.292,
+    "ci95_low": -4.24,
+    "ci95_high": -2.335,
+    "p_value": 2.71076e-11,
+    "p_display": "<0.001",
+    "r2": 0.642,
+    "beta_log": -0.03347447,
+    "se_hc1": 0.00502508
+   },
+   "balanced6_L03_trend_2011_2024": {
+    "label": "balanced6 L03 2011-2024",
+    "start": 2011,
+    "end": 2024,
+    "n": 14,
+    "annual_pct_change": -4.486,
+    "ci95_low": -5.457,
+    "ci95_high": -3.504,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.792,
+    "beta_log": -0.04589391,
+    "se_hc1": 0.00521552
+   },
+   "gap_pct_trend_2011_2023": {
+    "label": "res_gap_pct 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -5.946,
+    "ci95_low": -9.125,
+    "ci95_high": -2.655,
+    "p_value": 0.000475754,
+    "p_display": "<0.001",
+    "r2": 0.53,
+    "beta_log": -0.0612961,
+    "se_hc1": 0.017543
+   },
+   "national_L03_trend_2011_2024": {
+    "label": "L03_C 2011-2024",
+    "start": 2011,
+    "end": 2024,
+    "n": 14,
+    "annual_pct_change": -7.574,
+    "ci95_low": -14.167,
+    "ci95_high": -0.475,
+    "p_value": 0.0369744,
+    "p_display": "0.037",
+    "r2": 0.434,
+    "beta_log": -0.07875998,
+    "se_hc1": 0.03775562
+   },
+   "change_L03_2011_2023_pct": -37.27,
+   "change_L03_2011_2024_pct": -86.12
+  },
+  "ratio_baseline_2010_vs_2011": {
+   "raw_2010": 3.153,
+   "raw_2011": 2.936,
+   "common_2010": 4.122,
+   "common_2011": 4.176
+  },
+  "direction_unchanged": true
+ },
+ "common_state_2010": {
+  "mmwr_table7_rows": 39,
+  "mmwr_2010_states_with_value": 37,
+  "whc_2010_states": 38,
+  "common_states_n": 35,
+  "mmwr_2010_total": 30738,
+  "whc_2010_total": 27987,
+  "diff_total_whc_minus_mmwr": -2751,
+  "diff_total_pct": -8.95,
+  "gap_mmwr_minus_whc": 2751,
+  "gap_mmwr_minus_whc_pct": 8.95,
+  "mmwr_common_all": 26786,
+  "whc_common_all": 26877,
+  "diff_common_all": 91,
+  "diff_common_all_pct": 0.34,
+  "mmwr_common_res": 24985,
+  "whc_common_res": 25038,
+  "diff_common_res": 53,
+  "diff_common_res_pct": 0.21,
+  "whc_only_states": [
+   {
+    "state": "IL",
+    "whc_cases": 370,
+    "mmwr_value": null
+   },
+   {
+    "state": "MA",
+    "whc_cases": 566,
+    "mmwr_value": null
+   },
+   {
+    "state": "OK",
+    "whc_cases": 174,
+    "mmwr_value": null
+   }
+  ],
+  "whc_only_total": 1110,
+  "mmwr_only_states": [
+   {
+    "state": "PA",
+    "mmwr_cases": 3904,
+    "whc_value": null
+   },
+   {
+    "state": "WY",
+    "mmwr_cases": 48,
+    "whc_value": null
+   }
+  ],
+  "mmwr_only_total": 3952,
+  "decomposition": {
+   "total_gap_2010": 2751,
+   "net_state_set_composition": 2842,
+   "composition_share_of_gap_pct": 103.31,
+   "common_state_residual": 91,
+   "residual_share_of_gap_pct": 3.31,
+   "identity": "total gap (30738-27987=2751) = (3952-1110) - 91 = 2842 - 91"
+  },
+  "supplementary_2011": {
+   "year": 2011,
+   "common_n": 36,
+   "mmwr_all": 24358,
+   "whc_all": 24483,
+   "diff_all": 125,
+   "diff_all_pct": 0.51,
+   "mmwr_res": 23194,
+   "whc_res": 21905,
+   "diff_res": -1289,
+   "diff_res_pct": -5.56,
+   "whc_only": [
+    "IL"
+   ],
+   "mmwr_only": [
+    "PA",
+    "WY"
+   ],
+   "res_worst_state": {
+    "state": "IN",
+    "mmwr_res": 1386,
+    "whc_res": 45,
+    "diff": -1341
+   }
+  },
+  "supplementary_2012": {
+   "year": 2012,
+   "common_n": 36,
+   "mmwr_all": 24024,
+   "whc_all": 23772,
+   "diff_all": -252,
+   "diff_all_pct": -1.05,
+   "mmwr_res": 22842,
+   "whc_res": 21750,
+   "diff_res": -1092,
+   "diff_res_pct": -4.78,
+   "whc_only": [
+    "IL"
+   ],
+   "mmwr_only": [
+    "PA",
+    "WY"
+   ],
+   "res_worst_state": {
+    "state": "AL",
+    "mmwr_res": 969,
+    "whc_res": 137,
+    "diff": -832
+   }
+  },
+  "interpretation": "In 2010 the MMWR-WHC national gap is almost entirely state-set composition: WHC 2010 omits PA (3904) and WY (48) and adds IL (370), MA (566), OK (174); on the 35 common states WHC is 91 cases (0.34%) above MMWR. MMWR Table 7 is used only as an external anchor and is never spliced into the WHC series."
+ },
+ "external_anchors": {
+  "mmwr_2015": {
+   "citation": "Alarcon WA / CDC. Elevated Blood Lead Levels Among Employed Adults - United States, 1994-2012. MMWR. Table 5 and Table 7.",
+   "years": "2010-2012",
+   "table5_2010_all": 30738,
+   "table5_2011_all": 28456,
+   "table5_2012_all": 27218,
+   "table5_2010_res": 28928,
+   "table5_2011_res": 27279,
+   "table5_2012_res": 26034,
+   "whc_2010_all": 27987,
+   "whc_2011_all": 24765,
+   "whc_2012_all": 24241,
+   "whc_2010_res": 25958,
+   "whc_2011_res": 22183,
+   "whc_2012_res": 22210,
+   "states_mmwr": {
+    "2010": 37,
+    "2011": 38,
+    "2012": 38
+   },
+   "states_whc": {
+    "2010": 38,
+    "2011": 37,
+    "2012": 37
+   },
+   "table7_2010_parse_matches_table5": true
+  },
+  "mmwr_2016": {
+   "citation": "CDC. Elevated Blood Lead Levels Among Employed Adults - United States, 1994-2013. MMWR 2016;63(55):59-65. DOI 10.15585/mmwr.mm6355a5.",
+   "year": 2013,
+   "mmwr_2013_all_BLL10": 20880,
+   "mmwr_2013_states_BLL10": 29,
+   "mmwr_2013_all_BLL25": 5504,
+   "mmwr_2013_states_BLL25": 30,
+   "mmwr_2013_res_BLL10": 19603,
+   "whc_2013_all_BLL10": 22258,
+   "whc_2013_states_BLL10": 35,
+   "whc_2013_all_BLL25": 6514,
+   "whc_2013_states_BLL25": 37,
+   "whc_2013_res_BLL10": 20807,
+   "diff_2013_all_BLL10": 1378,
+   "diff_2013_all_BLL10_pct": 6.6,
+   "diff_2013_res_BLL10": 1204,
+   "diff_2013_all_BLL25": 1010,
+   "diff_2013_all_BLL25_pct": 18.35,
+   "rate_2010_mmwr": 26.6,
+   "rate_2010_whc": 23.218,
+   "rate_2013_mmwr": 20.4,
+   "rate_2013_whc": 18.516,
+   "quote_funding": "Federal funding for state ABLES programs discontinued in September 2013; 30 states continue to collaborate (down from a peak of 41 states); funding resumed in August 2015 at a reduced level.",
+   "quote_2010_forward": "Prevalence rates of BLLs >=10 ug/dL are available for 2010 forward."
+  },
+  "cdc_trends_page": {
+   "url": "https://www.cdc.gov/niosh/lead/data/index.html",
+   "quote": "In 2011, the case definition for elevated BLL was reduced from 25 ug/dL to 10 ug/dL. Therefore, data for 10 ug/dL was not collected until 2011.",
+   "conflict_with_whc_2010": true,
+   "whc_2010_L03": 27987,
+   "whc_2010_states": 38
+  },
+  "cdc_programs_page": {
+   "url": "https://www.cdc.gov/niosh/lead/programs/",
+   "quote": "Any state can participate - currently, 37 states contribute data.",
+   "page_updated": "2026-10-28",
+   "whc_2024_states": 7,
+   "conflict_flag": true
+  },
+  "federal_register_2024": {
+   "notice": "30Day-24-0931, Federal Register 2024-05-28, OMB 0920-0931",
+   "quote_voluntary": "Data submission to the ABLES Program is voluntary and completed through data sharing agreements with state agencies or their bona fide agents.",
+   "respondents_individual": 32,
+   "respondents_aggregate": 8,
+   "respondents_total": 40,
+   "note": "Respondent counts are an information-collection burden estimate, not the number of states actually reporting in 2024."
+  },
+  "data_submission_2024": {
+   "document": "ABLES: Variables and format for submitting data (OMB 0920-0931)",
+   "state_rep_definition": "StateRep: 2-letter postal state abbreviation for the State making this report; constant and must be present.",
+   "state_res_definition": "StateRes: 2-letter postal state abbreviation for State in which the adult resides; 99 = Unknown, CN = Canada, MX = Mexico.",
+   "state_exp_definition": "StateExp: state where exposure occurred; code only if sure of exposure location.",
+   "county_res_codes": "CountyRes 3-digit FIPS; 999 = Unknown"
+  },
+  "whc_chart_page": {
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/ables-ab/exposure",
+   "fetched": "2026-12-27",
+   "http_status": 200,
+   "bytes": 100258,
+   "sha256": "e0f003d100b47f03fa0d88cb1499bc45189b738465047fef887167e5e5679413",
+   "data_updated": "March 2025",
+   "footnote_quote": "BLL < 25 cases were not reported prior to 2011.",
+   "footnote_conflict_with_L06_2010": true,
+   "l06_2010_cases": 34989,
+   "l06_2010_states": 26,
+   "overview_quote": "Currently, data on BLL=10 ug/dL and BLL=25 ug/dL are available and provided here.",
+   "overview_conflict_with_OU_selector": true,
+   "ou_selector_has": [
+    "L01 State residents BLL>=10",
+    "L02 State residents BLL>=25",
+    "L03 All cases BLL>=10",
+    "L04 All cases BLL>=25",
+    "L05 State residents BLL>=5",
+    "L06 All cases BLL>=5"
+   ],
+   "reference_level_quote": "In 2015, NIOSH designated 5 ug/dL as the reference blood lead level for adults. Therefore, an elevated BLL is defined as a BLL=5 ug/dL."
+  }
+ },
+ "robustness": {
+  "R1_exclude_2010": {
+   "national_L03_trend_2010_2023": -3.603,
+   "national_L03_trend_2011_2023": -3.411,
+   "national_rate_trend_2010_2023": -4.098,
+   "national_rate_trend_2011_2023": -3.886,
+   "same7_L03_trend_2010_2024": -3.426,
+   "same7_L03_trend_2011_2024": -3.292,
+   "balanced6_L03_trend_2010_2024": -4.349,
+   "balanced6_L03_trend_2011_2024": -4.486,
+   "direction_consistent": true
+  },
+  "R2_exclude_2024": {
+   "national_L03_trend_2010_2023": -3.603,
+   "national_L03_trend_2010_2024": -7.225,
+   "national_rate_trend_2010_2023": -4.098,
+   "national_rate_trend_2010_2024": -4.888,
+   "note": "Including the 7-state 2024 year steepens the national trend (-7.22 vs -3.60 %/yr); 2024 is reported separately."
+  },
+  "R3_same7_constant_2015_2024": {
+   "same7_L03_trend_2015_2024": {
+    "label": "same7 L03 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -4.888,
+    "ci95_low": -6.617,
+    "ci95_high": -3.128,
+    "p_value": 8.54174e-08,
+    "p_display": "<0.001",
+    "r2": 0.677,
+    "beta_log": -0.05011927,
+    "se_hc1": 0.00935883
+   },
+   "same7_rate_trend_2015_2024": {
+    "label": "same7 rate 2015-2024",
+    "start": 2015,
+    "end": 2024,
+    "n": 10,
+    "annual_pct_change": -5.406,
+    "ci95_low": -6.908,
+    "ci95_high": -3.879,
+    "p_value": 1.03335e-11,
+    "p_display": "<0.001",
+    "r2": 0.81,
+    "beta_log": -0.05557181,
+    "se_hc1": 0.00817019
+   },
+   "same7_change_2015_2024_pct": -24.35,
+   "same7_rate_change_2015_2024_pct": -29.69,
+   "note": "2015-2024 is the only continuous window with all 7 states present; direction negative."
+  },
+  "R4_balanced6": {
+   "balanced6_L03_trend_2010_2024": {
+    "label": "balanced6 L03 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -4.349,
+    "ci95_low": -5.237,
+    "ci95_high": -3.453,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.811,
+    "beta_log": -0.04446764,
+    "se_hc1": 0.00475941
+   },
+   "balanced6_rate_trend_2010_2024": {
+    "label": "balanced6 rate 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -5.298,
+    "ci95_low": -6.068,
+    "ci95_high": -4.522,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.913,
+    "beta_log": -0.05443694,
+    "se_hc1": 0.0041628
+   },
+   "balanced6_change_2010_2024_pct": -38.21,
+   "balanced6_change_2023_2024_pct": 4.96
+  },
+  "R5_rate_outcome": {
+   "national_rate_trend_2010_2023": {
+    "label": "L03_R 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -4.098,
+    "ci95_low": -4.707,
+    "ci95_high": -3.484,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.906,
+    "beta_log": -0.04184103,
+    "se_hc1": 0.00325248
+   },
+   "same7_rate_trend_2010_2024": {
+    "label": "same7 rate 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -4.997,
+    "ci95_low": -5.713,
+    "ci95_high": -4.275,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.917,
+    "beta_log": -0.05126169,
+    "se_hc1": 0.00386187
+   },
+   "balanced6_rate_trend_2010_2024": {
+    "label": "balanced6 rate 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -5.298,
+    "ci95_low": -6.068,
+    "ci95_high": -4.522,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.913,
+    "beta_log": -0.05443694,
+    "se_hc1": 0.0041628
+   },
+   "national_rate_change_2010_2024_pct": -62.24,
+   "same7_rate_change_2023_2024_pct": 6.48
+  },
+  "R6_resident_outcome_L01": {
+   "national_L01_trend_2010_2023": {
+    "label": "L01_C 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.251,
+    "ci95_low": -4.209,
+    "ci95_high": -2.283,
+    "p_value": 7.56517e-11,
+    "p_display": "<0.001",
+    "r2": 0.722,
+    "beta_log": -0.03305136,
+    "se_hc1": 0.00507779
+   },
+   "same7_L01_change_2023_2024_pct": 6.32,
+   "same7_L01_change_2010_2024_pct": -30.12
+  },
+  "R7_leave_one_state_out_same7": {
+   "change_2023_2024": {
+    "estimates": [
+     {
+      "dropped": "CA",
+      "pct_change": 5.46
+     },
+     {
+      "dropped": "MA",
+      "pct_change": 4.96
+     },
+     {
+      "dropped": "MI",
+      "pct_change": 6.57
+     },
+     {
+      "dropped": "MT",
+      "pct_change": 6.73
+     },
+     {
+      "dropped": "NC",
+      "pct_change": 10.03
+     },
+     {
+      "dropped": "TN",
+      "pct_change": 8.72
+     },
+     {
+      "dropped": "WI",
+      "pct_change": 7.13
+     }
+    ],
+    "min": 4.96,
+    "min_dropped": "MA",
+    "max": 10.03,
+    "max_dropped": "NC"
+   },
+   "change_2010_2024": {
+    "estimates": [
+     {
+      "dropped": "CA",
+      "pct_change": -36.5
+     },
+     {
+      "dropped": "MA",
+      "pct_change": -38.21
+     },
+     {
+      "dropped": "MI",
+      "pct_change": -36.09
+     },
+     {
+      "dropped": "MT",
+      "pct_change": -36.01
+     },
+     {
+      "dropped": "NC",
+      "pct_change": -40.38
+     },
+     {
+      "dropped": "TN",
+      "pct_change": -38.42
+     },
+     {
+      "dropped": "WI",
+      "pct_change": -28.24
+     }
+    ],
+    "min": -40.38,
+    "min_dropped": "NC",
+    "max": -28.24,
+    "max_dropped": "WI"
+   },
+   "note": "All leave-one-out 2023-2024 changes remain positive and all 2010-2024 changes remain negative."
+  },
+  "R8_drop_CA": {
+   "drop_CA_2023_2024_pct": 5.46,
+   "drop_CA_2023_cases": 2197,
+   "drop_CA_2024_cases": 2317
+  },
+  "R9_poisson_glm": {
+   "national_L03_2010_2023": {
+    "label": "poisson L03 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.514,
+    "ci95_low": -4.345,
+    "ci95_high": -2.676,
+    "p_value": 5.16049e-16,
+    "p_display": "<0.001",
+    "beta_log": -0.03577163,
+    "se_hc1": 0.00441208
+   },
+   "national_L03_2011_2023": {
+    "label": "poisson L03 2011-2023",
+    "start": 2011,
+    "end": 2023,
+    "n": 13,
+    "annual_pct_change": -3.264,
+    "ci95_low": -4.118,
+    "ci95_high": -2.403,
+    "p_value": 2.20172e-13,
+    "p_display": "<0.001",
+    "beta_log": -0.03318707,
+    "se_hc1": 0.0045239
+   },
+   "national_L03_2010_2024": {
+    "label": "poisson L03 2010-2024",
+    "start": 2010,
+    "end": 2024,
+    "n": 15,
+    "annual_pct_change": -5.201,
+    "ci95_low": -8.047,
+    "ci95_high": -2.267,
+    "p_value": 0.000593798,
+    "p_display": "<0.001",
+    "beta_log": -0.05341263,
+    "se_hc1": 0.0155521
+   },
+   "national_L01_2010_2023": {
+    "label": "poisson L01 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -3.146,
+    "ci95_low": -4.109,
+    "ci95_high": -2.174,
+    "p_value": 3.6066e-10,
+    "p_display": "<0.001",
+    "beta_log": -0.0319679,
+    "se_hc1": 0.00509841
+   },
+   "national_L04_2010_2023": {
+    "label": "poisson L04 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -10.133,
+    "ci95_low": -11.151,
+    "ci95_high": -9.103,
+    "p_value": 1.93478e-75,
+    "p_display": "<0.001",
+    "beta_log": -0.10683505,
+    "se_hc1": 0.00581288
+   },
+   "national_L06_2010_2023": {
+    "label": "poisson L06 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": -0.282,
+    "ci95_low": -0.947,
+    "ci95_high": 0.387,
+    "p_value": 0.407552,
+    "p_display": "0.408",
+    "beta_log": -0.00282741,
+    "se_hc1": 0.00341389
+   }
+  },
+  "R10_threshold_common_state": {
+   "raw_ratio_L03_L04_trend_2010_2023": {
+    "label": "L03_L04 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 7.696,
+    "ci95_low": 6.34,
+    "ci95_high": 9.068,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.923,
+    "beta_log": 0.07413952,
+    "se_hc1": 0.00646111
+   },
+   "common_ratio_L03_L04_trend_2010_2023": {
+    "label": "ratio_L03_L04_common 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 4.398,
+    "ci95_low": 3.578,
+    "ci95_high": 5.224,
+    "p_value": 0.0,
+    "p_display": "<0.001",
+    "r2": 0.926,
+    "beta_log": 0.04303833,
+    "se_hc1": 0.00401999
+   },
+   "raw_ratio_L06_L03_trend_2010_2023": {
+    "label": "L06_L03 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 3.464,
+    "ci95_low": 2.567,
+    "ci95_high": 4.369,
+    "p_value": 1.79856e-14,
+    "p_display": "<0.001",
+    "r2": 0.758,
+    "beta_log": 0.0340516,
+    "se_hc1": 0.00444301
+   },
+   "common_ratio_L06_L03_trend_2010_2023": {
+    "label": "ratio_L06_L03_common 2010-2023",
+    "start": 2010,
+    "end": 2023,
+    "n": 14,
+    "annual_pct_change": 0.294,
+    "ci95_low": -0.298,
+    "ci95_high": 0.889,
+    "p_value": 0.331387,
+    "p_display": "0.331",
+    "r2": 0.09,
+    "beta_log": 0.00293279,
+    "se_hc1": 0.00301937
+   },
+   "raw_ratio_L03_L04_change_2010_2023_pct": 108.4,
+   "common_ratio_L03_L04_change_2010_2023_pct": 59.41,
+   "raw_ratio_L06_L03_change_2010_2023_pct": 57.6,
+   "common_ratio_L06_L03_change_2010_2023_pct": 5.39,
+   "note": "Raw threshold ratios move sharply with threshold-specific state coverage; common-state ratios show a smaller L03/L04 rise (+59.40% vs +108.40%) and a non-significant L06/L03 trend (+0.29%/yr, p=0.331 vs raw +3.46%/yr)."
+  },
+  "R11_2010_common_state": {
+   "note": "See common_state_2010 section; on 35 common states the 2010 WHC-MMWR residual is +91 cases (+0.34%).",
+   "whc_common_all": 26877,
+   "mmwr_common_all": 26786
+  }
+ },
+ "verdict": {
+  "decision": "GO",
+  "criteria": [
+   {
+    "id": "C1",
+    "name": "six panels complete with expected rows and frozen input manifest",
+    "pass": true,
+    "detail": "annual 15, state_year 630, threshold 90, same7 15, balanced6 15, common_state 41; 240 cache files frozen"
+   },
+   {
+    "id": "C2",
+    "name": "main analysis assertions 0 failed",
+    "pass": true,
+    "detail": "115 assertions, 0 failed"
+   },
+   {
+    "id": "C3",
+    "name": "all inconsistencies/internal differences have explicit handling notes",
+    "pass": true,
+    "detail": "2010 start conflict, 2024 7 states vs 37 collaborating states, MMWR-WHC differences on common states, MA absence 2011-2014 in same7, L04/L06 state coverage differences, WHC footnote vs BLL>=5 2010 data, 2011-2012 MMWR resident discrepancies (IN, AL)"
+   },
+   {
+    "id": "C4",
+    "name": "robustness/sensitivity items >= 6",
+    "pass": true,
+    "detail": "11 items"
+   },
+   {
+    "id": "C5",
+    "name": "external anchors >= 4 groups",
+    "pass": true,
+    "detail": "7 groups"
+   },
+   {
+    "id": "C6",
+    "name": "innovation >= 34/40 from Stage 1",
+    "pass": true,
+    "detail": "stage 1 substantive self-assessment 34/40; CONDITIONAL GO"
+   }
+  ],
+  "conditions_for_stage3": [
+   "Report 2010-2023 national trend as primary; 2024 7-state cross-section reported separately and never presented as a national annual estimate.",
+   "Report same-7 panel with composition flags: L03/L01 6 of 7 states in 2011-2014 (MA absent); constant 7-state window = 2015-2024. Balanced 6-state panel is the clean 15-year composition.",
+   "Present residence gap and threshold series alongside common-state recomputation; never read raw L03/L04 ratio as threshold-specific burden change (2010 raw 3.153 vs common-state 4.122 driven by PA appearing only in L04).",
+   "Use MMWR 2015/2016 only as external anchors, never splice different versions into one 2010-2024 series; record common-state residual +0.34% (2010) and 2011-2012 state-resident discrepancies concentrated in IN and AL.",
+   "Do not write causal claims or extrapolate 2024 to the nation; state the unresolved causes (2024 7 states, 2010 start conflict, 2011-2012 resident discrepancies).",
+   "Carry all four textual/measurement inconsistencies into limitations: CDC trends page (2011 start), CDC programs page (37 states), WHC footnote (BLL<25 prior to 2011 vs L06 2010 data), WHC overview (only BLL 10 and 25 provided vs L05/L06 BLL>=5 series).",
+   "Target journal remains JOMT per Stage 1; Stage 3 must re-check official guidelines and confirm APC > 5,000 CNY with the author."
+  ]
+ },
+ "assertions_total": 116,
+ "assertions_failed": 0,
+ "assertions": [
+  {
+   "name": "panel_annual_15",
+   "ok": true,
+   "detail": 15
+  },
+  {
+   "name": "panel_state_630",
+   "ok": true,
+   "detail": 630
+  },
+  {
+   "name": "panel_threshold_90",
+   "ok": true,
+   "detail": 90
+  },
+  {
+   "name": "panel_same7_15",
+   "ok": true,
+   "detail": 15
+  },
+  {
+   "name": "panel_balanced6_15",
+   "ok": true,
+   "detail": 15
+  },
+  {
+   "name": "panel_common_41",
+   "ok": true,
+   "detail": 41
+  },
+  {
+   "name": "cache_n_240",
+   "ok": true,
+   "detail": 240
+  },
+  {
+   "name": "cache_bytes_1089598",
+   "ok": true,
+   "detail": 1089598
+  },
+  {
+   "name": "L03_2010_27987",
+   "ok": true,
+   "detail": 27987
+  },
+  {
+   "name": "L03_2023_15534",
+   "ok": true,
+   "detail": 15534
+  },
+  {
+   "name": "L03_2024_3437",
+   "ok": true,
+   "detail": 3437
+  },
+  {
+   "name": "L01_2010_25958",
+   "ok": true,
+   "detail": 25958
+  },
+  {
+   "name": "L01_2024_3396",
+   "ok": true,
+   "detail": 3396
+  },
+  {
+   "name": "L04_1994_9225",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "states_2010_38",
+   "ok": true,
+   "detail": 38
+  },
+  {
+   "name": "states_2023_27",
+   "ok": true,
+   "detail": 27
+  },
+  {
+   "name": "states_2024_7",
+   "ok": true,
+   "detail": 7
+  },
+  {
+   "name": "den_2024_39207331",
+   "ok": true,
+   "detail": 39207331
+  },
+  {
+   "name": "rate_L03_2010_23.218",
+   "ok": true,
+   "detail": 23.2180206484336
+  },
+  {
+   "name": "rate_L03_2023_12.533",
+   "ok": true,
+   "detail": 12.5326055289315
+  },
+  {
+   "name": "rate_L03_2024_8.766",
+   "ok": true,
+   "detail": 8.76621772596559
+  },
+  {
+   "name": "long_l04_years_31",
+   "ok": true,
+   "detail": 31
+  },
+  {
+   "name": "long_l04_peak_1997_12613",
+   "ok": true,
+   "detail": "{'years': [1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], 'values': {'1994': 9225, '1995': 10260, '1996': 11607, '1997': 12613, '1998': 10454, '1999': 10309, '2000': 10718, '2001': 9517, '2002': 10690, '2003': 10404, '2004': 9530, '2005': 9235, '2006': 9880, '2007': 10190, '2008': 9709, '2009': 7992, '2010': 8876, '2011': 8436, '2012': 7373, '2013': 6514, '2014': 5848, '2015': 5224, '2016': 5570, '2017': 4672, '2018': 4737, '2019': 3702, '2020': 2513, '2021': 2280, '2022': 2531, '2023': 2364, '2024': 532}, 'peak_year': 1997, 'peak_value': 12613, 'trough_year': 2024, 'trough_value': 532, 'value_1994': 9225, 'value_2009': 7992, 'value_2010': 8876, 'value_2019': 3702, 'value_2020': 2513, 'value_2021': 2280, 'value_2023': 2364, 'value_2024': 532, 'change_1994_2024_pct': -94.23, 'change_2010_2024_pct': -94.01, 'n_years_dedup': 31, 'note': '1994-2009 raw responses contain two identical records per year; deduplicated by year.'}"
+  },
+  {
+   "name": "long_l04_1994_9225",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "long_l04_2024_532",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "trend_L03_C_2010_2023_sign",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "trend_L03_C_2010_2023_val",
+   "ok": true,
+   "detail": "{'label': 'L03_C 2010-2023', 'start': 2010, 'end': 2023, 'n': 14, 'annual_pct_change': -3.603, 'ci95_low': -4.423, 'ci95_high': -2.775, 'p_value': 0.0, 'p_display': '<0.001', 'r2': 0.794, 'beta_log': -0.03669075, 'se_hc1': 0.00435907}"
+  },
+  {
+   "name": "trend_L03_C_2010_2024_val",
+   "ok": true,
+   "detail": "{'label': 'L03_C 2010-2024', 'start': 2010, 'end': 2024, 'n': 15, 'annual_pct_change': -7.225, 'ci95_low': -13.048, 'ci95_high': -1.011, 'p_value': 0.0233671, 'p_display': '0.023', 'r2': 0.459, 'beta_log': -0.07498857, 'se_hc1': 0.0330728}"
+  },
+  {
+   "name": "trend_L03_R_2010_2023_val",
+   "ok": true,
+   "detail": "{'label': 'L03_R 2010-2023', 'start': 2010, 'end': 2023, 'n': 14, 'annual_pct_change': -4.098, 'ci95_low': -4.707, 'ci95_high': -3.484, 'p_value': 0.0, 'p_display': '<0.001', 'r2': 0.906, 'beta_log': -0.04184103, 'se_hc1': 0.00325248}"
+  },
+  {
+   "name": "trend_L04_C_2010_2023_val",
+   "ok": true,
+   "detail": "{'label': 'L04_C 2010-2023', 'start': 2010, 'end': 2023, 'n': 14, 'annual_pct_change': -10.491, 'ci95_low': -11.595, 'ci95_high': -9.373, 'p_value': 0.0, 'p_display': '<0.001', 'r2': 0.944, 'beta_log': -0.11082962, 'se_hc1': 0.00633019}"
+  },
+  {
+   "name": "trend_L04_C_1994_2024_neg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "trend_L06_C_2010_2023_ns",
+   "ok": true,
+   "detail": 0.469512
+  },
+  {
+   "name": "ratio_2010_3.153",
+   "ok": true,
+   "detail": 3.1531
+  },
+  {
+   "name": "ratio_2023_6.571",
+   "ok": true,
+   "detail": 6.5711
+  },
+  {
+   "name": "ratio_2024_6.461",
+   "ok": true,
+   "detail": 6.4605
+  },
+  {
+   "name": "part_2010_38",
+   "ok": true,
+   "detail": 38
+  },
+  {
+   "name": "part_2019_32",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "part_2020_32",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "part_2023_27",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "part_2024_7",
+   "ok": true,
+   "detail": 7
+  },
+  {
+   "name": "trans_2011",
+   "ok": true,
+   "detail": "{'added': ['CO'], 'removed': ['KY', 'MA'], 'n_added': 1, 'n_removed': 2}"
+  },
+  {
+   "name": "trans_2024_removed_20",
+   "ok": true,
+   "detail": "{'added': [], 'removed': ['AZ', 'CT', 'FL', 'GA', 'HI', 'IL', 'IN', 'KY', 'MN', 'MO', 'NE', 'NH', 'NJ', 'NM', 'NY', 'OK', 'OR', 'PA', 'TX', 'WA'], 'n_added': 0, 'n_removed': 20}"
+  },
+  {
+   "name": "state_year_closure_all",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "state_2024_ca_1120",
+   "ok": true,
+   "detail": "{'state': 'CA', 'cases': 1120, 'share_pct': 32.59}"
+  },
+  {
+   "name": "state_2024_wisconsin_162",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "same7_2010_5395",
+   "ok": true,
+   "detail": 5395
+  },
+  {
+   "name": "same7_2023_3210",
+   "ok": true,
+   "detail": 3210
+  },
+  {
+   "name": "same7_2024_3437",
+   "ok": true,
+   "detail": 3437
+  },
+  {
+   "name": "same7_missing_ma_2011_2014",
+   "ok": true,
+   "detail": "{'2010': 7, '2011': 6, '2012': 6, '2013': 6, '2014': 6, '2015': 7, '2016': 7, '2017': 7, '2018': 7, '2019': 7, '2020': 7, '2021': 7, '2022': 7, '2023': 7, '2024': 7}"
+  },
+  {
+   "name": "same7_ma_in_l04_2011",
+   "ok": true,
+   "detail": 7
+  },
+  {
+   "name": "same7_ma_l06_from_2017",
+   "ok": true,
+   "detail": "{'2010': 4, '2011': 4, '2012': 4, '2013': 5, '2014': 5, '2015': 6, '2016': 6, '2017': 7, '2018': 7, '2019': 7, '2020': 7, '2021': 7, '2022': 7, '2023': 7, '2024': 7}"
+  },
+  {
+   "name": "same7_ratio_2010_4.433",
+   "ok": true,
+   "detail": 4.433
+  },
+  {
+   "name": "same7_ratio_2024_6.461",
+   "ok": true,
+   "detail": 6.4605
+  },
+  {
+   "name": "same7_share_2024_100",
+   "ok": true,
+   "detail": 100.0
+  },
+  {
+   "name": "same7_share_2010_19.28",
+   "ok": true,
+   "detail": 19.2768
+  },
+  {
+   "name": "same7_share_2023_20.66",
+   "ok": true,
+   "detail": 20.6643
+  },
+  {
+   "name": "bal6_2010_4829",
+   "ok": true,
+   "detail": 4829
+  },
+  {
+   "name": "bal6_2024_2984",
+   "ok": true,
+   "detail": 2984
+  },
+  {
+   "name": "bal6_present_all_years",
+   "ok": true,
+   "detail": "{'2010': 6, '2011': 6, '2012': 6, '2013': 6, '2014': 6, '2015': 6, '2016': 6, '2017': 6, '2018': 6, '2019': 6, '2020': 6, '2021': 6, '2022': 6, '2023': 6, '2024': 6}"
+  },
+  {
+   "name": "no_negative_state_gaps",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "gap_decomp_2010_closure",
+   "ok": true,
+   "detail": "(2029, 2029)"
+  },
+  {
+   "name": "gap_decomp_2010_total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gap_decomp_2019_closure",
+   "ok": true,
+   "detail": "(829, 829)"
+  },
+  {
+   "name": "gap_decomp_2019_total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gap_decomp_2020_closure",
+   "ok": true,
+   "detail": "(593, 593)"
+  },
+  {
+   "name": "gap_decomp_2020_total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gap_decomp_2023_closure",
+   "ok": true,
+   "detail": "(654, 654)"
+  },
+  {
+   "name": "gap_decomp_2023_total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gap_decomp_2024_closure",
+   "ok": true,
+   "detail": "(41, 41)"
+  },
+  {
+   "name": "gap_decomp_2024_total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gap_2024_41",
+   "ok": true,
+   "detail": 41
+  },
+  {
+   "name": "gap_2010_2029",
+   "ok": true,
+   "detail": 2029
+  },
+  {
+   "name": "gap_2011_max_2582",
+   "ok": true,
+   "detail": 2582
+  },
+  {
+   "name": "gap_pct_max_2011_10.43",
+   "ok": true,
+   "detail": 10.426
+  },
+  {
+   "name": "gap_2024_equals_same7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gap_2023_same7_16",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "name": "gap_2023_national_654",
+   "ok": true,
+   "detail": 654
+  },
+  {
+   "name": "L06_subset_L03_all",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "2023_L03_27_L06_26",
+   "ok": true,
+   "detail": "{'n_L03': 27, 'n_L04': 27, 'n_L06': 26, 'L06_subset_L03': True, 'L04_minus_L03': [], 'L03_minus_L04': [], 'L03_minus_L06': ['KY']}"
+  },
+  {
+   "name": "2023_L06_missing_ky",
+   "ok": true,
+   "detail": "['KY']"
+  },
+  {
+   "name": "2010_L04_extra_pa",
+   "ok": true,
+   "detail": "['PA']"
+  },
+  {
+   "name": "2010_L06_26",
+   "ok": true,
+   "detail": 26
+  },
+  {
+   "name": "2020_L03_minus_L04_ms",
+   "ok": true,
+   "detail": "['MS']"
+  },
+  {
+   "name": "2010_ratio_common_4.122",
+   "ok": true,
+   "detail": 4.122
+  },
+  {
+   "name": "2023_ratio_common_6.571",
+   "ok": true,
+   "detail": 6.571
+  },
+  {
+   "name": "common_ratio_L06_L03_trend_ns",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "boundary_direction_unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mmwr_t7_39",
+   "ok": true,
+   "detail": 39
+  },
+  {
+   "name": "mmwr_t7_2010_all_30738",
+   "ok": true,
+   "detail": 30738
+  },
+  {
+   "name": "mmwr_t7_2010_res_28928",
+   "ok": true,
+   "detail": 28928
+  },
+  {
+   "name": "mmwr_t7_2011_all_28456",
+   "ok": true,
+   "detail": 28456
+  },
+  {
+   "name": "mmwr_t7_2012_all_27218",
+   "ok": true,
+   "detail": 27218
+  },
+  {
+   "name": "common_coverage_n",
+   "ok": true,
+   "detail": "(37, 38, 35)"
+  },
+  {
+   "name": "common_2010_all_26877_26786",
+   "ok": true,
+   "detail": "(26877, 26786)"
+  },
+  {
+   "name": "common_2010_res_25038_24985",
+   "ok": true,
+   "detail": "(25038, 24985)"
+  },
+  {
+   "name": "whc_only_total_1110",
+   "ok": true,
+   "detail": 1110
+  },
+  {
+   "name": "mmwr_only_total_3952",
+   "ok": true,
+   "detail": 3952
+  },
+  {
+   "name": "whc_only_states",
+   "ok": true,
+   "detail": "['IL', 'MA', 'OK']"
+  },
+  {
+   "name": "mmwr_only_states",
+   "ok": true,
+   "detail": "['PA', 'WY']"
+  },
+  {
+   "name": "decomposition_2751",
+   "ok": true,
+   "detail": 2751
+  },
+  {
+   "name": "decomposition_identity",
+   "ok": true,
+   "detail": "(2751, 2842, 91)"
+  },
+  {
+   "name": "decomposition_net_2842",
+   "ok": true,
+   "detail": 2842
+  },
+  {
+   "name": "decomposition_residual_91",
+   "ok": true,
+   "detail": 91
+  },
+  {
+   "name": "common_2011_n36",
+   "ok": true,
+   "detail": 36
+  },
+  {
+   "name": "common_2011_all_24483_24358",
+   "ok": true,
+   "detail": "{'year': 2011, 'common_n': 36, 'mmwr_all': 24358, 'whc_all': 24483, 'diff_all': 125, 'diff_all_pct': 0.51, 'mmwr_res': 23194, 'whc_res': 21905, 'diff_res': -1289, 'diff_res_pct': -5.56, 'whc_only': ['IL'], 'mmwr_only': ['PA', 'WY'], 'res_worst_state': {'state': 'IN', 'mmwr_res': 1386, 'whc_res': 45, 'diff': -1341}}"
+  },
+  {
+   "name": "common_2011_res_diff_-1289",
+   "ok": true,
+   "detail": -1289
+  },
+  {
+   "name": "common_2011_worst_in",
+   "ok": true,
+   "detail": "{'state': 'IN', 'mmwr_res': 1386, 'whc_res': 45, 'diff': -1341}"
+  },
+  {
+   "name": "common_2012_n36",
+   "ok": true,
+   "detail": 36
+  },
+  {
+   "name": "common_2012_res_diff_-1092",
+   "ok": true,
+   "detail": -1092
+  },
+  {
+   "name": "common_2012_worst_al",
+   "ok": true,
+   "detail": "{'state': 'AL', 'mmwr_res': 969, 'whc_res': 137, 'diff': -832}"
+  },
+  {
+   "name": "mmwr2016_2013_diff_1378",
+   "ok": true,
+   "detail": 1378
+  },
+  {
+   "name": "mmwr2016_2013_L04_diff_1010",
+   "ok": true,
+   "detail": 1010
+  },
+  {
+   "name": "mmwr2015_2010_diff_-2751",
+   "ok": true,
+   "detail": -2751
+  },
+  {
+   "name": "R7_loo_positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R7_loo_negative_2010_2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verdict_criteria_all_pass",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

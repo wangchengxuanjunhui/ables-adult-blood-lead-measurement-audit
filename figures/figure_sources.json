@@ -1,0 +1,73 @@
+{
+  "task": "B-30",
+  "generated_at": "2026-12-27",
+  "script": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round022_ables\\stage3\\make_figures_ables.py",
+  "script_sha256": "db12211a89fb989becc543b3b375c6129a7440bdd3adcfaa54b89b9582e6dbe9",
+  "dpi": 600,
+  "figures": {
+    "Figure1": {
+      "source_csv": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure1_source.csv",
+        "bytes": 555,
+        "sha256": "66a54249951f141ea13bafc11cb47bca66bc980e8719fb9900d810b6bf6e75ef"
+      },
+      "n_rows": 15,
+      "dpi": 600,
+      "png": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure1.png",
+        "bytes": 416731,
+        "sha256": "5e725cc7bc53182f41086232008a5abf32951ca88519414ade0ad2e85b372b90"
+      },
+      "tif": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure1.tif",
+        "bytes": 724770,
+        "sha256": "9f7470b2109edd6b2fa915c44faea06124d6d51f01ac10ff2eaf6c3ed71d7e73"
+      }
+    },
+    "Figure2": {
+      "source_csv": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure2_source.csv",
+        "bytes": 821,
+        "sha256": "9bc7c7b13cff49d1a0cff1e008390b422fd56f3a7260a834dd5ea5ec2729146f"
+      },
+      "n_rows": 15,
+      "dpi": 600,
+      "png": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure2.png",
+        "bytes": 356665,
+        "sha256": "06ff2b1c484ae0fdc34fc70cf2948e3611cec9210570936c58e17eaa4fde8e6a"
+      },
+      "tif": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure2.tif",
+        "bytes": 666386,
+        "sha256": "44d818723a2f217d85e0ef6601632f5554eb7bac7d1508984b847522a2b11bd7"
+      }
+    },
+    "Figure3": {
+      "source_csv": [
+        {
+          "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure3_source.csv",
+          "bytes": 300,
+          "sha256": "abf164589d0127674d4f6d3f9a53f901b0dd25e90e9bfcef301ddcc435f5a892"
+        },
+        {
+          "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure3_state_source.csv",
+          "bytes": 182,
+          "sha256": "a5b80b84854e3faa8da017565854118b037efa6a583582de315310fa974cbbac"
+        }
+      ],
+      "n_rows": 15,
+      "dpi": 600,
+      "png": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure3.png",
+        "bytes": 348087,
+        "sha256": "9724ac5ca436f64f36387159246f6f313284aa5c28c4d8cd770eee2e986ab5c9"
+      },
+      "tif": {
+        "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-血铅监测测量审计\\figures\\Figure3.tif",
+        "bytes": 1025662,
+        "sha256": "075ddbb37d72ac83f568d8fa10b2f391b537f72969ad0ed52c3a89e43e873f61"
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "jomt_about": {
+    "url": "https://jomt.biomedcentral.com/about",
+    "status": 503,
+    "final_url": "https://jomt.biomedcentral.com/about",
+    "bytes": 8738,
+    "sha256": "68530010437a25c6055bd68604400a9369d18b95d44b7131a9b990b06e38b4a3",
+    "title": "Springer Nature",
+    "len": 8738
+  },
+  "jomt_submission_guidelines": {
+    "url": "https://jomt.biomedcentral.com/submission-guidelines",
+    "status": 503,
+    "final_url": "https://jomt.biomedcentral.com/submission-guidelines",
+    "bytes": 8738,
+    "sha256": "1912e7cd764e95eb9dedd146cd679727e21b063b0a8d9c975f19d010b76498aa",
+    "title": "Springer Nature",
+    "len": 8738
+  },
+  "jomt_aims_scope_bmc": {
+    "url": "https://jomt.biomedcentral.com/aims-and-scope",
+    "status": 503,
+    "final_url": "https://jomt.biomedcentral.com/aims-and-scope",
+    "bytes": 8739,
+    "sha256": "4f711a9fba8a8b26fb8907295f9860f6402069c2d3fd8f9f6325b7cbfdaf80b6",
+    "title": "Springer Nature",
+    "len": 8739
+  },
+  "springer_aims_scope": {
+    "url": "https://link.springer.com/journal/12995/aims-and-scope",
+    "status": 503,
+    "final_url": "https://link.springer.com/journal/12995/aims-and-scope",
+    "bytes": 8738,
+    "sha256": "309d83e404d3b8364320a3f2682c2357e74f2f276b5311b694470034efea5209",
+    "title": "Springer Nature",
+    "len": 8738
+  },
+  "springer_submission_guidelines": {
+    "url": "https://link.springer.com/journal/12995/submission-guidelines",
+    "status": 503,
+    "final_url": "https://link.springer.com/journal/12995/submission-guidelines",
+    "bytes": 8739,
+    "sha256": "60a3a1a70381cc5ba2a2fa194e0ac7eb955f47cdd00e88e706086c7b13cd384f",
+    "title": "Springer Nature",
+    "len": 8739
+  },
+  "springer_journal": {
+    "url": "https://link.springer.com/journal/12995",
+    "status": 503,
+    "final_url": "https://link.springer.com/journal/12995",
+    "bytes": 8739,
+    "sha256": "e850de57893595a2021fd24ac5aebe18518b49bcb6b473f907b61cd3ba8c62bf",
+    "title": "Springer Nature",
+    "len": 8739
+  },
+  "doaj_api": {
+    "url": "https://doaj.org/api/search/journals/issn%3A1745-6673",
+    "status": 200,
+    "final_url": "https://doaj.org/api/search/journals/issn%3A1745-6673",
+    "bytes": 2921,
+    "sha256": "e90ba9cd2f017c5c357b07f76160a50a55b7db07b43d85b81643bad179ffb9ea",
+    "title": "",
+    "len": 2921
+  }
+}
